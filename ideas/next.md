@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-28
+# Ideas for today — 2026-11-29
 
 Written automatically by the analytics dashboard. Verdict: Один хит: i4Uhneso1Qw «37 Months…» — 1 147 (score 37), остальное слабо: медиана Shorts 31, long 19. Свежая серия про Huawei — 45–66 на Short, long 0qhF6QSVQ88 — 8.
 
