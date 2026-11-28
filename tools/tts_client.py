@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Chatterbox voice (natural male narrator) via the owner's server (Drive folder "TTS RELAY"). Standard library only.
+"""Chatterbox TURBO voice (each channel has its OWN reference voice: --voice) via the owner's server (Drive folder "TTS RELAY"). Standard library only.
 Used by SWORN, COLD WARRANT and other cloud channels.
 
   python3 tts_client.py request-spec RUN spec.json --creds /tmp/drive_creds.json [--hint "..."]
@@ -52,18 +52,25 @@ def get(tok, fid):
         return r.read()
 
 def build(ep):
-    specs = {"vo": {"speed": 0.98, "lines": [l.get("say", "") for l in json.load(open(f"{ep}/episode.json"))["lines"]]}}
+    L = json.load(open(f"{ep}/episode.json"))["lines"]
+    specs = {"vo": {"speed": 0.98, "lines": [l.get("say", "") for l in L]}}
+    if any(l.get("tone") for l in L):  # per-line calm|normal|hype (owner 2026-11-28: work on intonation)
+        specs["vo"]["tones"] = [l.get("tone") or "normal" for l in L]
     for f in sorted(glob.glob(f"{ep}/short*.json")):
         n = re.sub(r"\D", "", os.path.basename(f))
         if not n:
             continue
-        specs[f"s{n}/vo"] = {"speed": 1.15, "lines": [l.get("say", "") for l in json.load(open(f))["lines"]]}
+        S = json.load(open(f))["lines"]
+        specs[f"s{n}/vo"] = {"speed": 1.15, "lines": [l.get("say", "") for l in S]}
+        if any(l.get("tone") for l in S):
+            specs[f"s{n}/vo"]["tones"] = [l.get("tone") or "normal" for l in S]
     return specs
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", choices=["request", "request-spec", "status", "fetch"]); ap.add_argument("run"); ap.add_argument("arg", nargs="?")
     ap.add_argument("--creds", default="/tmp/drive_creds.json"); ap.add_argument("--hint", default="")
+    ap.add_argument("--voice", default="sworn", help="named reference voice of THIS channel (cw, lc, nmtk, r41, sworn); never another channel's")
     a = ap.parse_args()
     tok = token(a.creds); parent = folder(tok)
     if a.cmd in ("request", "request-spec"):
@@ -75,6 +82,9 @@ def main():
                 sys.exit("tempos must match lines: " + k)
             if v.get("names") and len(v["names"]) != len(v["lines"]):
                 sys.exit("names must match lines: " + k)
+        if a.voice:
+            for v in specs.values():
+                v.setdefault("voice", a.voice)
         data = json.dumps({"run": a.run, "hint": a.hint, "specs": specs}).encode()
         meta = json.dumps({"name": f"req_{a.run}.json", "parents": [parent]}).encode()
         with req("POST", f"{API}/upload/drive/v3/files?uploadType=resumable", tok, meta,
