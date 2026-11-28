@@ -155,3 +155,11 @@
 
 ## Notes from run 2026-11-27 (repair run, no action)
 - Step 0 (Metricool, ET): long 024 Huawei scheduled Nov 27 12:00; Shorts Nov 26 (2, published) and Nov 27 10:00/18:00 pending; Nov 28 has no Short and no long → "Repair" case, but all four 024 candidates (s1–s4) are already scheduled and 023's three were used earlier, so no unscheduled candidate ≥ 7 exists. Nothing was built or scheduled (no stale clone-Short published). Gap: the 4-candidates-per-LONG-run cadence covers only T and T+1 while longs are every 2nd day — Nov 28 stays empty unless a run adds extra candidates (suggest 6 candidates per LONG run, scheduling 1–2/day for T, T+1 and the gap day).
+
+## Notes from run 2026-11-28 (episode 025, jury-duty / DOJ anti-scam surge)
+- Chatterbox took ~16 h (ordered ~07:45 ET, ready ~16:35 ET) — far over the 4–6 h norm; a Kokoro fallback build was started at ~14:00 ET and killed when the voice arrived (wasted ~1.5 h CPU). Next time start the fallback only if pending > ~20 h.
+- Footage relay: ~25% of clips fail "download failed" on the first request; re-request only the failed ones (025c) — most succeed the second time. make_spec `C()` now filters pool names whose mp4 is missing.
+- Contact-sheet QA found: tight face crops of private people, scammer photos, a vertical creator video (alive_dr, "daycare" caption) and ABC7 frames naming a private victim — all excluded via pool removal / START offsets. Do this review BEFORE the long build; changing a clip after the build means a full re-render (clips.py cannot re-key an already keyed video).
+- Short with a `big` scene: a 3rd line + wrapped long line overflowed into the next (overlapping text). Keep ≤ 5 rendered lines in a portrait `big`.
+- thumbkit evidence layout: doc_top is in doc pixels of the scaled page; use 0 for single-page crops, otherwise a black band appears under the page. Run thumbkit from inside the episode dir (relative paths).
+- footage_share = 58.4% (target 60–75%) — slightly under; add 1–2 more clip lines next time.
