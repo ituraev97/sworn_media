@@ -83,6 +83,13 @@ Engine: Chatterbox **Turbo** on the office PC / relay since 2026-11-28 (≈4.5×
 - Acronyms: letters with hyphens when spelled (`F-B-I`), as a word only if people say it as a word (NASA).
 - Check the Whisper QA report: any line with similarity < 0.86 or a misread name is re-voiced before rendering.
 
+## Last video — measured automatically (2026-11-29)
+"Huawei Convicted: $100M Through U.S. Banks, a Robot Arm in a Backpack, 10 of 12 Counts": FIX in the next episode:
+- repeated pictures 19% (limit 15%)
+- flat sound: loudness range 1.5 LU (need 4+)
+- frame 0 is black
+- served at 1080p max (1827 kbit/s) — upload the 1440p master (deliver.py)
+
 ## This channel
 - MEASURED 2026-11-29 on your latest long video: repeats 19% (limit 15%) — the same DOJ press conference appeared three times; frame 0 black; loudness range 1.5 LU (the flattest of all channels); true peak above 0 dB. Next episode: each clip moment once, a picture in frame 0, sound only through sound_design.py (no extra loudnorm).
 - VARIETY FIX (audit 2026-11-28): 021–023 had 0% footage (documents only), 023 showed press-release page 1 twelve times (18% of runtime); 024 re-showed 14 of 71 clip ranges because take() wraps to the clip start and pools cycle in fixed order (make_spec_v2.py) — move take() into pipeline/ with NO wrap and random pool order; same page max 2× per video; pipeline/audio.py synth pad (seed 11) → tools/cinema library. Thumbnails: all 6 recent = same template with "breaking" on; two live thumbnails show AI-garbled documents (looks fake) — real document crops only; the 024 thumbnail showed Meng Wanzhou who was not on trial — only show faces of the people the video is about. Chapter titles "The Call" etc. not reused within 5 episodes.
