@@ -56,7 +56,7 @@ function el(parent, cls, css, html) { const e = document.createElement('div'); i
 function init(tm, base) {
   T = tm; MODE = tm.mode; BASE = base;
   if (MODE === 'long') { W = 1920; H = 1080; U = 1; BOX = { x: 130, y: 110, w: 1660, h: 760 }; }
-  else { W = 1080; H = 1920; U = 0.86; BOX = { x: 72, y: 540, w: 936, h: 690 }; }
+  else { W = 1080; H = 1920; U = 0.86; BOX = { x: 72, y: 625, w: 936, h: 690 }; }  // Shorts 2026-11-29: graphics centred in the 1080x1180 picture window (y 380-1560)
   const st = document.getElementById('stage'); st.style.width = W + 'px'; st.style.height = H + 'px';
   document.body.style.width = W + 'px'; document.body.style.height = H + 'px';
   const hud = document.getElementById('hud'); const sub = document.getElementById('subs');
@@ -65,10 +65,10 @@ function init(tm, base) {
     Object.assign(sub.style, { left: '160px', width: '1600px', bottom: '64px', fontSize: '46px', lineHeight: '1.18',
       textShadow: '0 0 8px #0b1020,0 0 8px #0b1020,3px 3px 0 #0b1020,-3px -3px 0 #0b1020,3px -3px 0 #0b1020,-3px 3px 0 #0b1020' });
   } else {
-    hud.innerHTML = `<div class="kicker" id="tag" style="left:64px;top:208px;font-size:26px">● SWORN · REAL VERDICT</div>
-      <div class="serif" id="hook" style="left:64px;top:252px;width:860px;font-size:78px;line-height:.98">${esc(T.hook).replace(/\|/g, '<br>')}</div>
-      <img id="wm" src="brand/seal.svg" style="right:56px;top:186px;width:84px;opacity:.6">`;
-    Object.assign(sub.style, { left: '50px', width: '980px', top: '1300px', fontSize: '92px', lineHeight: '1.05', fontFamily: 'Anton', fontWeight: 400,
+    hud.innerHTML = `<div class="kicker" id="tag" style="left:64px;top:56px;font-size:26px">● SWORN · REAL VERDICT</div>
+      <div class="serif" id="hook" style="left:64px;top:100px;width:860px;font-size:78px;line-height:.98">${esc(T.hook).replace(/\|/g, '<br>')}</div>
+      <img id="wm" src="brand/seal.svg" style="right:56px;top:40px;width:84px;opacity:.6">`;
+    Object.assign(sub.style, { left: '50px', width: '980px', top: '1592px', fontSize: '84px', lineHeight: '1.05', fontFamily: 'Anton', fontWeight: 400,
       textTransform: 'uppercase', color: '#fff', webkitTextStroke: '9px #000', paintOrder: 'stroke fill', textShadow: '0 7px 0 #000' });
   }
 }
@@ -217,12 +217,12 @@ B.hook = (r, s) => {
 };
 B.clip = (r, s) => {
   // real footage (RUNBOOK "Real footage via relay"): full-frame #00ff00 key area that pipeline/clips.py replaces with the clip
-  // (long: fill 1920x1080; Shorts: blurred fill + 16:9 at CLIP_SHORT_Y). Only the source label (+ HUD, subs) is drawn here.
+  // (long: fill 1920x1080; Shorts: cover-crop into the 1080x1180 window at y=380, portrait = full frame). Only the source label (+ HUD, subs) is drawn here.
   // s._path (set by timeline.py) null = file missing -> plain dark frame with the label, never green.
   const long = MODE === 'long';
   if (s._path) el(r, 'clip-key', {});
   if (s.label) el(r, 'clip-lab', long ? { left: '56px', top: '48px', fontSize: '24px', padding: '12px 20px', borderLeftWidth: '7px' }
-                                     : { left: '48px', top: '1214px', fontSize: '24px', padding: '11px 18px', borderLeftWidth: '7px', maxWidth: '984px', overflow: 'hidden' }, esc(s.label));
+                                     : { left: '48px', top: '1496px', fontSize: '24px', padding: '11px 18px', borderLeftWidth: '7px', maxWidth: '984px', overflow: 'hidden' }, esc(s.label));
   return () => {};
 };
 B.verdict = (r, s) => {
@@ -267,7 +267,7 @@ function render(t) {
     if (t < b.a - 0.25 || t > b.b + 0.25 || (j !== i && (curClip || isClip(j)))) { if (built[j]) built[j].root.style.opacity = 0; return; }
     if (isClip(j)) { const s = sceneEl(j); s.root.style.opacity = 1; s.root.style.transform = 'none'; s.fn(Math.max(0, t - b.a), b); return; }
     const s = sceneEl(j); const o = (j === 0 ? 1 : cl((t - (b.a - 0.2)) / 0.25, 0, 1)) * (j === bl.length - 1 ? 1 : cl((b.b + 0.2 - t) / 0.25, 0, 1));
-    s.root.style.opacity = o; s.root.style.transform = b.spec.type === 'hook' ? 'none' : `translateY(${(1 - ease(cl((t - b.a + 0.2) / 0.5, 0, 1))) * 26}px)`; s.fn(Math.max(0, t - b.a), b); };
+    s.root.style.opacity = o; s.root.style.transformOrigin = MODE === 'short' ? '540px 970px' : ''; s.root.style.transform = b.spec.type === 'hook' ? 'none' : `translateY(${(1 - ease(cl((t - b.a + 0.2) / 0.5, 0, 1))) * 26}px)` + (MODE === 'short' ? ` scale(${1 + 0.08 * cl((t - b.a) / Math.max(1, b.b - b.a), 0, 1)})` : ''); s.fn(Math.max(0, t - b.a), b); };
   show(i - 1); show(i); show(i + 1);
   const last = bl[bl.length - 1]; const isEnd = last.spec.type === 'end' && t >= last.a;
   const cur = bl[i]; const onHook = cur.spec.type === 'hook';

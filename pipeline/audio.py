@@ -81,11 +81,18 @@ for bl in T["blocks"]:
     voice[i0:i1] *= 1 - 0.75 * g; voice[i0:i0 + len(c)] += c * g[:len(c)]; clip_gain[i0:i1] *= 1 - 0.8 * g
     print(f"audio: clip audio {a:.2f}-{b:.2f}s from {s['_path']}")
 music *= clip_gain
-venv = np.convolve(np.abs(voice), np.ones(int(.25 * SR)) / int(.25 * SR), mode="same"); duck = 1 - 0.55 * np.clip(venv / (venv.max() * .12 + 1e-9), 0, 1)
-music *= duck
-for n, a, g in [("voice", voice, .9), ("music", music, .5), ("fx", fx, .6)]:
-    sf.write(f"{WD}/{n}.wav", (a / max(1e-9, np.abs(a).max()) * g).astype(np.float32), SR)
+# 2026-11-29 mixcheck (voice >= 12 dB over the background): the bed is set by LEVEL against the voice, not peak-normalised:
+# music -18 dB under the speech RMS in the gaps, ducked a further 6 dB (-> -24 dB) while the voice speaks.
+venv = np.convolve(np.abs(voice), np.ones(int(.25 * SR)) / int(.25 * SR), mode="same"); act = np.clip(venv / (venv.max() * .12 + 1e-9), 0, 1)
+vsc = .9 / max(1e-9, np.abs(voice).max()); voice = voice * vsc
+rms = lambda x: float(np.sqrt(np.mean(x ** 2)) + 1e-12)
+vr = rms(voice[act > .5]) if (act > .5).any() else rms(voice)
+mg = music[act < .5] if (act < .5).sum() > SR else music
+music = music * (vr * 10 ** (-18 / 20) / rms(mg)) * (1 - (1 - 10 ** (-6 / 20)) * act)
+fx = fx / max(1e-9, np.abs(fx).max()) * .6
+for n, a in [("voice", voice), ("music", music), ("fx", fx)]:
+    sf.write(f"{WD}/{n}.wav", a.astype(np.float32), SR)
 subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{WD}/voice.wav", "-i", f"{WD}/music.wav", "-i", f"{WD}/fx.wav", "-filter_complex",
-    "[0:a]aformat=channel_layouts=stereo[v];[1:a]aformat=channel_layouts=stereo,volume=0.42[m];[2:a]aformat=channel_layouts=stereo,volume=0.55[f];"
+    "[0:a]aformat=channel_layouts=stereo[v];[1:a]aformat=channel_layouts=stereo[m];[2:a]aformat=channel_layouts=stereo,volume=0.55[f];"
     "[v][m][f]amix=inputs=3:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11", "-t", f"{TOT:.3f}", "-ar", "48000", f"{WD}/mix.wav"], check=True)
 print("mix done")

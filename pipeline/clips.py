@@ -2,13 +2,14 @@
 """Place real footage into a rendered video.  usage: clips.py <workdir>   (run right after render.js; rewrites <workdir>/video.mp4)
 For every "clip" block in timeline.json with a resolved "_path", stage.html rendered a full-frame #00ff00 key area with the
 source label / subtitles / Shorts hook on top. Here the clip (from "from" s, for the block's exact duration) goes underneath:
-long = scaled+cropped to fill 1920x1080; Shorts = blurred darkened fill + the 16:9 clip at y=CLIP_SHORT_Y. Slight grade to match
+long = scaled+cropped to fill 1920x1080; Shorts (2026-11-29, qa_gate picture >= 55%) = the clip centre-cropped to FILL a 1080x1180 window at
+y=WIN_Y (61% of the frame, same as tools/cinema/vertical.py) on the dark stage colour; portrait sources fill the whole 1080x1920 frame. Slight grade to match
 the SWORN look. The rendered frame is chroma-keyed on top, so the label and subtitles stay pixel-identical. Always silent here
 (audio: true is mixed by audio.py). Same frame count / length as the input. No clip blocks -> no-op. A broken clip never
 fails the build: it is skipped with a warning (the green would stay, so then the block is filled dark instead)."""
 import json, os, subprocess, sys
 WD = sys.argv[1]; FPS = 30
-CLIP_SHORT_Y = 590  # keep in sync with the label position in stage.html B.clip (label at 1214 = below the 608 px clip)
+WIN_Y, WIN_H = 380, 1180  # Shorts picture window; keep in sync with stage.html (hook band above 380, subs band below 1560, clip label at 1496)
 GRADE = "eq=contrast=1.06:saturation=0.82:brightness=-0.03:gamma=0.97,colorbalance=bs=0.04:bm=0.02:rh=-0.02"
 
 
@@ -45,9 +46,11 @@ def run(blocks):
             base = f"[{ni}:v]fps={FPS},setsar=1,{GRADE},tpad=stop=-1:stop_mode=clone,trim=duration={d + 0.1:.3f}"
             if LONG:
                 chains.append(f"{base},scale={VW}:{VH}:force_original_aspect_ratio=increase,crop={VW}:{VH},vignette=PI/6,format=yuv420p[{k}]")
-            else:  # blurred fill + centered 16:9 (readable), 1080x608 at CLIP_SHORT_Y
-                chains.append(f"{base},split[{k}a][{k}b];[{k}a]scale={VW}:{VH}:force_original_aspect_ratio=increase,crop={VW}:{VH},gblur=sigma=28,eq=brightness=-0.22:saturation=0.7[{k}bg];"
-                              f"[{k}b]scale=1080:608:force_original_aspect_ratio=increase,crop=1080:608[{k}fg];[{k}bg][{k}fg]overlay=0:{CLIP_SHORT_Y},format=yuv420p[{k}]")
+            elif ch > cw:  # portrait / vertical source: fill the whole Short
+                chains.append(f"{base},scale={VW}:{VH}:force_original_aspect_ratio=increase,crop={VW}:{VH},format=yuv420p[{k}]")
+            else:  # 16:9 source: cover-crop into the 1080x1180 window (never a blurred copy as the main area)
+                chains.append(f"{base},scale={VW}:{WIN_H}:force_original_aspect_ratio=increase,crop={VW}:{WIN_H}[{k}fg];"
+                              f"color=c=0x0b1020:s={VW}x{VH}:r={FPS}:d={d + 0.1:.3f}[{k}bg];[{k}bg][{k}fg]overlay=0:{WIN_Y}:shortest=1,format=yuv420p[{k}]")
         else:
             chains.append(f"color=c=0x0b1020:s={VW}x{VH}:r={FPS}:d={d + 0.1:.3f},format=yuv420p[{k}]")
         chains[-1] = chains[-1][:-len(k) - 2] + f",setpts=PTS-STARTPTS+{a:.4f}/TB[{k}]"  # start the clip exactly at block a
