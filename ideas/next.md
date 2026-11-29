@@ -1,4 +1,4 @@
-# Ideas for today — 2026-11-29
+# Ideas for today — 2026-11-30
 
 Written automatically by the analytics dashboard. Verdict: Медиана Shorts — 33, хит i4Uhneso1Qw (мэр Jackson, FBI-стинг) — 1 148 (score 34,79); long — 3–169. Новых загрузок нет с 27.11 23:05 UTC.
 
