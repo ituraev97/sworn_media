@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Хуков конкурентов нет. Long 13–16 мин: лучшие наши TwKwSIpXuT8 (834 s) и wyKrcCmqwY8 (981 s) удерживают 39% и 37%, тогда как A19zrNagS9U (805 s) — 15%, т.е. решает подача, а не длина. Конкуренты-реакции длиннее (2543 s / 1815 s), но там есть ведущий в кадре. Shorts 30–35 s: два лучших — 32 и 35 s с удержанием 77–81%; 30–45 s — медиана 31, <30 s — 25.5.
+Long 13–14 мин: keDPU21gvBg (796 s) — 51.7% досмотра, TwKwSIpXuT8 (834 s) — 39.1% и 172 просмотра (лучший), wyKrcCmqwY8 (981 s) — 36.7%; при этом A19zrNagS9U (805 s) — только 12.8%, то есть решает история, а не длина. Кривая znJ6izFPKUc: 55% к 7% ролика, 36% к 25%, всплеск до 73% на 47% (момент пересматривают); выборка — всего 11 зрителей. Победители у конкурентов — реакции адвокатов на 1815–2543 s (P_SCA5M9BTg, 130k), это не наш формат. Shorts 32–35 s: i4Uhneso1Qw (32 s) — 1148 и 76.7%, i1Ic8kLPTfI (35 s) — 81.0%.
 
 ## Pacing
-Shorts: одна плашка «число + кто + статус (SENTENCED/BREAKING)» на лице фигуранта, затем субтитры до 35 s; long — вердикт или срок в первые 10 s, затем путь к нему по доказательствам.
+Приговор или статус — в первые 5 s; схема мошенничества — через реальные документы и клипы (60–75%); разоблачение — около середины (у znJ6izFPKUc пик пересмотра на 47%); вердикт и цифры наказания — в финале. Слово «fraud» — только после приговора или признания.
 
 ## Hooks (first 10 s)
-- Срок первым словом. Пример: "37 months. That's what Jackson's ex-mayor got after a $50K FBI sting."
-- «A, then B» (правило TITLES TO WIN). Пример: "He took the $50,000. Then he found out who was really paying."
-- Слова прокурора как улика. Пример: "At least $9 million in speaking fees, prosecutors said — and he kept it."
+- «You're [роль]… You probably think you know how this ends» (God Bless These Cases, 38k и 10.5k). Пример: "You're the mayor of Jackson, Mississippi, and developers hand you five $10,000 checks on a yacht. You probably think you know how this ends. The developers were working for the FBI."
+- Главный факт одной фразой → реальный клип (Husband & Wife Law Team: «Elizabeth Holmes built a $9 billion company off of a product that literally did not work» → клип депозиции). Пример: "Joshua Link ran a $240 million cattle Ponzi scheme. Then he ran from the FBI. Now he's convicted."
+- Приговор-число в 0 s (наш i4Uhneso1Qw, 76.7%: «37 months in prison. That's the sentence for the former mayor…»). Пример: "78 months. That's the sentence for a courier in a $27 million scam, after he was exposed on YouTube."
 
 ## Title formulas
-- [Who] [did X] — Didn't Know [twist] (34.5k) — пример: "He Pocketed the Bribe — Didn't Know the Buyer Was the FBI"
-- [Sentence]: [Who] and the [$] [Scheme] — пример: "37 Months: Jackson's Ex-Mayor and the $50K FBI Sting" (наш, 1147 просмотров)
-- [Name]: What Will He Do All Day In Prison? (13.4k) — пример: "Chokwe Antar Lumumba: What His First Week in Federal Prison Looks Like"
+- [Кто] [сделал], then [поворот] — схема «A, then B» (правило TITLES TO WIN): "Cops Swarmed a 'Protester' — Didn't Know He Was a 22-Year Detective" (38k)
+- [Роль] [действие]: The $[N] Cost — "Nurse Arrested for Saying No to Police: The $500,000 Cost" (10.5k). Пример: "Pastor Convicted Over a Church Fund: The $6 Million Cost"
+- [Имя]: $[N] [схема] — [СТАТУС] — "Backward Hat Capital: 2 Founders of $600M Forex Fund CHARGED" (172, лучший long)
 
 ## Thumbnails
-- Реальное лицо фигуранта из законного источника (DOJ/FBI, Wikimedia PD/CC) на ~40% кадра слева, справа — тюрьма ночью или суд (White Collar Advice); эмоция — шок/взгляд в сторону. Никаких AI-лиц.
-- 3–4 слова-вердикт: «HIS ONLY JOB» (белый + золото), «HE MADE IT WORSE» (голубой с красным подчёркиванием) или цитата в кавычках жёлтым пузырчатым шрифтом («“Never Blinked!”»).
-- Улика-реквизит со стрелками и подписями: телефон с перепиской («FBI LEAKED TEXTS»), красные стрелки на ключевые фигуры (God Bless These Cases).
+- Реальное фото фигуранта крупно, взгляд в камеру: у Times Radio лицо Холмс на весь кадр + чёрные плашки «WE WORKED / WITH HER» белым и янтарным (efaTkaexg0U); у Law&Crime Брэнд слева + «HIS ONLY JOB» белым и золотом + предмет-символ (швабра и тюремный унитаз, 7lNqeFHA0R4). Фото — только из законных источников (DOJ/FBI/Wikimedia).
+- Улика в красном круге со стрелкой + сумма зелёным: кадр бодикамеры, круг на наручниках, «$500,000 SETTLEMENT!» зелёным, «COP VS NURSE» жёлтым и красным (RFdQ14tsP3Q). У нас — страница обвинения или чек, круг на сумме.
+- Эмоция наблюдателя + цитата в кавычках: шокированный адвокат с руками у рта, жёлтая цитата «“Never Blinked!”» и стрелка на фигуранта (P_SCA5M9BTg). Без AI-лиц: эмоция только реального человека из дела (кадр судебного видео или фото).
 
 ## Avoid
-- Shorts без лица — только цифра на тёмно-синем фоне (U0RY_jRiHPs, 538 просмотров) против кадров с лицом (i4Uhneso1Qw — 1147, i1Ic8kLPTfI — 435 при удержании 81%).
-- Заголовки long из трёх фактов подряд (0qhF6QSVQ88: «$100M Through U.S. Banks, a Robot Arm in a Backpack, 10 of 12…» — 8 просмотров).
+- Shorts-карточка с числом на тёмно-синем фоне без фото фигуранта (U0RY_jRiHPs «$9M+» — 35.4% досмотра). С фото героя и числом — i4Uhneso1Qw (76.7%) и i1Ic8kLPTfI (81.0%).
+- Медленный вход в long: A19zrNagS9U держит лишь 12.8%, у znJ6izFPKUc 45% зрителей уходят к 7% ролика. Победители открываются фразой «You're…» или главным фактом с клипом, а не предысторией.
