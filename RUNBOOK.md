@@ -241,20 +241,21 @@ Check every `https://raw.githubusercontent.com/ituraev97/sworn_media/drop-XXX/<f
 - Never publish a weak long video just to fill a day — one strong long every 2 days beats daily filler.
 
 ## Performance rules
-Weekly review (Mondays, Asia/Tashkent). Each rule is backed by ≥ 3 of our own videos (Metricool YTVP, last 28 days). Owner content rules, schedule and AI-label settings are NOT changed here — only recommended in the report.
-1. **Fresh cases beat history recaps.** Shorts on v2 fresh-case days (Nov 14–20, 21 Shorts) median 16 views vs 4 for old-case Shorts (Nov 2–13, 45 Shorts); long videos median 12 (6) vs 7 (11). Fresh first; backlog only as fallback.
-2. **Convicted / pleaded beats charged-only.** Shorts on verdict/plea/sentence days (Milton, Link, Chen, Belfort, Earl Thomas; 15 Shorts) median 44 views vs charged-only days (Rozier, Backward Hat; 6 Shorts) median 9. Prefer a case with a court finding; a charged-only case needs a famous name to compete.
-3. **A recognisable name + a dollar figure wins Shorts.** Top 4 Shorts of the month: "$12.8M of $110M … The Wolf's Restitution" 537, "$1.5M–$3M Stolen From Earl Thomas" 414, "3,716 Grams and $228,000 Cash: … Earl Thomas" 185, "$240 Million Cattle Scheme. FBI Fugitive Caught at LAX." 123.
-4. **Number-first Shorts openers.** Titles/hooks opening with "$" or a digit: median 10.5 views (22 Shorts) vs a verbatim quote 8 (21) vs anything else 5 (23).
-5. **Long titles ≤ 66 characters.** Long videos with titles ≤ 66 chars: median 12 views (10 videos, e.g. Chen 42, Backward Hat 34, Ponzi ranking 45); > 66 chars: median 3 (7 videos, e.g. Fyre 1, Madoff 2, SBF 2). Keep "Name + what happened" short.
-6. **Fresh documented cases hold long-video viewers 3–4 minutes.** Average view duration: Link 263 s, Earl Thomas 256 s, Backward Hat 231 s, Milton 177 s vs old recaps Madoff 4 s, SBF 11 s, Fyre 29 s, Holmes 18 s. Keep the document-led, fresh-news format.
-7. **10:00 ET is the strongest Shorts slot in v2 (supports the 2026-11-23 schedule).** Nov 14–20: 10:00 ET median 66 views (7 Shorts: 537, 414, 123, 66 …) vs 14:00 ET 23 (7) vs 18:00 ET 12 (7). Put the highest-scoring Short at 10:00.
-8. **Thumbnails: no data yet.** Custom thumbnails still fail to upload (channel not phone-verified), so A/B/C formats cannot be compared from Metricool; ask the owner for the YouTube Studio Test & Compare result.
+Weekly review (Mondays, Asia/Tashkent). Each rule is backed by ≥ 3 of our own videos (Metricool YTVP, Nov 2–25, 22 long videos + 83 Shorts with data; YouTube posts moved to the upload relay on Nov 29, so Metricool rows end Nov 25). Owner content rules, schedule and AI-label settings are NOT changed here — only recommended in the report.
+1. **Fresh cases beat history recaps.** Shorts on fresh-case days (Nov 14–25, 32 Shorts) median 38 views vs 5 for old-case Shorts (Nov 2–13, 51 Shorts); long videos median 12 (10) vs 7.5 (12). Fresh first; backlog only as fallback.
+2. **Convicted / pleaded beats charged-only.** Verdict/plea/sentence days (Milton, Link, Chen, Belfort, Earl Thomas, Lumumba) carry the channel's top Shorts; charged-only days (Rozier, Backward Hat) median 9. A charged-only case needs a famous name.
+3. **A recognisable name + a dollar figure or exact sentence wins Shorts.** Top Shorts of the month: "37 Months: Jackson's Ex-Mayor and the $50K FBI Sting" 1,148; "$12.8M of $110M … The Wolf's Restitution" 538; "$1.5M–$3M Stolen From Earl Thomas" 435; "\"They're Not FBI by the Way\"" 329 (Lumumba, a politician's own words).
+4. **Number-first Shorts openers** (digit or "$" in the first words): 5 of the top 6 Shorts.
+5. **Long titles ≤ 66 characters** (Nov 2–20 data: median 12 views for ≤ 66 vs 3 above). Keep "Name + what happened" short.
+6. **Documented fresh cases hold long-video viewers 3–4 minutes.** Average view duration: Lumumba 252 s, Backward Hat 194 s, Link 240 s, Earl Thomas 389 s vs old recaps Madoff 4 s, SBF 11 s, Holmes 7–18 s.
+7. **No slot is reliably better — do not reshuffle slots.** Median views by slot: 10:00 ET 8 (24 Shorts), 14:00 ET 16.5 (20), 18:00 ET 9 (21); the biggest outliers (1,148 / 538 / 435) all ran at 10:00 ET, 329 at 14:00 ET. Put the strongest Short at 10:00 ET.
+8. **Faceless / corporate / history cases lose.** Huawei (corporate, no protagonist) long 9 views, Shorts 45–65 (dashboard 2026-11-30); Brinks plea long 3 views; Garcia/Juror 52 longs 12 and 8. Pick a named human protagonist with a lawful face.
+Thumbnails: still no measurable data (Test & Compare result needed from the owner).
 
 Changelog:
-- 2026-11-09: section created (first weekly review; 10 Shorts with data, 0 long videos with data).
-- 2026-11-16: rewritten (9 long videos + 44 Shorts with data, Nov 2–11). Old rule "quote/number openers win" dropped (no longer supported: median 3 vs 4); added name-first case choice, ≤ 60-char long titles, "Explained"/ranking framing, slot observation.
-- 2026-11-23: rewritten (17 long videos + 66 Shorts with data, Oct 26 – Nov 20; Metricool rows end Nov 20). Added fresh-vs-history, convicted-vs-charged, number-first openers (now supported: 10.5 vs 8 vs 5), long-video watch time, 10:00 ET slot; title limit set to ≤ 66 chars from data; "Explained" framing dropped (only 2 videos since); thumbnails still unmeasurable.
+- 2026-11-09: section created (first weekly review).
+- 2026-11-16 / 2026-11-23: rewritten (see git history).
+- 2026-11-30: rewritten from Nov 2–25 Metricool rows (105 videos). Slot rule changed from "10:00 strongest" to "no reliable slot"; added faceless-case rule (8); title and AVD rules refreshed; the long-vs-Short split uses the 12:00 ET long slot.
 
 
 ## Lessons from past runs (distilled 2026-11-23)

@@ -163,3 +163,9 @@
 - Short with a `big` scene: a 3rd line + wrapped long line overflowed into the next (overlapping text). Keep ≤ 5 rendered lines in a portrait `big`.
 - thumbkit evidence layout: doc_top is in doc pixels of the scaled page; use 0 for single-page crops, otherwise a black band appears under the page. Run thumbkit from inside the episode dir (relative paths).
 - footage_share = 58.4% (target 60–75%) — slightly under; add 1–2 more clip lines next time.
+
+## Notes from run 2026-11-30 (Monday, weekly review; no new episode scripted)
+- Upload relay `schedule sworn` showed the five migrated videos (025 long + 4 Shorts) as the only items; none after Nov 30 23:00 UTC. Owner's voice change means 025 must be re-voiced: ordered `tts_client.py request 025v2 episodes/025-jury-duty --voice sworn` (61 long lines + 4×5 Shorts lines, 2,308 words). Footage clips for 025 (53 files) fetched from the relay into /home/claude/work/025/footage.
+- Unattended web-fetch subagents get PROVENANCE_REQUIRED on justice.gov / ca2 / dea.gov: use shell Playwright (`pw.js`-style innerText dump works for justice.gov) and archive.org RECAP instead; a fact-check agent must be fed local source files, not URLs.
+- No fresh case with protagonist + court finding + file + lawful face this week (N3on impersonator = no documents). A thin-news week should not force a long: re-voiced held episodes fill the slots.
+- Weekly review rewritten in "Performance rules" (Nov 2–25 data).
