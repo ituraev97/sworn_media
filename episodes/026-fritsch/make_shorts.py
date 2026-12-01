@@ -25,13 +25,17 @@ AB = "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list 
 EM = "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
 MI = "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
 ZA = "Source: Benjamín Zamora TV · FBI seeks Fritsch · Sept 8, 2026"
+FX = "Source: FOX 17 Nashville · FBI expands Most Wanted Fraudsters list · Sept 2026"
+FA = "Source: FBI · Director Patel launches the Most Wanted Fraudsters list · June 4, 2026"
+FB = "Source: FBI · first arrest from the Most Wanted Fraudsters list (a different case) · June 10, 2026"
+FE = "Source: FBI · sixth capture from the Most Wanted Fraudsters list (a different case) · Sept 14, 2026"
 shorts = [
  {"title": "15 Years, and the Defendant Wasn't There #shorts", "template": "number reveal (document hook, footage-led)",
   "lines": [
    L("Fifteen years in prison. And the man being sentenced was not in the courtroom.", hook("h_months", tag="SENTENCED IN ABSENTIA", number="15 YEARS", label="BERNHARD FRITSCH|WIRE FRAUD"), show="15 years in prison. And the man being sentenced was not in the courtroom.", tone="hype"),
-   L("Bernhard Fritsch ran a celebrity app. A jury convicted him of wire fraud.", clip("em_b", 2.0, EM), show="Bernhard Fritsch ran a celebrity app. A jury convicted him of wire fraud."),
-   L("The Justice Department says he drove into Mexico. The FBI says he fled to Munich.", clip("mil_c", 3.0, MI)),
-   L("The judge sentenced him anyway. On the record: the courtroom door is unlocked, and the defendant is not here.", clip("mil_d", 4.0, MI), tone="hype"),
+   L("Bernhard Fritsch ran a celebrity app. A jury convicted him of wire fraud.", clip("fox17_a", 2.0, FX), show="Bernhard Fritsch ran a celebrity app. A jury convicted him of wire fraud."),
+   L("The Justice Department says he drove into Mexico. The FBI says he fled to Munich.", clip("fbi_d", 3.0, FB)),
+   L("The judge sentenced him anyway. On the record: the courtroom door is unlocked, and the defendant is not here.", clip("fbi_f", 4.0, FE), tone="hype"),
    L("Now the FBI offers up to one hundred fifty thousand dollars for information leading to his arrest and conviction.", clip("ktla_a", 2.0, KT), show="Now the FBI offers up to $150,000 for information leading to his arrest and conviction."),
    L("Would you turn him in?", dict(type="end", cta="FULL CASE ON THE CHANNEL")),
   ]},
@@ -39,23 +43,23 @@ shorts = [
   "lines": [
    L("One hundred fifty thousand dollars. That is the FBI's reward for a convicted Malibu chief executive who fled the country.", hook("h_fled", tag="FBI MOST WANTED FRAUDSTER", number="$150K", label="REWARD|BERNHARD FRITSCH"), show="$150,000. That is the FBI's reward for a convicted Malibu chief executive who fled the country.", tone="hype"),
    L("Bernhard Fritsch was found guilty of wire fraud over a celebrity app. A court ordered him to pay twenty-six point eight million dollars in restitution.", clip("abc7_a", 2.0, AB), show="Bernhard Fritsch was found guilty of wire fraud over a celebrity app. A court ordered him to pay $26.8 million in restitution."),
-   L("The FBI says he fled to Los Mochis, Mexico, was detained with false identification, then fled to Munich.", clip("zam_a", 3.0, ZA)),
+   L("The FBI says he fled to Los Mochis, Mexico, was detained with false identification, then fled to Munich.", clip("abc7_b", 3.0, AB)),
    L("The FBI says he is believed to be living in or near Munich.", clip("abc7_b", 3.0, AB)),
    L("Germany does not extradite its citizens, prosecutors say. Should it?", dict(type="end", cta="FULL CASE ON THE CHANNEL")),
   ]},
  {"title": "18 Months: Ex-Actress Who Helped Fritsch Flee Sentenced #shorts", "template": "timeline · fresh news",
   "lines": [
    L("Eighteen months in prison. For helping a convicted fraudster run from his own sentence.", hook("h_bond", tag="SENTENCED NOV 30", number="18 MONTHS", label="FORMER ACTRESS|HELPED HIM FLEE"), show="18 months in prison. For helping a convicted fraudster run from his own sentence.", tone="hype"),
-   L("The Justice Department says she lied to FBI agents, paid someone hiding him in Mexico, and searched how he could reach Germany.", clip("mil_b", 3.0, MI)),
-   L("At least ten payments, about seventy-five hundred dollars. And a five hundred thirty-four dollar hotel charge in Mexico.", clip("zam_b", 3.0, ZA), show="At least 10 payments, about $7,475. And a $534 hotel charge in Mexico."),
-   L("The man she helped, Bernhard Fritsch, was sentenced in absentia to fifteen years. The FBI lists him as wanted.", clip("ktla_b", 2.0, KT)),
+   L("The Justice Department says she lied to FBI agents, paid someone hiding him in Mexico, and searched how he could reach Germany.", clip("fbi_c", 3.0, FB)),
+   L("At least ten payments, about seventy-five hundred dollars. And a five hundred thirty-four dollar hotel charge in Mexico.", clip("fbi_a", 3.0, FA), show="At least 10 payments, about $7,475. And a $534 hotel charge in Mexico."),
+   L("The man she helped, Bernhard Fritsch, was sentenced in absentia to fifteen years. The FBI lists him as wanted.", clip("fbi_e", 2.0, FE)),
    L("Was eighteen months enough?", dict(type="end", cta="FULL CASE ON THE CHANNEL")),
   ]},
  {"title": "\"Ten Thousand a Month\": A CEO's Recorded Pitch #shorts", "template": "quote · documents",
   "lines": [
    L("Ten thousand dollars a month. That is what a startup chief executive said, on a recording, he and his executives each earned.", hook("h_door", tag="RECORDED PITCH · 2017", number="$10K/MO", label="WHAT HE SAID|WHAT PROSECUTORS SAY"), show="$10,000 a month. That is what a startup chief executive said, on a recording, he and his executives each earned.", tone="hype"),
-   L("The indictment alleged that Fritsch caused more than seven point nine million dollars of StarClub money to move to accounts he controlled.", clip("em_c", 2.0, EM), show="The indictment alleged that Fritsch caused more than $7.9 million of StarClub money to move to accounts he controlled."),
-   L("He said StarClub had two million in the bank. The government says it had under five hundred thousand.", clip("em_d", 2.0, EM), show="He said StarClub had $2 million in the bank. The government says it had under $500,000."),
+   L("The indictment alleged that Fritsch caused more than seven point nine million dollars of StarClub money to move to accounts he controlled.", clip("fbi_e", 2.0, FE), show="The indictment alleged that Fritsch caused more than $7.9 million of StarClub money to move to accounts he controlled."),
+   L("He said StarClub had two million in the bank. The government says it had under five hundred thousand.", clip("fbi_b", 2.0, FB), show="He said StarClub had $2 million in the bank. The government says it had under $500,000."),
    L("A jury convicted him of wire fraud. Then he fled. The FBI put him on its Most Wanted Fraudsters list.", clip("abc7_a", 4.0, AB)),
    L("What would you have asked him?", dict(type="end", cta="FULL CASE ON THE CHANNEL")),
   ]},

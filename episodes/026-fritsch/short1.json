@@ -22,9 +22,9 @@
    "show": "Bernhard Fritsch ran a celebrity app. A jury convicted him of wire fraud.",
    "scene": {
     "type": "clip",
-    "file": "footage/em_b.mp4",
+    "file": "footage/fox17_a.mp4",
     "from": 2.0,
-    "label": "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
+    "label": "Source: FOX 17 Nashville · FBI expands Most Wanted Fraudsters list · Sept 2026"
    }
   },
   {
@@ -32,9 +32,9 @@
    "tone": "normal",
    "scene": {
     "type": "clip",
-    "file": "footage/mil_c.mp4",
+    "file": "footage/fbi_d.mp4",
     "from": 3.0,
-    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+    "label": "Source: FBI · first arrest from the Most Wanted Fraudsters list (a different case) · June 10, 2026"
    }
   },
   {
@@ -42,9 +42,9 @@
    "tone": "hype",
    "scene": {
     "type": "clip",
-    "file": "footage/mil_d.mp4",
+    "file": "footage/fbi_f.mp4",
     "from": 4.0,
-    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+    "label": "Source: FBI · sixth capture from the Most Wanted Fraudsters list (a different case) · Sept 14, 2026"
    }
   },
   {

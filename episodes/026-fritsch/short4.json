@@ -22,9 +22,9 @@
    "show": "The indictment alleged that Fritsch caused more than $7.9 million of StarClub money to move to accounts he controlled.",
    "scene": {
     "type": "clip",
-    "file": "footage/em_c.mp4",
+    "file": "footage/fbi_e.mp4",
     "from": 2.0,
-    "label": "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
+    "label": "Source: FBI · sixth capture from the Most Wanted Fraudsters list (a different case) · Sept 14, 2026"
    }
   },
   {
@@ -33,9 +33,9 @@
    "show": "He said StarClub had $2 million in the bank. The government says it had under $500,000.",
    "scene": {
     "type": "clip",
-    "file": "footage/em_d.mp4",
+    "file": "footage/fbi_b.mp4",
     "from": 2.0,
-    "label": "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
+    "label": "Source: FBI · first arrest from the Most Wanted Fraudsters list (a different case) · June 10, 2026"
    }
   },
   {

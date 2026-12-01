@@ -21,9 +21,9 @@
    "tone": "normal",
    "scene": {
     "type": "clip",
-    "file": "footage/mil_b.mp4",
+    "file": "footage/fbi_c.mp4",
     "from": 3.0,
-    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+    "label": "Source: FBI · first arrest from the Most Wanted Fraudsters list (a different case) · June 10, 2026"
    }
   },
   {
@@ -32,9 +32,9 @@
    "show": "At least 10 payments, about $7,475. And a $534 hotel charge in Mexico.",
    "scene": {
     "type": "clip",
-    "file": "footage/zam_b.mp4",
+    "file": "footage/fbi_a.mp4",
     "from": 3.0,
-    "label": "Source: Benjamín Zamora TV · FBI seeks Fritsch · Sept 8, 2026"
+    "label": "Source: FBI · Director Patel launches the Most Wanted Fraudsters list · June 4, 2026"
    }
   },
   {
@@ -42,9 +42,9 @@
    "tone": "normal",
    "scene": {
     "type": "clip",
-    "file": "footage/ktla_b.mp4",
+    "file": "footage/fbi_e.mp4",
     "from": 2.0,
-    "label": "Source: KTLA 5 · FBI adds Fritsch to Most Wanted Fraudsters list · Sept 4, 2026"
+    "label": "Source: FBI · sixth capture from the Most Wanted Fraudsters list (a different case) · Sept 14, 2026"
    },
    "show": "The man she helped, Bernhard Fritsch, was sentenced in absentia to fifteen years. The FBI lists him as wanted."
   },

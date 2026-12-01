@@ -85,9 +85,9 @@
    "show": "In September, the FBI announced him on its Most Wanted Fraudsters list, with a reward of up to $150,000. And on November 30, a federal judge sentenced the woman the Justice Department says helped him get away.",
    "scene": {
     "type": "clip",
-    "file": "footage/ktla_b.mp4",
+    "file": "footage/fbi_a.mp4",
     "from": 0.0,
-    "label": "Source: KTLA 5 · FBI adds Fritsch to Most Wanted Fraudsters list · Sept 4, 2026"
+    "label": "Source: FBI · Director Patel launches the Most Wanted Fraudsters list · June 4, 2026"
    },
    "cuts": [
     {
@@ -135,9 +135,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/em_a.mp4",
+      "file": "footage/cb_a.mp4",
       "from": 0.0,
-      "label": "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
+      "label": "Source: Coldwell Banker Realty · listing video, 3229/3227 Rambla Pacifico, Malibu · June 2025"
      }
     }
    ]
@@ -296,7 +296,7 @@
    "scene": {
     "type": "clip",
     "file": "footage/cb_a.mp4",
-    "from": 0.0,
+    "from": 6.98,
     "label": "Source: Coldwell Banker Realty · listing video, 3229/3227 Rambla Pacifico, Malibu · June 2025"
    }
   },
@@ -491,9 +491,9 @@
    "show": "April 3, 2025. After a three-week trial, the jury found Bernhard Fritsch guilty of wire fraud, count one.",
    "scene": {
     "type": "clip",
-    "file": "footage/em_b.mp4",
+    "file": "footage/fox17_a.mp4",
     "from": 0.0,
-    "label": "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
+    "label": "Source: FOX 17 Nashville · FBI expands Most Wanted Fraudsters list · Sept 2026"
    }
   },
   {
@@ -577,18 +577,18 @@
    "show": "The Justice Department says Fritsch left the United States by car that day and crossed the border into Mexico. The FBI says he went to Los Mochis, in Sinaloa. A federal arrest warrant was issued the next day.",
    "scene": {
     "type": "clip",
-    "file": "footage/mil_c.mp4",
+    "file": "footage/fbi_e.mp4",
     "from": 0.0,
-    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+    "label": "Source: FBI · sixth capture from the Most Wanted Fraudsters list (a different case) · Sept 14, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/zam_a.mp4",
-      "from": 0.0,
-      "label": "Source: Benjamín Zamora TV · FBI seeks Fritsch · Sept 8, 2026"
+      "file": "footage/abc7_a.mp4",
+      "from": 7.96,
+      "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
      }
     }
    ]
@@ -599,27 +599,27 @@
    "show": "In September, the FBI says, Mexican law enforcement detained him, and found false identification. He was released from immigration custody, and ordered to check in with the immigration court in Mexico every two weeks. On October 6, the FBI says, he fled to Munich, Germany.",
    "scene": {
     "type": "clip",
-    "file": "footage/mil_d.mp4",
+    "file": "footage/fbi_b.mp4",
     "from": 0.0,
-    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+    "label": "Source: FBI · first arrest from the Most Wanted Fraudsters list (a different case) · June 10, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/zam_b.mp4",
-      "from": 0.0,
-      "label": "Source: Benjamín Zamora TV · FBI seeks Fritsch · Sept 8, 2026"
+      "file": "footage/abc7_b.mp4",
+      "from": 9.14,
+      "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/mil_e.mp4",
+      "file": "footage/fbi_c.mp4",
       "from": 0.0,
-      "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+      "label": "Source: FBI · first arrest from the Most Wanted Fraudsters list (a different case) · June 10, 2026"
      }
     }
    ]
@@ -812,7 +812,7 @@
    "scene": {
     "type": "clip",
     "file": "footage/fbi_a.mp4",
-    "from": 0.0,
+    "from": 9.14,
     "label": "Source: FBI · Director Patel launches the Most Wanted Fraudsters list · June 4, 2026"
    },
    "cuts": [
@@ -834,7 +834,7 @@
    "scene": {
     "type": "clip",
     "file": "footage/ktla_a.mp4",
-    "from": 7.96,
+    "from": 0.0,
     "label": "Source: KTLA 5 · FBI adds Fritsch to Most Wanted Fraudsters list · Sept 4, 2026"
    },
    "cuts": [
@@ -843,7 +843,7 @@
      "scene": {
       "type": "clip",
       "file": "footage/abc7_a.mp4",
-      "from": 7.96,
+      "from": 16.51,
       "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
      }
     }
@@ -869,7 +869,7 @@
    "scene": {
     "type": "clip",
     "file": "footage/abc7_a.mp4",
-    "from": 16.51,
+    "from": 0.0,
     "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
    },
    "cuts": [
