@@ -1,0 +1,66 @@
+{
+ "A": {
+  "left": {
+   "img": "img/t_door.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false
+  },
+  "right": {
+   "q": [
+    "$20M",
+    "FRAUD"
+   ]
+  },
+  "split": 0.58,
+  "tag": "SENTENCED",
+  "line1": "15 YEARS.",
+  "line2": "HE FLED.",
+  "line2color": "red",
+  "size1": 96,
+  "size2": 110
+ },
+ "B": {
+  "left": {
+   "q": [
+    "UP TO",
+    "$150,000",
+    "REWARD"
+   ]
+  },
+  "right": {
+   "img": "img/t_fled.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false
+  },
+  "split": 0.5,
+  "tag": "FBI WANTED",
+  "line1": "CONVICTED.",
+  "line2": "THEN FLED.",
+  "line2color": "yellow",
+  "size1": 100,
+  "size2": 110
+ },
+ "C": {
+  "left": {
+   "img": "img/t_months.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false
+  },
+  "right": {
+   "q": [
+    "FLED TO",
+    "GERMANY?"
+   ]
+  },
+  "split": 0.42,
+  "tag": "CONVICTED",
+  "line1": "180 MONTHS.",
+  "line2": "HE WASN'T THERE",
+  "line2color": "red",
+  "size1": 100,
+  "size2": 96
+ }
+}

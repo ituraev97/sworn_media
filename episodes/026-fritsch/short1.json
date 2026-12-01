@@ -1,0 +1,70 @@
+{
+ "title": "15 Years, and the Defendant Wasn't There #shorts",
+ "template": "number reveal (document hook, footage-led)",
+ "lines": [
+  {
+   "say": "Fifteen years in prison. And the man being sentenced was not in the courtroom.",
+   "tone": "hype",
+   "show": "15 years in prison. And the man being sentenced was not in the courtroom.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_months.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "SENTENCED IN ABSENTIA",
+    "number": "15 YEARS",
+    "label": "BERNHARD FRITSCH|WIRE FRAUD"
+   }
+  },
+  {
+   "say": "Bern-hart Fritch ran a celebrity app. A jury convicted him of wire fraud.",
+   "tone": "normal",
+   "show": "Bernhard Fritsch ran a celebrity app. A jury convicted him of wire fraud.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/em_b.mp4",
+    "from": 2.0,
+    "label": "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
+   }
+  },
+  {
+   "say": "The Justice Department says he drove into Mexico. The FBI says he fled to Munich.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/mil_c.mp4",
+    "from": 3.0,
+    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+   }
+  },
+  {
+   "say": "The judge sentenced him anyway. On the record: the courtroom door is unlocked, and the defendant is not here.",
+   "tone": "hype",
+   "scene": {
+    "type": "clip",
+    "file": "footage/mil_d.mp4",
+    "from": 4.0,
+    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+   }
+  },
+  {
+   "say": "Now the FBI offers up to one hundred fifty thousand dollars for information leading to his arrest and conviction.",
+   "tone": "normal",
+   "show": "Now the FBI offers up to $150,000 for information leading to his arrest and conviction.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ktla_a.mp4",
+    "from": 2.0,
+    "label": "Source: KTLA 5 · FBI adds Fritsch to Most Wanted Fraudsters list · Sept 4, 2026"
+   }
+  },
+  {
+   "say": "Would you turn him in?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

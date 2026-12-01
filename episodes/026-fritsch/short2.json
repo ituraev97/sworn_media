@@ -1,0 +1,60 @@
+{
+ "title": "$150K FBI Reward: Malibu CEO Convicted, Then Fled #shorts",
+ "template": "footage-led · reward",
+ "lines": [
+  {
+   "say": "One hundred fifty thousand dollars. That is the FBI's reward for a convicted Malibu chief executive who fled the country.",
+   "tone": "hype",
+   "show": "$150,000. That is the FBI's reward for a convicted Malibu chief executive who fled the country.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_fled.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "FBI MOST WANTED FRAUDSTER",
+    "number": "$150K",
+    "label": "REWARD|BERNHARD FRITSCH"
+   }
+  },
+  {
+   "say": "Bern-hart Fritch was found guilty of wire fraud over a celebrity app. A court ordered him to pay twenty-six point eight million dollars in restitution.",
+   "tone": "normal",
+   "show": "Bernhard Fritsch was found guilty of wire fraud over a celebrity app. A court ordered him to pay $26.8 million in restitution.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/abc7_a.mp4",
+    "from": 2.0,
+    "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
+   }
+  },
+  {
+   "say": "The FBI says he fled to Los Mo-chees, Mexico, was detained with false identification, then fled to Munich.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/zam_a.mp4",
+    "from": 3.0,
+    "label": "Source: Benjamín Zamora TV · FBI seeks Fritsch · Sept 8, 2026"
+   },
+   "show": "The FBI says he fled to Los Mochis, Mexico, was detained with false identification, then fled to Munich."
+  },
+  {
+   "say": "The FBI says he is believed to be living in or near Munich.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/abc7_b.mp4",
+    "from": 3.0,
+    "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
+   }
+  },
+  {
+   "say": "Germany does not extradite its citizens, prosecutors say. Should it?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

@@ -1,0 +1,895 @@
+{
+ "label": "SWORN 026 · THE CELEBRITY-APP CEO WHO FLED HIS SENTENCING",
+ "lines": [
+  {
+   "say": "October twentieth, twenty twenty-five. A federal courtroom in Los Angeles. The courtroom deputy calls the case number, and then the judge says this.",
+   "tone": "hype",
+   "show": "October 20, 2025. A federal courtroom in Los Angeles. The courtroom deputy calls the case number, and then the judge says this.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d603_p04.jpg",
+    "pan": [
+     0.254,
+     0.314
+    ],
+    "hl": [
+     0.0,
+     0.4444,
+     1.0,
+     0.0587
+    ],
+    "kicker": "SENTENCING · OCT 20, 2025",
+    "title": "The judge, on the record",
+    "src": "Sentencing hearing transcript, Oct. 20, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 603"
+   }
+  },
+  {
+   "say": "The courtroom door is unlocked, and the defendant is not here.",
+   "tone": "hype",
+   "scene": {
+    "type": "quote",
+    "q": "The courtroom door is unlocked, and the defendant is not here.",
+    "case": "U.S. District Judge Dale S. Fischer",
+    "doc": "Sentencing hearing, Oct. 20, 2025",
+    "cite": "Hearing transcript, Dkt. 603, p. 4",
+    "size": "lg"
+   }
+  },
+  {
+   "say": "Then she sentenced him anyway. One hundred eighty months. Fifteen years in federal prison, for a man who had already run.",
+   "tone": "hype",
+   "show": "Then she sentenced him anyway. 180 months. Fifteen years in federal prison, for a man who had already run.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d573_p01.jpg",
+    "pan": [
+     0.244,
+     0.304
+    ],
+    "hl": [
+     0.0,
+     0.4433,
+     1.0,
+     0.0406
+    ],
+    "kicker": "JUDGMENT · OCT 20, 2025",
+    "title": "180 months, Count 1",
+    "src": "Judgment, Oct. 20, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 573"
+   }
+  },
+  {
+   "say": "His name is Bern-hart Fritch. A jury had convicted him of wire fraud over a celebrity app. Then, the Justice Department says, he drove to Mexico, and the FBI says he ended up in Germany.",
+   "tone": "normal",
+   "show": "His name is Bernhard Fritsch. A jury had convicted him of wire fraud over a celebrity app. Then, the Justice Department says, he drove to Mexico, and the FBI says he ended up in Germany.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ktla_a.mp4",
+    "from": 0.0,
+    "label": "Source: KTLA 5 · FBI adds Fritsch to Most Wanted Fraudsters list · Sept 4, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/abc7_a.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In September, the FBI announced him on its Most Wanted Fraudsters list, with a reward of up to one hundred fifty thousand dollars. And on November thirtieth, a federal judge sentenced the woman the Justice Department says helped him get away.",
+   "tone": "hype",
+   "show": "In September, the FBI announced him on its Most Wanted Fraudsters list, with a reward of up to $150,000. And on November 30, a federal judge sentenced the woman the Justice Department says helped him get away.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ktla_b.mp4",
+    "from": 0.0,
+    "label": "Source: KTLA 5 · FBI adds Fritsch to Most Wanted Fraudsters list · Sept 4, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/abc7_b.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "This is the case of the Malibu chief executive who fled his own sentencing.",
+   "tone": "normal",
+   "scene": {
+    "type": "title",
+    "kicker": "SWORN · CASE 026 · NEW",
+    "title": "The Celebrity-App CEO|Who Fled His Sentencing",
+    "sub": "Convicted of wire fraud Apr 3, 2025 · sentenced in absentia Oct 20, 2025 · wanted by the FBI"
+   }
+  },
+  {
+   "say": "Chapter one. The pitch.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "I",
+    "title": "The Pitch"
+   }
+  },
+  {
+   "say": "Bern-hart Fritch was the chief executive of a company called Star Club. He said it was building an app where celebrities could post endorsements for brands, and share the ad money.",
+   "tone": "normal",
+   "show": "Bernhard Fritsch was the chief executive of a company called StarClub. He said it was building an app where celebrities could post endorsements for brands, and share the ad money.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/mil_a.mp4",
+    "from": 0.0,
+    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/em_a.mp4",
+      "from": 0.0,
+      "label": "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "According to the government's sentencing filing, he promised the money would pay for exactly that. This is the use of proceeds in the term sheet it quotes.",
+   "tone": "normal",
+   "scene": {
+    "type": "quote",
+    "q": "to launch vertically integrated and interactive social media platforms (“Channels”) for talent partners, celebrities and global brands",
+    "case": "StarClub term sheet, as quoted by the government",
+    "doc": "Government's sentencing position",
+    "cite": "U.S. v. Fritsch, Dkt. 552, p. 3",
+    "size": "sm"
+   }
+  },
+  {
+   "say": "And the money came in. Prosecutors say one investment fund manager alone put in more than twenty-two million dollars, over five rounds, between January twenty fourteen and November twenty fifteen.",
+   "tone": "normal",
+   "show": "And the money came in. Prosecutors say one investment fund manager alone put in more than $22 million, over five rounds, between January 2014 and November 2015.",
+   "scene": {
+    "type": "stat",
+    "kicker": "GOVERNMENT'S SENTENCING POSITION · SEPT 29, 2025",
+    "value": "$22.4M",
+    "label": "from one fund manager · five rounds · 2014 to 2015",
+    "src": "Government's sentencing position, Sept. 29, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 552"
+   }
+  },
+  {
+   "say": "What did the investors hear? The government says the jury instructions describe three kinds of statements. That Star Club made fifteen million dollars in revenue in twenty fifteen. That Disney and the firm Yoo-kay-puh were close to buying part or all of Star Club, or partnering with it. And that Access Industries, Credit Suisse and Warner were current investors.",
+   "tone": "normal",
+   "show": "What did the investors hear? The government says the jury instructions describe three kinds of statements. That StarClub made $15 million in revenue in 2015. That Disney and the firm Yucaipa were close to buying part or all of StarClub, or partnering with it. And that Access Industries, Credit Suisse and Warner were current investors.",
+   "scene": {
+    "type": "list",
+    "kicker": "THE ALLEGED FALSE STATEMENTS · JURY INSTRUCTIONS AS SUMMARIZED BY THE GOVERNMENT",
+    "items": [
+     [
+      "1",
+      "StarClub made $15 million in revenue in 2015"
+     ],
+     [
+      "2",
+      "Disney and Yucaipa were on the verge of buying or partnering"
+     ],
+     [
+      "3",
+      "Access Industries, Credit Suisse and Warner were current investors"
+     ]
+    ],
+    "src": "Government's memorandum on remand, Apr. 28, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 524"
+   }
+  },
+  {
+   "say": "The government told the court that representatives of Yoo-kay-puh, Disney, Warner, Access Industries and Credit Suisse testified at trial. It says their testimony showed the deals were fictional, and that the big companies were not investors. It says Star Club made almost no revenue in twenty fourteen, fifteen or sixteen.",
+   "tone": "normal",
+   "show": "The government told the court that representatives of Yucaipa, Disney, Warner, Access Industries and Credit Suisse testified at trial. It says their testimony showed the deals were fictional, and that the big companies were not investors. It says StarClub made almost no revenue in 2014, 2015 or 2016.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d552_p08.jpg",
+    "pan": [
+     0.155,
+     0.215
+    ],
+    "hl": [
+     0.0,
+     0.2767,
+     1.0,
+     0.1963
+    ],
+    "kicker": "WHAT THE GOVERNMENT SAYS THE TRIAL SHOWED",
+    "title": "Fictional deals, no revenue",
+    "src": "Government's sentencing position, Sept. 29, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 552"
+   }
+  },
+  {
+   "say": "That fund manager then brought in others. By the government's count, other investors he recruited put in more than two point three million dollars, and the government says the investors the fund manager recruited lost all the money they invested. The government's own motion put the total Star Club raised at about thirty-five million dollars, between twenty fourteen and twenty sixteen.",
+   "tone": "normal",
+   "show": "That fund manager then brought in others. By the government's count, other investors he recruited put in more than $2.3 million, and the government says the investors the fund manager recruited lost all the money they invested. The government's own motion put the total StarClub raised at about $35 million, between 2014 and 2016.",
+   "scene": {
+    "type": "stat",
+    "kicker": "THE GOVERNMENT'S OWN FIGURE · MOTION OF DEC. 2, 2024",
+    "value": "~$35M",
+    "label": "raised from investors, Jan 2014 to Dec 2016",
+    "src": "Government's motion in limine, Dec. 2, 2024 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 319, p. 2"
+   }
+  },
+  {
+   "say": "Chapter two. The money.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "II",
+    "title": "The Money"
+   }
+  },
+  {
+   "say": "Prosecutors had a word for Star Club. In their sentencing filing, they wrote this.",
+   "tone": "hype",
+   "scene": {
+    "type": "doc",
+    "img": "img/d552_p05.jpg",
+    "pan": [
+     0.241,
+     0.301
+    ],
+    "hl": [
+     0.0,
+     0.3968,
+     1.0,
+     0.1289
+    ],
+    "kicker": "GOVERNMENT'S SENTENCING POSITION",
+    "title": "“Defendant's piggy bank”",
+    "src": "Government's sentencing position, Sept. 29, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 552"
+   },
+   "show": "Prosecutors had a word for StarClub. In their sentencing filing, they wrote this."
+  },
+  {
+   "say": "They said the trial evidence showed he spent investor money on a McLaren that cost two hundred ninety-two thousand dollars, and a Rolls-Royce that cost four hundred five thousand. On Mercedes cars for his ex-wife, his girlfriend and his son. And on more than a million dollars for his Malibu mansion and his yacht, the Madam Moo-zeek.",
+   "tone": "normal",
+   "show": "They said the trial evidence showed he spent investor money on a McLaren that cost $292,000, and a Rolls-Royce that cost $405,000. On Mercedes cars for his ex-wife, his girlfriend and his son. And on more than a million dollars for his Malibu mansion and his yacht, the Madame Musique.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d552_p08.jpg",
+    "pan": [
+     0.508,
+     0.568
+    ],
+    "hl": [
+     0.0,
+     0.6471,
+     1.0,
+     0.1626
+    ],
+    "kicker": "WHAT THE GOVERNMENT SAYS THE TRIAL SHOWED",
+    "title": "McLaren, Rolls-Royce, mansion, yacht",
+    "src": "Government's sentencing position, Sept. 29, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 552"
+   }
+  },
+  {
+   "say": "The indictment went further. It alleged he caused more than seven point nine million dollars to move out of Star Club into accounts he controlled, among them a music company, a company called U-S Master-tek, and a company named for the mansion's own address.",
+   "tone": "normal",
+   "show": "The indictment went further. It alleged he caused more than $7.9 million to move out of StarClub into accounts he controlled, among them a music company, a company called US Mastertec, and a company named for the mansion's own address.",
+   "scene": {
+    "type": "stat",
+    "kicker": "THE INDICTMENT ALLEGED · AS SUMMARIZED BY THE GOVERNMENT",
+    "value": "$7.9M+",
+    "label": "moved to non-StarClub accounts he controlled",
+    "src": "Government's motion in limine, Dec. 2, 2024 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 319, p. 2"
+   }
+  },
+  {
+   "say": "The mansion was at 3229 Rahm-bluh Pah-see-fee-co in Malibu. This is a real-estate listing video for the property.",
+   "tone": "normal",
+   "show": "The mansion was at 3229 Rambla Pacifico in Malibu. This is a real-estate listing video for the property.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/cb_a.mp4",
+    "from": 0.0,
+    "label": "Source: Coldwell Banker Realty · listing video, 3229/3227 Rambla Pacifico, Malibu · June 2025"
+   }
+  },
+  {
+   "say": "By July twenty seventeen, the filing says, Star Club's bank accounts held less than one hundred thousand dollars. The fund manager's investment, it adds, never paid a return.",
+   "tone": "calm",
+   "show": "By July 2017, the filing says, StarClub's bank accounts held less than $100,000. The fund manager's investment, it adds, never paid a return.",
+   "scene": {
+    "type": "stat",
+    "kicker": "GOVERNMENT'S SENTENCING POSITION",
+    "value": "< $100K",
+    "label": "left in StarClub's accounts by July 2017, the government says",
+    "src": "Government's sentencing position, Sept. 29, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 552"
+   }
+  },
+  {
+   "say": "Chapter three. The undercover investor.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "III",
+    "title": "The Undercover Investor"
+   }
+  },
+  {
+   "say": "In the spring of twenty seventeen, prosecutors say, Fritch pitched a new investor. The investor was an undercover FBI agent. According to the government, he was trying to raise twenty-five million dollars.",
+   "tone": "hype",
+   "show": "In the spring of 2017, prosecutors say, Fritsch pitched a new investor. The investor was an undercover FBI agent. According to the government, he was trying to raise $25 million.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d524_p07.jpg",
+    "pan": [
+     0.189,
+     0.249
+    ],
+    "hl": [
+     0.0,
+     0.3778,
+     1.0,
+     0.0615
+    ],
+    "kicker": "GOVERNMENT FILING · APR 28, 2025",
+    "title": "A pitch to an undercover agent",
+    "src": "Government's memorandum on remand, Apr. 28, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 524"
+   }
+  },
+  {
+   "say": "On May twenty-fourth, at Star Club's office, the meeting was recorded. In a transcript the government filed, the undercover agent asks what Star Club has in the bank.",
+   "tone": "normal",
+   "show": "On May twenty-fourth, at StarClub's office, the meeting was recorded. In a transcript the government filed, the undercover agent asks what StarClub has in the bank.",
+   "scene": {
+    "type": "quote",
+    "q": "We have two million in the bank and we burn six-hundred and twenty thousand.",
+    "case": "Bernhard Fritsch, recorded meeting, May 24, 2017",
+    "doc": "Draft transcript filed by the government",
+    "cite": "U.S. v. Fritsch, Dkt. 319, p. 6",
+    "size": "md"
+   }
+  },
+  {
+   "say": "The government says that by late May twenty seventeen, Star Club had less than five hundred thousand dollars across all of its known accounts. Asked about salaries, the transcript has him saying this.",
+   "tone": "normal",
+   "show": "The government says that by late May 2017, StarClub had less than $500,000 across all of its known accounts. Asked about salaries, the transcript has him saying this.",
+   "scene": {
+    "type": "quote",
+    "q": "Ten thousand a month. Ten thousand a month, ten thousand a month, ten thousand a month.",
+    "case": "Bernhard Fritsch, recorded meeting, May 24, 2017",
+    "doc": "Draft transcript filed by the government",
+    "cite": "U.S. v. Fritsch, Dkt. 319, p. 5",
+    "size": "md"
+   }
+  },
+  {
+   "say": "And in a separate conversation recorded by the original investor, prosecutors say Fritch offered to send him a share of whatever the new investor paid in.",
+   "tone": "normal",
+   "show": "And in a separate conversation recorded by the original investor, prosecutors say Fritsch offered to send him a share of whatever the new investor paid in.",
+   "scene": {
+    "type": "quote",
+    "q": "if he’s good for 25 million … let me get you maybe 20 percent of that back, 25 percent",
+    "case": "Bernhard Fritsch, recorded conversation, May 24, 2017",
+    "doc": "Draft transcript filed by the government",
+    "cite": "U.S. v. Fritsch, Dkt. 319, p. 7",
+    "size": "md"
+   }
+  },
+  {
+   "say": "On August second, twenty seventeen, agents executed a search warrant at Star Club, and a criminal complaint was filed. Fritch sat for a recorded interview, with two lawyers beside him. A transcript the government later filed in court shows an agent asking about the money.",
+   "tone": "normal",
+   "show": "On August 2, 2017, agents executed a search warrant at StarClub, and a criminal complaint was filed. Fritsch sat for a recorded interview, with two lawyers beside him. A transcript the government later filed in court shows an agent asking about the money.",
+   "scene": {
+    "type": "timeline",
+    "kicker": "U.S. v. FRITSCH · 2017",
+    "events": [
+     {
+      "date": "MAY 24, 2017",
+      "text": "Recorded meeting with an undercover FBI agent"
+     },
+     {
+      "date": "AUG 2, 2017",
+      "text": "Search warrant at StarClub · complaint filed · recorded FBI interview"
+     },
+     {
+      "date": "AUG 2017",
+      "text": "Arrest, per the government"
+     }
+    ],
+    "at": 1,
+    "src": "Dkt. 1, 319, 319-11, 524"
+   }
+  },
+  {
+   "say": "The agent repeated what Fritch had told him about a company called Greenwich Music: a million dollars a year to the company, and two hundred twenty thousand to him. Then the agent asked this.",
+   "tone": "normal",
+   "show": "The agent repeated what Fritsch had told him about a company called Greenwich Music: a million dollars a year to the company, and $220,000 to him. Then the agent asked this.",
+   "scene": {
+    "type": "quote",
+    "q": "where’s the other seven hundred and eighty thousand going?",
+    "case": "FBI special agent, recorded interview, Aug. 2, 2017",
+    "doc": "Transcript filed by the government",
+    "cite": "U.S. v. Fritsch, Dkt. 319-11, p. 53",
+    "size": "md"
+   }
+  },
+  {
+   "say": "Fritch's answer, in the same transcript, was short.",
+   "tone": "normal",
+   "scene": {
+    "type": "quote",
+    "q": "Uh, it’s travel, uh medical.",
+    "case": "Bernhard Fritsch, in reply",
+    "doc": "Same transcript, as filed by the government",
+    "cite": "U.S. v. Fritsch, Dkt. 319-11, p. 53",
+    "size": "lg"
+   },
+   "show": "Fritsch's answer, in the same transcript, was short."
+  },
+  {
+   "say": "Chapter four. Eight years.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "IV",
+    "title": "Eight Years"
+   }
+  },
+  {
+   "say": "Then came the wait. Fritch was released on a bond. The government says the bond was seven point four million dollars, secured mostly by a deed of trust on the Malibu mansion. The trial was set, and moved, and set again. It started in March twenty twenty-five, nearly eight years after the arrest.",
+   "tone": "normal",
+   "show": "Then came the wait. Fritsch was released on a bond. The government says the bond was $7.4 million, secured mostly by a deed of trust on the Malibu mansion. The trial was set, and moved, and set again. It started in March 2025, nearly eight years after the arrest.",
+   "scene": {
+    "type": "stat",
+    "kicker": "THE APPEARANCE BOND, PER THE GOVERNMENT",
+    "value": "$7.4M",
+    "label": "mostly secured by a deed of trust on the Malibu mansion",
+    "src": "Government's memorandum on remand, Apr. 28, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 524"
+   }
+  },
+  {
+   "say": "After the verdict, prosecutors told the court that before trial he had broken the terms of that bond. They said that in December twenty twenty-two he moved the mansion's title into a company he controlled, without telling the court, and that the company took out a five-and-a-half-million-dollar loan against the house. In October twenty twenty-four, they said, that company filed for bankruptcy.",
+   "tone": "normal",
+   "show": "After the verdict, prosecutors told the court that before trial he had broken the terms of that bond. They said that in December 2022 he moved the mansion's title into a company he controlled, without telling the court, and that the company took out a $5.5 million loan against the house. In October 2024, they said, that company filed for bankruptcy.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d524_p10.jpg",
+    "pan": [
+     0.055,
+     0.115
+    ],
+    "hl": [
+     0.0,
+     0.2459,
+     1.0,
+     0.0588
+    ],
+    "kicker": "GOVERNMENT FILING · APR 28, 2025 · ALLEGATIONS",
+    "title": "The mansion and the bond",
+    "src": "Government's memorandum on remand, Apr. 28, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 524"
+   }
+  },
+  {
+   "say": "Chapter five. The verdict.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "V",
+    "title": "The Verdict"
+   }
+  },
+  {
+   "say": "April third, twenty twenty-five. After a three-week trial, the jury found Bern-hart Fritch guilty of wire fraud, count one.",
+   "tone": "hype",
+   "show": "April 3, 2025. After a three-week trial, the jury found Bernhard Fritsch guilty of wire fraud, count one.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/em_b.mp4",
+    "from": 0.0,
+    "label": "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
+   }
+  },
+  {
+   "say": "On count two, a separate wire in January twenty sixteen, the jury acquitted him. The judge's later judgment dismissed the remaining counts. One conviction. That was enough for a statutory maximum of twenty years.",
+   "tone": "normal",
+   "show": "On count two, a separate wire in January 2016, the jury acquitted him. The judge's later judgment dismissed the remaining counts. One conviction. That was enough for a statutory maximum of twenty years.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d524_p06.jpg",
+    "pan": [
+     0.702,
+     0.762
+    ],
+    "hl": [
+     0.0,
+     0.8828,
+     1.0,
+     0.0784
+    ],
+    "kicker": "GOVERNMENT FILING · APR 28, 2025",
+    "title": "Count one: guilty. Count two: acquitted.",
+    "src": "Government's memorandum on remand, Apr. 28, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 524"
+   }
+  },
+  {
+   "say": "Prosecutors asked the judge to take him into custody that day. The judge asked for briefs, and set a hearing for June second. Fritch stayed free until then. Prosecutors later wrote that, after the verdict, he promised the court he would absolutely not leave the jurisdiction.",
+   "tone": "normal",
+   "show": "Prosecutors asked the judge to take him into custody that day. The judge asked for briefs, and set a hearing for June 2. Fritsch stayed free until then. Prosecutors later wrote that, after the verdict, he promised the court he would “absolutely” not leave the jurisdiction.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d552_p05.jpg",
+    "pan": [
+     0.359,
+     0.419
+    ],
+    "hl": [
+     0.0,
+     0.4978,
+     1.0,
+     0.1625
+    ],
+    "kicker": "GOVERNMENT'S SENTENCING POSITION",
+    "title": "After the verdict: “absolutely”",
+    "src": "Government's sentencing position, Sept. 29, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 552"
+   }
+  },
+  {
+   "say": "Chapter six. The flight.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "VI",
+    "title": "The Flight"
+   }
+  },
+  {
+   "say": "June second, twenty twenty-five. The hearing. The clerk's minutes are short.",
+   "tone": "hype",
+   "show": "June 2, 2025. The hearing. The clerk's minutes are short.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d536_p01.jpg",
+    "pan": [
+     0.273,
+     0.333
+    ],
+    "hl": [
+     0.0,
+     0.4624,
+     1.0,
+     0.0616
+    ],
+    "kicker": "CRIMINAL MINUTES · JUNE 2, 2025",
+    "title": "“No appearance is made by defendant”",
+    "src": "Criminal minutes, June 2, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 536"
+   }
+  },
+  {
+   "say": "The Justice Department says Fritch left the United States by car that day and crossed the border into Mexico. The FBI says he went to Los Mo-chees, in Sin-uh-lo-uh. A federal arrest warrant was issued the next day.",
+   "tone": "normal",
+   "show": "The Justice Department says Fritsch left the United States by car that day and crossed the border into Mexico. The FBI says he went to Los Mochis, in Sinaloa. A federal arrest warrant was issued the next day.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/mil_c.mp4",
+    "from": 0.0,
+    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/zam_a.mp4",
+      "from": 0.0,
+      "label": "Source: Benjamín Zamora TV · FBI seeks Fritsch · Sept 8, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In September, the FBI says, Mexican law enforcement detained him, and found false identification. He was released from immigration custody, and ordered to check in with the immigration court in Mexico every two weeks. On October sixth, the FBI says, he fled to Munich, Germany.",
+   "tone": "hype",
+   "show": "In September, the FBI says, Mexican law enforcement detained him, and found false identification. He was released from immigration custody, and ordered to check in with the immigration court in Mexico every two weeks. On October 6, the FBI says, he fled to Munich, Germany.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/mil_d.mp4",
+    "from": 0.0,
+    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/zam_b.mp4",
+      "from": 0.0,
+      "label": "Source: Benjamín Zamora TV · FBI seeks Fritsch · Sept 8, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/mil_e.mp4",
+      "from": 0.0,
+      "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutors say he did not do it alone. Lucinda Wyst Muh-nair-uh, a Malibu woman and former actress, had been in the courtroom when the verdict was read. The Justice Department says that from June to September twenty twenty-five she helped him hide. She lied to FBI agents, saying she had not spoken to him within a day of the hearing.",
+   "tone": "normal",
+   "show": "Prosecutors say he did not do it alone. Lucinda Weist Manera, a Malibu woman and former actress, had been in the courtroom when the verdict was read. The Justice Department says that from June to September 2025 she helped him hide. She lied to FBI agents, saying she had not spoken to him within a day of the hearing.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_nov30.jpg",
+    "pan": [
+     0.0,
+     0.25
+    ],
+    "kicker": "RE-TYPESET FROM THE JUSTICE DEPARTMENT'S NOVEMBER 30, 2026 RELEASE",
+    "title": "Helping him hide",
+    "src": "U.S. Attorney's Office, C.D. Cal., press release, Nov. 30, 2026 (re-typeset)"
+   }
+  },
+  {
+   "say": "She made at least ten payments, about seventy-four hundred seventy-five dollars in all, to a third party, knowing Fritch was hiding at that person's home. She authorized a five hundred thirty-four dollar charge for his hotel stay in Mexico. And in September she searched the internet for how he could leave Mexico and travel to Germany, which generally prohibits extraditing its own citizens.",
+   "tone": "normal",
+   "show": "She made at least 10 payments, about $7,475 in all, to a third party, knowing Fritsch was hiding at that person's home. She authorized a $534 charge for his hotel stay in Mexico. And in September she searched the internet for how he could leave Mexico and travel to Germany, which generally prohibits extraditing its own citizens.",
+   "scene": {
+    "type": "list",
+    "kicker": "WHAT THE JUSTICE DEPARTMENT SAYS SHE DID · JUNE TO SEPT 2025",
+    "items": [
+     [
+      "10",
+      "payments, about $7,475, to a third party hiding him"
+     ],
+     [
+      "$534",
+      "charge for his hotel stay in Mexico"
+     ],
+     [
+      "SEPT 2025",
+      "internet search for how he could leave Mexico for Germany"
+     ]
+    ],
+    "src": "U.S. Attorney's Office, C.D. Cal., press release, Nov. 30, 2026 (re-typeset)"
+   }
+  },
+  {
+   "say": "Chapter seven. Sentenced without him.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "VII",
+    "title": "Sentenced Without Him"
+   }
+  },
+  {
+   "say": "October twentieth. Fritch's lawyers asked the judge to wait until he could be brought to court. The judge refused, and explained why.",
+   "tone": "normal",
+   "show": "October 20. Fritsch's lawyers asked the judge to wait until he could be brought to court. The judge refused, and explained why.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d603_p04.jpg",
+    "pan": [
+     0.363,
+     0.423
+    ],
+    "hl": [
+     0.0,
+     0.5171,
+     1.0,
+     0.1315
+    ],
+    "kicker": "SENTENCING HEARING · OCT 20, 2025",
+    "title": "“Deliberately and voluntarily chose not to be here”",
+    "src": "Sentencing hearing transcript, Oct. 20, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 603"
+   }
+  },
+  {
+   "say": "How does a judge get to fifteen years? The government's filing lists the adjustments. Twenty-two points because the loss was more than twenty-five million dollars. Two for ten or more victims. Two for sophisticated means. Two for obstruction of justice. Minus two, because he had no criminal record. The filing says they add up to a range of one hundred thirty-five to one hundred sixty-eight months. The government asked for one hundred eighty, citing obstruction, and the judge agreed.",
+   "tone": "normal",
+   "show": "How does a judge get to fifteen years? The government's filing lists the adjustments. 22 points because the loss was more than $25 million. 2 for ten or more victims. 2 for sophisticated means. 2 for obstruction of justice. Minus 2, because he had no criminal record. The filing says they add up to a range of 135 to 168 months. The government asked for 180, citing obstruction, and the judge agreed.",
+   "scene": {
+    "type": "list",
+    "kicker": "THE GOVERNMENT'S GUIDELINES ADJUSTMENTS · RANGE 135–168 MONTHS · IT ASKED FOR 180",
+    "items": [
+     [
+      "+22",
+      "loss of more than $25 million"
+     ],
+     [
+      "+2",
+      "ten or more victims"
+     ],
+     [
+      "+2",
+      "sophisticated means"
+     ],
+     [
+      "+2",
+      "obstruction of justice"
+     ],
+     [
+      "−2",
+      "zero-point offender"
+     ]
+    ],
+    "src": "Government's sentencing position, Sept. 29, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 552"
+   }
+  },
+  {
+   "say": "The defense argued that the acquittal on count two should limit what counted as loss, and who counted as a victim. The judge said no. She still removed one investor's million-dollar loss from the loss and restitution figures, and found the loss was above twenty-five million dollars anyway.",
+   "tone": "normal",
+   "scene": {
+    "type": "quote",
+    "q": "The Court disagrees with the defendant based on the facts in this case and the evidence submitted.",
+    "case": "U.S. District Judge Dale S. Fischer",
+    "doc": "Sentencing hearing, Oct. 20, 2025",
+    "cite": "Hearing transcript, Dkt. 603, p. 20",
+    "size": "md"
+   }
+  },
+  {
+   "say": "Fifteen years in prison, the sentence prosecutors had asked for. A thirty-five thousand dollar fine. Three years of supervised release after that. A week later, an amended judgment set restitution at twenty-six million, eight hundred six thousand, nine hundred one dollars.",
+   "tone": "hype",
+   "show": "Fifteen years in prison, the sentence prosecutors had asked for. A $35,000 fine. Three years of supervised release after that. A week later, an amended judgment set restitution at $26,806,901.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d576_p02.jpg",
+    "pan": [
+     0.502,
+     0.562
+    ],
+    "hl": [
+     0.0,
+     0.7081,
+     1.0,
+     0.0275
+    ],
+    "kicker": "AMENDED JUDGMENT · OCT 27, 2025",
+    "title": "Restitution: $26,806,901.30",
+    "src": "Amended judgment, Oct. 27, 2025 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 576"
+   }
+  },
+  {
+   "say": "Chapter eight. Still gone.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "VIII",
+    "title": "Still Gone"
+   }
+  },
+  {
+   "say": "In April twenty twenty-six, the Ninth Circuit dismissed his appeal. The Justice Department says the reason was his fugitive status: a fugitive defendant is generally not entitled to a decision on the merits of his claims.",
+   "tone": "normal",
+   "show": "In April 2026, the Ninth Circuit dismissed his appeal. The Justice Department says the reason was his fugitive status: a fugitive defendant is generally not entitled to a decision on the merits of his claims.",
+   "scene": {
+    "type": "quote",
+    "q": "a fugitive criminal defendant is generally not entitled to a decision on the merits of his claims",
+    "case": "U.S. Attorney's Office, C.D. Cal., describing the Ninth Circuit's dismissal",
+    "doc": "Press release, Nov. 30, 2026",
+    "cite": "justice.gov/usao-cdca",
+    "size": "sm"
+   }
+  },
+  {
+   "say": "Then the money. On July sixth, twenty twenty-six, the judge entered judgment against Fritch for the bond he forfeited. Seven million, four hundred thirty-nine thousand, one hundred twenty-nine dollars and seven cents. The order says the defendant remains at large.",
+   "tone": "normal",
+   "show": "Then the money. On July 6, 2026, the judge entered judgment against Fritsch for the bond he forfeited. $7,439,129.07. The order says the defendant remains at large.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d657_p01.jpg",
+    "pan": [
+     0.38,
+     0.44
+    ],
+    "hl": [
+     0.0,
+     0.5717,
+     1.0,
+     0.0561
+    ],
+    "kicker": "JUDGMENT · JULY 6, 2026",
+    "title": "Forfeited bond: $7,439,129.07",
+    "src": "Order and judgment on bail bond forfeiture, July 6, 2026 · U.S. v. Fritsch, No. 2:17-cr-00520-DSF (C.D. Cal.) · Dkt. 656, 657"
+   }
+  },
+  {
+   "say": "In June twenty twenty-six, FBI Director Patel announced a new Most Wanted Fraudsters list. By September fourteenth, the FBI said a sixth person from the list had been captured.",
+   "tone": "normal",
+   "show": "In June 2026, FBI Director Patel announced a new Most Wanted Fraudsters list. By September 14, the FBI said a sixth person from the list had been captured.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fbi_a.mp4",
+    "from": 0.0,
+    "label": "Source: FBI · Director Patel launches the Most Wanted Fraudsters list · June 4, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/cbs_a.mp4",
+      "from": 0.0,
+      "label": "Source: CBS Chicago · FBI announces Most Wanted Fraudsters list · June 4, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In early September, the FBI announced Bern-hart Fritch. The FBI offers up to one hundred fifty thousand dollars for information leading to his arrest and conviction, and says he is believed to be living in or near Munich.",
+   "tone": "hype",
+   "show": "In early September, the FBI announced Bernhard Fritsch. The FBI offers up to $150,000 for information leading to his arrest and conviction, and says he is believed to be living in or near Munich.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ktla_a.mp4",
+    "from": 7.96,
+    "label": "Source: KTLA 5 · FBI adds Fritsch to Most Wanted Fraudsters list · Sept 4, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/abc7_a.mp4",
+      "from": 7.96,
+      "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And on November thirtieth, Judge Fischer sentenced Lucinda Wyst Muh-nair-uh, sixty-three, to eighteen months in federal prison and fined her ten thousand dollars. She had pleaded guilty on June twenty-ninth to one count of being an accessory after the fact.",
+   "tone": "normal",
+   "show": "And on November 30, Judge Fischer sentenced Lucinda Weist Manera, 63, to 18 months in federal prison and fined her $10,000. She had pleaded guilty on June 29 to one count of being an accessory after the fact.",
+   "scene": {
+    "type": "verdict",
+    "kicker": "U.S. v. MANERA · NOV 30, 2026",
+    "stamp": "SENTENCED",
+    "big": "18 months",
+    "sub": "accessory after the fact · plea of guilty June 29, 2026 · $10,000 fine",
+    "neutral": false
+   }
+  },
+  {
+   "say": "Nothing in the Justice Department's November thirtieth release reports that Fritch has been caught. Fifteen years, twenty-six million dollars in restitution, and an empty chair. Germany does not extradite its own citizens, prosecutors say. Should it?",
+   "tone": "calm",
+   "show": "Nothing in the Justice Department's November 30 release reports that Fritsch has been caught. Fifteen years, $26.8 million in restitution, and an empty chair. Germany does not extradite its own citizens, prosecutors say. Should it?",
+   "scene": {
+    "type": "clip",
+    "file": "footage/abc7_a.mp4",
+    "from": 16.51,
+    "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/mil_a.mp4",
+      "from": 6.98,
+      "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Should countries hand over their own citizens to face trial abroad? Tell us in the comments.",
+   "tone": "normal",
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}

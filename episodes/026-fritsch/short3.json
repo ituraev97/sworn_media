@@ -1,0 +1,60 @@
+{
+ "title": "18 Months: Ex-Actress Who Helped Fritsch Flee Sentenced #shorts",
+ "template": "timeline · fresh news",
+ "lines": [
+  {
+   "say": "Eighteen months in prison. For helping a convicted fraudster run from his own sentence.",
+   "tone": "hype",
+   "show": "18 months in prison. For helping a convicted fraudster run from his own sentence.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_bond.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "SENTENCED NOV 30",
+    "number": "18 MONTHS",
+    "label": "FORMER ACTRESS|HELPED HIM FLEE"
+   }
+  },
+  {
+   "say": "The Justice Department says she lied to FBI agents, paid someone hiding him in Mexico, and searched how he could reach Germany.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/mil_b.mp4",
+    "from": 3.0,
+    "label": "Source: MILENIO · report on Fritsch and the Malibu mansion · Sept 9, 2026"
+   }
+  },
+  {
+   "say": "At least ten payments, about seventy-five hundred dollars. And a five hundred thirty-four dollar hotel charge in Mexico.",
+   "tone": "normal",
+   "show": "At least 10 payments, about $7,475. And a $534 hotel charge in Mexico.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/zam_b.mp4",
+    "from": 3.0,
+    "label": "Source: Benjamín Zamora TV · FBI seeks Fritsch · Sept 8, 2026"
+   }
+  },
+  {
+   "say": "The man she helped, Bern-hart Fritch, was sentenced in absentia to fifteen years. The FBI lists him as wanted.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ktla_b.mp4",
+    "from": 2.0,
+    "label": "Source: KTLA 5 · FBI adds Fritsch to Most Wanted Fraudsters list · Sept 4, 2026"
+   },
+   "show": "The man she helped, Bernhard Fritsch, was sentenced in absentia to fifteen years. The FBI lists him as wanted."
+  },
+  {
+   "say": "Was eighteen months enough?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

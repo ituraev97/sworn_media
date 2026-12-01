@@ -174,3 +174,8 @@
 - Voice `sworn` for 025 ready after ~2 h (run `025v2`, 61 long lines, no Kokoro). Build env needed `pip install soundfile numpy pillow scipy`. Build ≈ 55 min; `finalize.py` 1440p ≈ 35 min. voicecheck 111.9 Hz PASS; -14.1 LUFS; footage_share 58.4 % (66 clip blocks, 0 missing).
 - Uploaded through the relay (long `3_16deUa0xU`; Shorts `ZYn1YMZ1Hv4`, `hU3u31p0AjM`, `uRTzKhWE9T0`, `7cY4gn5mdN4`): ALL FIVE HELD private by the relay's QA gate. Long: music too loud (voice only 10.2 dB over background, need ≥ 12), repeated shots 52 % (max 15), one picture 19 % (max 12), frame 0 black (warn). Shorts: music too loud (10.2–11.3 dB), real picture fills only ~40 % of 9:16 (old pipeline template; the 1080x1180 window layout is in tools/cinema/vertical.py, not in pipeline/make.sh), 52–64 % of frames show ≥ 3 text blocks (warn).
 - To pass: (1) remix with music ≥ 2 dB lower (audio-only, `-c:v copy`); (2) long needs more DISTINCT footage/stills (order ~30 extra clips so DOJ-press-conference frames are not reused) — repeat/top-visual are content, not encode, problems; (3) rebuild Shorts with tools/cinema/vertical.py. Do not re-upload before these are fixed (daily upload quota).
+
+## Notes from run 2026-12-01 (Tuesday, long 026 Fritsch)
+- fbi.gov is Cloudflare-blocked -> no lawful face; thumbnails from real document panels. RECAP gave full docket.
+- Independent fact-check found 34 fixes incl. leak of private victim's name in doc images; redact.py extended. Always run it.
+- Voice (RUN 026) and footage (RUN 026) relays both did not answer for hours (footage "server offline", TTS "pending"). Build cannot start without voice; no Kokoro fallback.

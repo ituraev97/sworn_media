@@ -1,0 +1,60 @@
+{
+ "title": "\"Ten Thousand a Month\": A CEO's Recorded Pitch #shorts",
+ "template": "quote · documents",
+ "lines": [
+  {
+   "say": "Ten thousand dollars a month. That is what a startup chief executive said, on a recording, he and his executives each earned.",
+   "tone": "hype",
+   "show": "$10,000 a month. That is what a startup chief executive said, on a recording, he and his executives each earned.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_door.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "RECORDED PITCH · 2017",
+    "number": "$10K/MO",
+    "label": "WHAT HE SAID|WHAT PROSECUTORS SAY"
+   }
+  },
+  {
+   "say": "The indictment alleged that Fritch caused more than seven point nine million dollars of Star Club money to move to accounts he controlled.",
+   "tone": "normal",
+   "show": "The indictment alleged that Fritsch caused more than $7.9 million of StarClub money to move to accounts he controlled.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/em_c.mp4",
+    "from": 2.0,
+    "label": "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
+   }
+  },
+  {
+   "say": "He said Star Club had two million in the bank. The government says it had under five hundred thousand.",
+   "tone": "normal",
+   "show": "He said StarClub had $2 million in the bank. The government says it had under $500,000.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/em_d.mp4",
+    "from": 2.0,
+    "label": "Source: EM News · report on the Fritsch verdict · Apr 5, 2025"
+   }
+  },
+  {
+   "say": "A jury convicted him of wire fraud. Then he fled. The FBI put him on its Most Wanted Fraudsters list.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/abc7_a.mp4",
+    "from": 4.0,
+    "label": "Source: ABC7 Los Angeles · Malibu man on FBI Most Wanted Fraudsters list · Sept 4, 2026"
+   }
+  },
+  {
+   "say": "What would you have asked him?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}
