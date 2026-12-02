@@ -1,0 +1,68 @@
+{
+ "title": "Governor: Lawmakers Should Consider Impeaching WV Auditor #shorts",
+ "template": "footage-led · reaction",
+ "lines": [
+  {
+   "say": "The governor of West Virginia wants lawmakers to consider impeaching the State Auditor.",
+   "tone": "hype",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_cover.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTED NOV 16",
+    "number": "IMPEACH?",
+    "label": "MARK HUNT|WV STATE AUDITOR"
+   }
+  },
+  {
+   "say": "Governor Patrick Morris-ee made the call within days of the federal indictment of Mark Hunt.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wsaz_gov_01.mp4",
+    "from": 2.0,
+    "label": "Source: WSAZ NewsChannel 3 · governor calls for impeachment consideration · Nov 17, 2026"
+   },
+   "show": "Governor Patrick Morrisey made the call within days of the federal indictment of Mark Hunt."
+  },
+  {
+   "say": "The House Speaker called for Hunt to resign within an hour of the announcement, West Virginia Watch reported.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wowk_gov_01.mp4",
+    "from": 10.0,
+    "label": "Source: WOWK 13 News · governor calls on the House to consider impeachment · Nov 17, 2026"
+   }
+  },
+  {
+   "say": "Hunt said he is innocent, and that he will keep serving. An indictment is an allegation; he is presumed innocent.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_gov_01.mp4",
+    "from": 20.0,
+    "label": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 19, 2026"
+   }
+  },
+  {
+   "say": "WV MetroNews reports the House could begin impeachment proceedings in January 2027.",
+   "tone": "calm",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_gov_03.mp4",
+    "from": 30.0,
+    "label": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 19, 2026"
+   }
+  },
+  {
+   "say": "Should he resign before trial?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+# Footage sources (YouTube Data API metadata, retrieved Dec 2, 2026)
+UPROoVkZmAY | USAOSDWV (official U.S. Attorney's Office S.D. W.Va. channel) | 2026-11-16 | "Federal Grand Jury Indicts West Virginia State Auditor Mark Hunt and Office Employees" (press conference video; the DOJ release links to it)
+Sai55d0ZsXQ | WCHS-TV | 2026-11-16 | "Federal prosecutors discuss indictment of West Virginia state auditor"
+hCKhZG10-FE | WOWK 13 News | 2026-11-16 | "West Virginia Auditor Mark Hunt federally indicted on alleged tax deeds scheme"
+cf8708RHOQ0 | WSAZ NewsChannel 3 | 2026-11-16 | "W.Va. State Auditor Mark Hunt indicted by a federal grand jury"
+_PbpvmCYxS4 | WSAZ NewsChannel 3 | 2026-11-17 | "West Virginia State Auditor Mark Hunt faces federal charges"
+F1FZwznMDHs | WOWK 13 News | 2026-11-16 | "West Virginia Auditor Mark Hunt federally indicted in connection with delinquent property scheme"
+G4BV0-aasIY | WOWK 13 News | 2026-11-16 | "West Virginia Auditor Mark Hunt federally indicted on alleged tax deeds scheme"
+uMutj_j7h5Y | WCHS-TV | 2026-11-17 | "West Virginia state auditor, office employees indicted in theft, fraud investigation"
+HXSbRR1iD10 | WBOY 12 News | 2026-11-17 | "Mark Hunt issues statement amid indictment, calls for impeachment"
+25UJ3roaBY0 | WCHS-TV | 2026-11-30 | "West Virginia state auditor pleads not guilty in federal theft, fraud investigation"
+gTDAkxEZzog | WOWK 13 News | 2026-11-30 | "Mark Hunt and alleged co-conspirators pled not guilty"
+RmXWz4kSJU4 | WSAZ NewsChannel 3 | 2026-12-01 (UTC) | "W.Va. State Auditor Mark Hunt pleads not guilty to federal fraud charges"
+J_StMMC9i1E | WVNews | 2026-11-30 | "West Virginia State Auditor Mark Hunt Pleads Not Guilty to 10 Federal Charges"
+MoX1kDnvTNc | WCHS-TV | 2026-11-19 | "West Virginia governor calls for lawmakers to consider impeachment of state auditor"
+5NfxKos8-p8 | WCHS-TV | 2026-11-18 | same title
+UEh0eyGMTP8 | WSAZ NewsChannel 3 | 2026-11-17 | "Gov. Morrisey calls for impeachment consideration of W.Va. Auditor Mark Hunt"
+fG4nxKufVpM | WOWK 13 News | 2026-11-17 | "Morrisey calls on West Virginia House to consider Hunt impeachment amid second investigation"
+VeHQZkI50Y0 | WCHS-TV | 2026-11-10 | "Lawmaker calls for immediate resignation of West Virginia auditor over deed controversy"
+PVR-reCCcZY | Infinite Destinations | 2024-05-04 | "Charleston, West Virginia - [4K] Drone Tour"

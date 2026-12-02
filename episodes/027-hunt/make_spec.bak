@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Episode 027 — Mark Hunt, West Virginia State Auditor: indicted Nov 16, 2026 (10 counts), pleaded not guilty Nov 30, 2026; trial set Feb 2, 2027.
+Case: U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.).  usage: make_spec.py <workdir> > episode.json  (needs <workdir>/footage/*.mp4)
+A line = (say, kind, payload, show, tone): "G" graphic scene (optional clips -> cutaway after the graphic), "C" list of clip names cut into <= ~8 s shots."""
+import json, os, subprocess, sys
+HERE = os.path.dirname(os.path.abspath(__file__)); W = sys.argv[1]
+HL = json.load(open(os.path.join(HERE, "hl.json")))
+CR = "U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.)"
+SI = "Indictment, Nov. 16, 2026 · " + CR + " · Dkt. 1"
+SD = "U.S. Attorney's Office, S.D. W.Va., press release, Nov. 16, 2026 (re-typeset)"
+def doc(key, kicker, title, src, pan=None):
+    img, a, b = HL[key]
+    if pan is None:
+        c = a + (b - a) / 2; pan = [max(0.0, round(c - 0.22, 3)), max(0.0, round(c - 0.16, 3))]
+    return dict(type="doc", img=f"img/{img}.jpg", pan=pan, hl=[0.0, a, 1.0, round(b - a, 4)], kicker=kicker, title=title, src=src)
+LB = {
+ "doj_pc": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026",
+ "wchs_pc": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026",
+ "wowk_rep": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026",
+ "wowk_ind": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026",
+ "wowk_g4": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026",
+ "wsaz_pc": "Source: WSAZ NewsChannel 3 · Hunt indicted by a federal grand jury · Nov 16, 2026",
+ "wsaz_fed": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026",
+ "wchs_ind": "Source: WCHS-TV · state auditor and office employees indicted · Nov 17, 2026",
+ "wbmoy": "Source: WBOY 12 News · Hunt issues statement after the indictment · Nov 17, 2026",
+ "wchs_plea": "Source: WCHS-TV · state auditor pleads not guilty · Nov 30, 2026",
+ "wowk_plea": "Source: WOWK 13 News · Hunt and co-defendants plead not guilty · Nov 30, 2026",
+ "wsaz_plea": "Source: WSAZ NewsChannel 3 · Hunt pleads not guilty to federal charges · Nov 30, 2026",
+ "wvn_plea": "Source: WVNews · Hunt pleads not guilty to 10 federal charges · Nov 30, 2026",
+ "wchs_gov2": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 17, 2026",
+ "wchs_gov": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 17, 2026",
+ "wsaz_gov": "Source: WSAZ NewsChannel 3 · governor calls for impeachment consideration · Nov 17, 2026",
+ "wowk_gov": "Source: WOWK 13 News · governor calls on the House to consider impeachment · Nov 17, 2026",
+ "wchs_res": "Source: WCHS-TV · lawmaker calls for the auditor's resignation over the deed controversy · Nov 10, 2026",
+ "capitol": "Charleston, W.Va. · drone footage (2024) · Source: Infinite Destinations",
+}
+def label(n):
+    for k, v in sorted(LB.items(), key=lambda kv: -len(kv[0])):
+        if n.startswith(k): return v
+    raise SystemExit("no label for " + n)
+PLAN = {}
+for f in ("clips1.json", "clips2.json"):
+    for _c in json.load(open(os.path.join(HERE, f))):
+        _t = lambda s: int(s.split(":")[0]) * 60 + int(s.split(":")[1])
+        PLAN[_c["name"]] = _t(_c["end"]) - _t(_c["start"])
+def clen(n):
+    if not os.path.exists(f"{W}/footage/{n}.mp4"): return float(PLAN[n])
+    r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"{W}/footage/{n}.mp4"], capture_output=True, text=True)
+    return float(r.stdout.strip() or 0)
+CL = {}; ptr = {}
+START = {}
+if os.path.exists(os.path.join(HERE, "starts.json")): START = json.load(open(os.path.join(HERE, "starts.json")))
+SKIP = set(json.load(open(os.path.join(HERE, "skip.json")))) if os.path.exists(os.path.join(HERE, "skip.json")) else set()
+def take(n, d):
+    if n not in CL: CL[n] = clen(n); ptr[n] = START.get(n, 0.0)
+    a = ptr[n]
+    if a + d > CL[n] - 0.2: a = START.get(n, 0.0)
+    ptr[n] = a + d + 0.5
+    return round(a, 2)
+def clipscene(n, d): return {"type": "clip", "file": f"footage/{n}.mp4", "from": take(n, d + 0.6), "label": label(n)}
+def have(names):
+    ok = [n for n in names if n not in SKIP and (os.path.exists(f"{W}/footage/{n}.mp4") or not os.path.isdir(f"{W}/footage"))]
+    return ok or list(names)
+def L(say, kind, payload, show=None, tone="normal", clips=None, at=0.5): return (say, kind, payload, show, tone, clips, at)
+C = lambda say, *names, show=None, tone="normal": L(say, "C", list(names), show, tone)
+G = lambda say, scene, show=None, tone="normal", clips=None, at=0.5: L(say, "G", scene, show, tone, clips, at)
+lines = [
+ # ---- COLD OPEN
+ C("November sixteenth, twenty twenty-six. A federal prosecutor steps up to a podium in Charleston, West Virginia, to announce charges against the state's own elected Auditor.", "doj_pc_01", "wchs_pc_01", show="November 16, 2026. A federal prosecutor steps up to a podium in Charleston, West Virginia, to announce charges against the state's own elected Auditor.", tone="hype"),
+ G("This is what the United States Attorney said.", dict(type="quote", q="Public officials are entrusted to serve the people, not use their offices for personal benefit.", case="U.S. Attorney Moore Capito", doc="Press release, Nov. 16, 2026", cite="justice.gov/usao-sdwv", size="lg"), tone="hype"),
+ C("The Auditor is Mark Hunt. A federal grand jury indicted him on ten counts. Nine of them charge theft of property, tied to nine tax deeds that prosecutors say he personally signed. His own career staff, they say, had found all nine properties ineligible.", "doj_pc_02", "wowk_rep_01", "wchs_pc_02", "wsaz_pc_01", show="The Auditor is Mark Hunt. A federal grand jury indicted him on ten counts. Nine of them charge theft of property, tied to nine tax deeds that prosecutors say he personally signed. His own career staff, they say, had found all nine properties ineligible.", tone="hype"),
+ C("Hunt says he is innocent. On November thirtieth he pleaded not guilty. His trial is set for February second, twenty twenty-seven. Everything you are about to hear is an allegation, unless a court says otherwise.", "wchs_plea_01", "wowk_plea_01", "wsaz_plea_01", show="Hunt says he is innocent. On November 30 he pleaded not guilty. His trial is set for February 2, 2027. Everything you are about to hear is an allegation, unless a court says otherwise.", tone="calm"),
+ G("This is the case of the state auditor and the nine deeds.", dict(type="title", kicker="SWORN · CASE 027 · NEW", title="West Virginia's Auditor|Charged Over Nine Deeds", sub="Indicted Nov 16, 2026 · pleaded not guilty Nov 30 · trial set Feb 2, 2027")),
+ # ---- I THE ANNOUNCEMENT
+ G("Chapter one. The announcement.", dict(type="chapter", n="I", title="The Announcement")),
+ C("It came on a Monday. The United States Attorney's Office for the Southern District of West Virginia held a press conference, and posted a press release. The United States Attorney is Moore Capito.", "doj_pc_03", "wchs_pc_03", "wowk_rep_02", show="It came on a Monday. The United States Attorney's Office for the Southern District of West Virginia held a press conference, and posted a press release. The United States Attorney is Moore Capito."),
+ G("The release is titled with Hunt's name, and with the words property theft and bank fraud. Its subhead says Hunt and four others were indicted, as part of an ongoing investigation.", doc("head", "U.S. ATTORNEY'S OFFICE · NOV 16, 2026", "“Hunt and Four Others Indicted”", SD), clips=["doj_pc_04", "wsaz_pc_02"], at=0.55),
+ G("Who are the four? David Cole, fifty-seven, Hunt's deputy chief of staff, who was also office manager of Hunt's private law firm. Frederic Caudill, fifty-nine, the auditor's general counsel. Robert Johns, sixty-six, a longtime friend and business associate of Hunt's, and special counsel at the auditor's office. And Marie Ann Hoffmann, sixty-six, an employee of the office.", dict(type="list", kicker="THE FIVE DEFENDANTS · U.S. ATTORNEY'S OFFICE RELEASE", items=[["HUNT, 66", "State Auditor"], ["COLE, 57", "Deputy chief of staff · office manager of Hunt's law firm"], ["CAUDILL, 59", "General counsel, State Auditor's Office"], ["JOHNS, 66", "Hunt's longtime friend and business associate · special counsel"], ["HOFFMANN, 66", "State Auditor's Office employee"]], src=SD), show="Who are the four? David Cole, 57, Hunt's deputy chief of staff, who was also office manager of Hunt's private law firm. Frederic Caudill, 59, the auditor's general counsel. Robert Johns, 66, a longtime friend and business associate of Hunt's, and special counsel at the auditor's office. And Marie Ann Hoffmann, 66, an employee of the office.", clips=["wchs_pc_04", "wsaz_pc_03"], at=0.6),
+ C("Mark Hunt took office as State Auditor in January twenty twenty-five. He is a lawyer, and a former state senator. Before the charges, his job was to watch over the state's books.", "wsaz_fed_01", "wchs_ind_01", "capitol_01", show="Mark Hunt took office as State Auditor in January 2025. He is a lawyer, and a former state senator. Before the charges, his job was to watch over the state's books."),
+ G("The indictment describes the office this way. An executive agency of the state, headquartered at the State Capitol, and led by the State Auditor, a position created by the West Virginia Constitution.", doc("office", "INDICTMENT · COUNT TEN · BACKGROUND", "The State Auditor's Office", SI), clips=["capitol_02", "wsaz_fed_02"], at=0.5),
+ C("The release adds one more piece. The auditor's office oversees the process by which properties with delinquent taxes can be redeemed. That is the process at the center of this case.", "capitol_03", "wowk_ind_01", "wchs_ind_02", show="The release adds one more piece. The auditor's office oversees the process by which properties with delinquent taxes can be redeemed. That is the process at the center of this case."),
+ # ---- II THE DEEDS
+ G("Chapter two. The nine deeds.", dict(type="chapter", n="II", title="The Nine Deeds")),
+ C("Here is the scheme as the government describes it. A business sought to buy nine properties with unpaid taxes, in Kanawha and Boone counties. The indictment calls it only Business Entity One.", "doj_pc_05", "capitol_04", "wowk_rep_03", show="Here is the scheme as the government describes it. A business sought to buy nine properties with unpaid taxes, in Kanawha and Boone counties. The indictment calls it only Business Entity One."),
+ G("Career employees in the auditor's Land Division looked at the paperwork. The release says they determined that all nine properties were legally ineligible for a deed. The reason, according to prosecutors: the purchaser had failed to make required payments and file required paperwork within the deadlines set by law.", doc("inel", "U.S. ATTORNEY'S OFFICE RELEASE · NOV 16, 2026", "“Legally ineligible for deed issuance”", SD), clips=["doj_pc_06", "wchs_pc_05"], at=0.5),
+ G("Then, prosecutors say, Hunt overruled them. Over the objections of those career employees, the indictments allege, Hunt personally signed and issued deeds for eight of the properties on March twenty-eighth, twenty twenty-five. And a deed for the ninth on June sixth.", doc("over", "U.S. ATTORNEY'S OFFICE RELEASE · NOV 16, 2026", "“Over the objections of these career employees”", SD), show="Then, prosecutors say, Hunt overruled them. Over the objections of those career employees, the indictments allege, Hunt personally signed and issued deeds for eight of the properties on March 28, 2025. And a deed for the ninth on June 6.", tone="hype", clips=["doj_pc_07", "wsaz_pc_01"], at=0.55),
+ G("This is how count one reads. It is dated March twenty-eighth, twenty twenty-five. It uses the words of the federal statute. Embezzled. Stole. Obtained by fraud.", doc("count1", "INDICTMENT · COUNT ONE", "“Embezzled, stole, obtained by fraud”", SI), clips=["wchs_pc_06", "doj_pc_08"], at=0.45),
+ G("The property, the count says, was transferred by a quit claim tax deed to Business Entity One, recorded in the official records of the Kanawha County Commission.", doc("qct", "INDICTMENT · COUNT ONE", "A quit claim tax deed to “Business Entity 1”", SI), clips=["wowk_g4_01", "wchs_ind_03"], at=0.5),
+ G("The counts are brought under a federal law about theft from programs that receive federal money. The indictment says the auditor's office received more than ten thousand dollars in federal assistance in a one-year period. Count nine is dated June sixth, twenty twenty-five, and it concerns a property in Boone County.", doc("nine", "INDICTMENT · COUNT NINE", "June 6, 2025 · Boone County", SI), show="The counts are brought under a federal law about theft from programs that receive federal money. The indictment says the auditor's office received more than $10,000 in federal assistance in a one-year period. Count nine is dated June 6, 2025, and it concerns a property in Boone County.", clips=["doj_pc_09", "wsaz_fed_03"], at=0.45),
+ G("Nine deeds. Seven in Kanawha County, two in Boone County.", dict(type="stat", kicker="COUNTS ONE THROUGH NINE · INDICTMENT", value="9 DEEDS", label="7 in Kanawha County · 2 in Boone County", src=SI), tone="hype"),
+ C("Who stood to gain? The release says the scheme was meant to benefit a longtime friend and business associate of Hunt's, Robert Johns. It says Johns is associated with the business that sought to buy the nine properties.", "doj_pc_10", "wchs_pc_01", "wowk_rep_01", show="Who stood to gain? The release says the scheme was meant to benefit a longtime friend and business associate of Hunt's, Robert Johns. It says Johns is associated with the business that sought to buy the nine properties."),
+ G("Put the dates in order. January twenty twenty-five, Hunt takes office. March twenty-eighth, eight deeds. June sixth, the ninth deed. And in June, the release says, Johns was hired as special counsel to the auditor's office, a full-time position.", dict(type="timeline", kicker="U.S. v. HUNT · 2025, AS ALLEGED", events=[{"date": "JAN 2025", "text": "Hunt takes office as State Auditor"}, {"date": "MAR 28, 2025", "text": "Eight deeds signed and issued, per the indictment"}, {"date": "JUN 6, 2025", "text": "Ninth deed signed and issued"}, {"date": "JUN 2025", "text": "Johns hired as special counsel to the office"}], at=1, src=SD), show="Put the dates in order. January 2025, Hunt takes office. March 28, eight deeds. June 6, the ninth deed. And in June, the release says, Johns was hired as special counsel to the auditor's office, a full-time position.", clips=["wsaz_fed_04", "doj_pc_11"], at=0.65),
+ C("Before the indictment, the news site West Virginia Watch reported that Hunt had personally signed nine deeds between March and June twenty twenty-five, and that state law gives that task to a deputy land commissioner, not the auditor.", "wchs_res_01", "wchs_res_02", "wchs_res_03", show="Before the indictment, the news site West Virginia Watch reported that Hunt had personally signed nine deeds between March and June 2025, and that state law gives that task to a deputy land commissioner, not the auditor."),
+ # ---- III HIS ANSWER
+ G("Chapter three. His answer.", dict(type="chapter", n="III", title="His Answer")),
+ C("Hunt has not stayed silent. On the day of the indictment he said in a statement that he is innocent of the charges. In a Facebook post he said he remains focused on the work of the Auditor's Office, and will keep serving while the case goes forward.", "wbmoy_stmt_01", "wchs_ind_01", "wsaz_fed_02", show="Hunt has not stayed silent. On the day of the indictment he said in a statement that he is innocent of the charges. In a Facebook post he said he remains focused on the work of the Auditor's Office, and will keep serving while the case goes forward."),
+ C("Weeks earlier, West Virginia Watch reported how Hunt explained the deeds. He said the land division was disorganized when he arrived, with deeds piled in boxes. After a call from Johns about unsigned deeds, he said, he decided to sign them to avoid lawsuits. He said two of the nine were signed after a legal deadline, and blamed the office's disorder.", "wchs_res_04", "capitol_04", "wowk_rep_02", "doj_pc_12", show="Weeks earlier, West Virginia Watch reported how Hunt explained the deeds. He said the land division was disorganized when he arrived, with deeds piled in boxes. After a call from Johns about unsigned deeds, he said, he decided to sign them to avoid lawsuits. He said two of the nine were signed after a legal deadline, and blamed the office's disorder."),
+ C("He also argued that he has the authority to sign, and that none of the allegations are criminal. That is a defense. The government's account differs on one central point. It says career staff had already found the purchaser ineligible, and that Hunt signed anyway.", "wchs_pc_02", "wchs_pc_03", "wowk_rep_03", show="He also argued that he has the authority to sign, and that none of the allegations are criminal. That is a defense. The government's account differs on one central point. It says career staff had already found the purchaser ineligible, and that Hunt signed anyway."),
+ # ---- IV FRIDAY AFTERNOONS
+ G("Chapter four. The Friday afternoons.", dict(type="chapter", n="IV", title="The Friday Afternoons")),
+ C("Count ten is a different charge. It has nothing to do with the deeds. It is about timecards, and the charge is bank fraud.", "wowk_ind_02", "wsaz_pc_02", show="Count ten is a different charge. It has nothing to do with the deeds. It is about timecards, and the charge is bank fraud."),
+ G("To explain a bank fraud charge, the indictment describes how state pay works. It says Bank One was a federally insured bank, and the state's primary designated depository. And that all state employee payroll payments were paid from an account held there.", doc("bank", "INDICTMENT · COUNT TEN", "State payroll, paid through “Bank 1”", SI), clips=["wchs_ind_02", "capitol_01"], at=0.5),
+ G("It also says Hunt was an attorney, and the sole member of a private law firm in Charleston, Mark A. Hunt and Associates.", doc("firm", "INDICTMENT · COUNT TEN", "Hunt's private law firm", SI), clips=["wsaz_fed_03", "wchs_pc_04"], at=0.5),
+ G("Two people worked for both. The indictment says David Cole was deputy chief of staff at the auditor's office, and office manager at the law firm. Marie Ann Hoffmann was a tax clerk in the Land Division call center, and a paralegal at the law firm. Cole was her supervisor at the firm. At the state, her supervisor was someone else, and Cole approved her timecard anyway.", dict(type="list", kicker="COUNT TEN · WHO WORKED WHERE, PER THE INDICTMENT", items=[["COLE", "Deputy chief of staff, State Auditor's Office · office manager, Hunt's law firm"], ["HOFFMANN", "Tax clerk, Land Division call center · paralegal, Hunt's law firm"], ["THE TIMECARD", "Cole approved hers at the state, though another manager supervised her there"]], src=SI), clips=["wowk_ind_01", "doj_pc_05"], at=0.55),
+ G("Here is the scheme the indictment lays out. Cole directed Hoffmann to leave her duty station at the State Auditor's Office each Friday afternoon, to do paralegal and administrative work at the law firm.", doc("fri18", "INDICTMENT · COUNT TEN · MANNER AND MEANS", "“Each Friday afternoon”", SI), clips=["wchs_ind_03", "wowk_rep_01"], at=0.5, tone="hype"),
+ G("Hunt, Cole and Hoffmann frequently worked together at the firm on Fridays, during state business hours. And Hoffmann, the indictment says, did not take any accumulated leave. She was paid her regular state wages while she worked at the law firm.", doc("fri19", "INDICTMENT · COUNT TEN · MANNER AND MEANS", "“During state business hours”", SI), clips=["wsaz_pc_03", "wchs_pc_05"], at=0.5),
+ G("The indictment says it ran from May fifth, twenty twenty-five, through at least September twenty-ninth, twenty twenty-six. More than sixteen months.", dict(type="stat", kicker="COUNT TEN · THE ALLEGED PERIOD", value="16+ MONTHS", label="May 5, 2025 to at least Sept. 29, 2026", src=SI), tone="hype"),
+ G("The indictment ends with a notice of forfeiture. If Hunt is convicted of the theft or bank fraud counts, prosecutors would seek any property that is proceeds of those offenses, including a money judgment. The notice names no dollar amount.", doc("forfeit", "INDICTMENT · NOTICE OF FORFEITURE", "Forfeiture, upon conviction", SI), clips=["wchs_pc_02", "doj_pc_04"], at=0.5),
+ # ---- V THE QUESTIONS
+ G("Chapter five. The questions.", dict(type="chapter", n="V", title="The FBI's Questions")),
+ G("Two of the other defendants face a different charge. Lying to the FBI. The release says Caudill, the general counsel, made false statements in an interview on October twenty-sixth, including about whether he asked staff this question.", doc("whis", "U.S. ATTORNEY'S OFFICE RELEASE · NOV 16, 2026", "“Who will be the whistleblower”", SD), show="Two of the other defendants face a different charge. Lying to the FBI. The release says Caudill, the general counsel, made false statements in an interview on October 26, including about whether he asked staff this question.", clips=["wchs_pc_06", "doj_pc_01"], at=0.55),
+ G("The release says Cole made false statements in an interview on October sixth, about the disputed deeds and about approving the timecards. The word is allegedly. Neither man has been convicted of anything.", dict(type="verdict", kicker="U.S. v. COLE · U.S. v. CAUDILL", stamp="CHARGED", big="Allegedly", sub="false statements to the FBI · each pleaded not guilty", neutral=True), show="The release says Cole made false statements in an interview on October 6, about the disputed deeds and about approving the timecards. The word is allegedly. Neither man has been convicted of anything.", tone="calm"),
+ G("What is the exposure? Theft of property carries up to ten years for each count. False statements, up to five. Bank fraud, up to thirty. Those are maximums, the release says. And the release adds a sentence of its own.", dict(type="list", kicker="MAXIMUM PENALTIES · U.S. ATTORNEY'S OFFICE RELEASE", items=[["10 YRS", "theft of property · each count"], ["5 YRS", "false statements to the FBI"], ["30 YRS", "bank fraud"]], src=SD), show="What is the exposure? Theft of property carries up to ten years for each count. False statements, up to five. Bank fraud, up to thirty. Those are maximums, the release says. And the release adds a sentence of its own."),
+ G("An indictment is merely an allegation, and all defendants are presumed innocent unless and until proven guilty beyond a reasonable doubt in a court of law.", doc("pres", "U.S. ATTORNEY'S OFFICE RELEASE · NOV 16, 2026", "“Presumed innocent”", SD), clips=["doj_pc_02", "wowk_rep_03"], at=0.55, tone="calm"),
+ # ---- VI THE FALLOUT
+ G("Chapter six. The fallout.", dict(type="chapter", n="VI", title="The Fallout")),
+ C("The reaction came fast. West Virginia Watch reported that the Speaker of the House of Delegates, Roger Hanshaw, called for Hunt to resign within an hour of the announcement. The chairs of both the Republican and Democratic parties in the state did the same.", "wsaz_gov_01", "wowk_gov_01", "wchs_gov2_01", show="The reaction came fast. West Virginia Watch reported that the Speaker of the House of Delegates, Roger Hanshaw, called for Hunt to resign within an hour of the announcement. The chairs of both the Republican and Democratic parties in the state did the same."),
+ C("Governor Patrick Morrisey called on the House of Delegates to consider impeachment. His spokesperson said the allegations are troubling and must be taken seriously, and that West Virginians have every right to expect honesty, integrity and accountability from those entrusted with public office.", "wchs_gov_01", "wchs_gov_02", "wowk_gov_02", "wsaz_gov_02", "wchs_gov_03", show="Governor Patrick Morrisey called on the House of Delegates to consider impeachment. His spokesperson said the allegations are troubling and must be taken seriously, and that West Virginians have every right to expect honesty, integrity and accountability from those entrusted with public office."),
+ C("Hunt did not resign. WV MetroNews reported that if he stays, the House of Delegates could begin impeachment proceedings in January twenty twenty-seven, or sooner. Impeachment is a political process. It does not require a conviction.", "wchs_gov_04", "wchs_gov2_02", "wchs_gov_05", "wchs_res_03", show="Hunt did not resign. WV MetroNews reported that if he stays, the House of Delegates could begin impeachment proceedings in January 2027, or sooner. Impeachment is a political process. It does not require a conviction."),
+ # ---- VII THE ARRAIGNMENT
+ G("Chapter seven. The courtroom.", dict(type="chapter", n="VII", title="The Courtroom")),
+ C("November thirtieth. Charleston. Hunt walked into federal court in a suit and tie. He said little. U.S. Magistrate Judge Dwane Tinsley read the charges, and Hunt pleaded not guilty.", "wchs_plea_02", "wowk_plea_02", "wsaz_plea_02", "wvn_plea_01", show="November 30. Charleston. Hunt walked into federal court in a suit and tie. He said little. U.S. Magistrate Judge Dwane Tinsley read the charges, and Hunt pleaded not guilty.", tone="hype"),
+ G("Ten counts. Not guilty.", dict(type="verdict", kicker="U.S. v. HUNT · NOV 30, 2026", stamp="PLEADED NOT GUILTY", big="10 counts", sub="theft of property · bank fraud · released on a $10,000 unsecured bond", neutral=True), tone="hype"),
+ C("Johns pleaded not guilty. So did Caudill. The other defendants made their first court appearances. The judge released Hunt on a ten thousand dollar unsecured bond. He must remove any firearms from his office, and turn over his passport.", "wchs_plea_03", "wowk_plea_03", "wvn_plea_02", "wsaz_plea_03", show="Johns pleaded not guilty. So did Caudill. The other defendants made their first court appearances. The judge released Hunt on a $10,000 unsecured bond. He must remove any firearms from his office, and turn over his passport."),
+ G("The dates. Hunt has a pretrial hearing on January thirteenth. And trial is set for February second, twenty twenty-seven, for Hunt, Caudill and Johns. The trial judge is U.S. District Judge Thomas Johnston.", dict(type="timeline", kicker="WHAT COMES NEXT · AS REPORTED", events=[{"date": "NOV 16, 2026", "text": "Indictment announced"}, {"date": "NOV 30, 2026", "text": "Not guilty pleas"}, {"date": "JAN 13, 2027", "text": "Pretrial hearing for Hunt"}, {"date": "FEB 2, 2027", "text": "Trial set"}], at=2, src="WV MetroNews / West Virginia Watch, Nov. 30, 2026"), show="The dates. Hunt has a pretrial hearing on January 13. And trial is set for February 2, 2027, for Hunt, Caudill and Johns. The trial judge is U.S. District Judge Thomas Johnston.", clips=["wchs_plea_04", "wvn_plea_03"], at=0.6),
+ C("Hunt is still the State Auditor. His lawyer asked that he be allowed to travel to the Northern District of West Virginia for his duties, and prosecutors did not object. Prosecutors also asked the court to make clear that he may still resign.", "wchs_plea_04", "wsaz_plea_03", "wowk_plea_01", show="Hunt is still the State Auditor. His lawyer asked that he be allowed to travel to the Northern District of West Virginia for his duties, and prosecutors did not object. Prosecutors also asked the court to make clear that he may still resign."),
+ C("So what do we know? A grand jury indicted him. Prosecutors say career staff found nine properties ineligible, and that he signed the deeds anyway. Hunt says he is innocent and that none of it is criminal. A jury, not a press conference, will decide.", "doj_pc_03", "wchs_pc_01", "wowk_rep_02", "wsaz_pc_03", show="So what do we know? A grand jury indicted him. Prosecutors say career staff found nine properties ineligible, and that he signed the deeds anyway. Hunt says he is innocent and that none of it is criminal. A jury, not a press conference, will decide.", tone="calm"),
+ G("If a public official is indicted, should he step aside before trial, or is the presumption of innocence enough? Tell us in the comments.", dict(type="end")),
+]
+out = []
+for say, kind, payload, show, tone, clips, at in lines:
+    item = {"say": say, "tone": tone}
+    if show: item["show"] = show
+    d = len(say.split()) / 2.55
+    if kind == "G":
+        item["scene"] = payload
+        if clips:
+            cl = have(clips); seg = max(2.5, d * (1 - at) / len(cl))
+            item["cuts"] = [{"at": round(at + (1 - at) * q / len(cl), 3), "scene": clipscene(cl[q], seg)} for q in range(len(cl))]
+    else:
+        names = have(payload)
+        n = max(1, min(len(names), -(-int(d * 10) // 85)))
+        names = names[:n]; seg = d / n
+        item["scene"] = clipscene(names[0], seg)
+        if n > 1:
+            item["cuts"] = [{"at": round(q / n, 3), "scene": clipscene(names[q], seg)} for q in range(1, n)]
+    out.append(item)
+json.dump({"label": "SWORN 027 · WEST VIRGINIA'S AUDITOR, CHARGED OVER NINE DEEDS", "lines": out}, sys.stdout, indent=1, ensure_ascii=False)
+words = sum(len(l[0].split()) for l in lines); sys.stderr.write(f"lines {len(lines)} words {words} est {words/155:.1f} min\n")

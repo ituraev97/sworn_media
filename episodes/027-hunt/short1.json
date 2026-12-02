@@ -1,0 +1,70 @@
+{
+ "title": "9 Deeds: Feds Say WV's Auditor Signed Over Staff Objections #shorts",
+ "template": "number reveal (document hook, footage-led)",
+ "lines": [
+  {
+   "say": "Nine property deeds. Federal prosecutors say West Virginia's State Auditor signed them over his own staff's objections.",
+   "tone": "hype",
+   "show": "Nine property deeds. Federal prosecutors say West Virginia's State Auditor signed them over his own staff's objections.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_over.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTED NOV 16",
+    "number": "9 DEEDS",
+    "label": "MARK HUNT|WV STATE AUDITOR"
+   }
+  },
+  {
+   "say": "Mark Hunt is a lawyer and a former state senator. He took office as auditor in January twenty twenty-five.",
+   "tone": "normal",
+   "show": "Mark Hunt is a lawyer and a former state senator. He took office as auditor in January 2025.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wsaz_fed_01.mp4",
+    "from": 3.0,
+    "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
+   }
+  },
+  {
+   "say": "The U.S. Attorney's Office says career employees found all nine properties ineligible for deeds.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/doj_pc_02.mp4",
+    "from": 8.0,
+    "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+   }
+  },
+  {
+   "say": "The indictment charges Hunt with theft of property on nine counts, and bank fraud on a tenth.",
+   "tone": "hype",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_pc_03.mp4",
+    "from": 6.0,
+    "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+   }
+  },
+  {
+   "say": "Hunt says he is innocent. On November thirtieth he pleaded not guilty. An indictment is an allegation; he is presumed innocent.",
+   "tone": "calm",
+   "show": "Hunt says he is innocent. On November 30 he pleaded not guilty. An indictment is an allegation; he is presumed innocent.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_plea_01.mp4",
+    "from": 8.0,
+    "label": "Source: WCHS-TV · state auditor pleads not guilty · Nov 30, 2026"
+   }
+  },
+  {
+   "say": "Should an indicted official step aside before trial?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

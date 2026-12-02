@@ -1,0 +1,1427 @@
+{
+ "label": "SWORN 027 · WEST VIRGINIA'S AUDITOR, CHARGED OVER NINE DEEDS",
+ "lines": [
+  {
+   "say": "November sixteenth, twenty twenty-six. A federal prosecutor in Charleston, West Virginia, announces charges against the state's own elected Auditor.",
+   "tone": "hype",
+   "show": "November 16, 2026. A federal prosecutor in Charleston, West Virginia, announces charges against the state's own elected Auditor.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/doj_pc_01.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+   }
+  },
+  {
+   "say": "This is what the United States Attorney said.",
+   "tone": "hype",
+   "scene": {
+    "type": "quote",
+    "q": "Public officials are entrusted to serve the people, not use their offices for personal benefit.",
+    "case": "U.S. Attorney Moore Capito",
+    "doc": "Press release, Nov. 16, 2026",
+    "cite": "justice.gov/usao-sdwv",
+    "size": "lg"
+   }
+  },
+  {
+   "say": "The Auditor is Mark Hunt. A federal grand jury indicted him on ten counts. Nine of them charge theft of property, tied to nine tax deeds that prosecutors say he personally signed. His own career staff, they say, had found all nine properties ineligible.",
+   "tone": "hype",
+   "show": "The Auditor is Mark Hunt. A federal grand jury indicted him on ten counts. Nine of them charge theft of property, tied to nine tax deeds that prosecutors say he personally signed. His own career staff, they say, had found all nine properties ineligible.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/doj_pc_02.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_rep_01.mp4",
+      "from": 0.0,
+      "label": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_02.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Hunt says he is innocent. On November thirtieth he pleaded not guilty. His trial is set for February second, twenty twenty-seven. Everything you are about to hear is an allegation, unless a court says otherwise. Everyone charged is presumed innocent.",
+   "tone": "calm",
+   "show": "Hunt says he is innocent. On November 30 he pleaded not guilty. His trial is set for February 2, 2027. Everything you are about to hear is an allegation, unless a court says otherwise. Everyone charged is presumed innocent.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_plea_01.mp4",
+    "from": 0.0,
+    "label": "Source: WCHS-TV · state auditor pleads not guilty · Nov 30, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_plea_01.mp4",
+      "from": 0.0,
+      "label": "Source: WOWK 13 News · Hunt and co-defendants plead not guilty · Nov 30, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "This is the case of the state auditor and the nine deeds.",
+   "tone": "normal",
+   "scene": {
+    "type": "title",
+    "kicker": "SWORN · CASE 027 · NEW",
+    "title": "West Virginia's Auditor|Charged Over Nine Deeds",
+    "sub": "Indicted Nov 16, 2026 · pleaded not guilty Nov 30 · trial set Feb 2, 2027"
+   }
+  },
+  {
+   "say": "Chapter one. The announcement.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "I",
+    "title": "The Announcement"
+   }
+  },
+  {
+   "say": "It came on a Monday. The United States Attorney's Office for the Southern District of West Virginia held a press conference, and posted a press release. The United States Attorney is Moore Cap-ih-toe.",
+   "tone": "normal",
+   "show": "It came on a Monday. The United States Attorney's Office for the Southern District of West Virginia held a press conference, and posted a press release. The United States Attorney is Moore Capito.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/doj_pc_03.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_03.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The release is headlined with Hunt's name, and with the words property theft and bank fraud charges.",
+   "tone": "normal",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_a.jpg",
+    "pan": [
+     0.021,
+     0.081
+    ],
+    "hl": [
+     0.0,
+     0.0691,
+     1.0,
+     0.3438
+    ],
+    "kicker": "U.S. ATTORNEY'S OFFICE · NOV 16, 2026",
+    "title": "Headline: Property Theft and Bank Fraud Charges",
+    "src": "U.S. Attorney's Office, S.D. W.Va., press release, Nov. 16, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/doj_pc_04.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_pc_02.mp4",
+      "from": 0.0,
+      "label": "Source: WSAZ NewsChannel 3 · Hunt indicted by a federal grand jury · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Who are the four? Each is also charged, in separate indictments. David Cole, fifty-seven, Hunt's deputy chief of staff, who was also office manager of Hunt's private law firm. Frederic Caw-dill, fifty-nine, the auditor's general counsel. Robert Johns, sixty-six, a longtime friend and business associate of Hunt's, and special counsel at the auditor's office. And Marie Ann Hoff-man, sixty-six, an employee of the office.",
+   "tone": "normal",
+   "show": "Who are the four? Each is also charged, in separate indictments. David Cole, 57, Hunt's deputy chief of staff, who was also office manager of Hunt's private law firm. Frederic Caudill, 59, the auditor's general counsel. Robert Johns, 66, a longtime friend and business associate of Hunt's, and special counsel at the auditor's office. And Marie Ann Hoffmann, 66, an employee of the office.",
+   "scene": {
+    "type": "list",
+    "kicker": "THE FIVE DEFENDANTS · U.S. ATTORNEY'S OFFICE RELEASE",
+    "items": [
+     [
+      "HUNT, 66",
+      "State Auditor"
+     ],
+     [
+      "COLE, 57",
+      "Deputy chief of staff · office manager of Hunt's law firm"
+     ],
+     [
+      "CAUDILL, 59",
+      "General counsel, State Auditor's Office"
+     ],
+     [
+      "JOHNS, 66",
+      "Hunt's longtime friend and business associate · special counsel"
+     ],
+     [
+      "HOFFMANN, 66",
+      "State Auditor's Office employee"
+     ]
+    ],
+    "src": "U.S. Attorney's Office, S.D. W.Va., press release, Nov. 16, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_04.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_pc_03.mp4",
+      "from": 0.0,
+      "label": "Source: WSAZ NewsChannel 3 · Hunt indicted by a federal grand jury · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Mark Hunt took office as State Auditor in January twenty twenty-five. He is a lawyer, and a former state senator. He leads the state agency the indictment describes next.",
+   "tone": "normal",
+   "show": "Mark Hunt took office as State Auditor in January 2025. He is a lawyer, and a former state senator. He leads the state agency the indictment describes next.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wsaz_fed_01.mp4",
+    "from": 0.0,
+    "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_ind_01.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · state auditor and office employees indicted · Nov 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment describes the office this way. An executive agency of the state, headquartered at the State Cap-ih-toel, and led by the State Auditor, a position created by the West Virginia Constitution.",
+   "tone": "normal",
+   "scene": {
+    "type": "doc",
+    "img": "img/d1_p19.jpg",
+    "pan": [
+     0.285,
+     0.345
+    ],
+    "hl": [
+     0.0,
+     0.395,
+     1.0,
+     0.2205
+    ],
+    "kicker": "INDICTMENT · COUNT TEN · BACKGROUND",
+    "title": "The State Auditor's Office",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/capitol_02.mp4",
+      "from": 0.0,
+      "label": "Charleston, W.Va. · drone footage (2024) · Source: Infinite Destinations"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_fed_02.mp4",
+      "from": 0.0,
+      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
+     }
+    }
+   ],
+   "show": "The indictment describes the office this way. An executive agency of the state, headquartered at the State Capitol, and led by the State Auditor, a position created by the West Virginia Constitution."
+  },
+  {
+   "say": "The release adds one more piece. The auditor's office oversees the process by which properties with delinquent taxes can be redeemed. That is the process at the center of this case.",
+   "tone": "normal",
+   "show": "The release adds one more piece. The auditor's office oversees the process by which properties with delinquent taxes can be redeemed. That is the process at the center of this case.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/capitol_03.mp4",
+    "from": 0.0,
+    "label": "Charleston, W.Va. · drone footage (2024) · Source: Infinite Destinations"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_ind_01.mp4",
+      "from": 0.0,
+      "label": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter two. The nine deeds.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "II",
+    "title": "The Nine Deeds"
+   }
+  },
+  {
+   "say": "Here is the scheme as the government describes it. A business sought to buy nine properties with unpaid taxes, in Kuh-naw and Boone counties. The indictment calls it only Business Entity One.",
+   "tone": "normal",
+   "show": "Here is the scheme as the government describes it. A business sought to buy nine properties with unpaid taxes, in Kanawha and Boone counties. The indictment calls it only Business Entity One.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/doj_pc_05.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/capitol_04.mp4",
+      "from": 0.0,
+      "label": "Charleston, W.Va. · drone footage (2024) · Source: Infinite Destinations"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Career employees in the auditor's Land Division looked at the paperwork. The release says they determined that all nine properties were legally ineligible for a deed. The reason, according to prosecutors: the purchaser had failed to make required payments and file required paperwork within the deadlines set by law.",
+   "tone": "normal",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_b.jpg",
+    "pan": [
+     0.037,
+     0.097
+    ],
+    "hl": [
+     0.0,
+     0.0799,
+     1.0,
+     0.3547
+    ],
+    "kicker": "U.S. ATTORNEY'S OFFICE RELEASE · NOV 16, 2026",
+    "title": "“Legally ineligible for deed issuance”",
+    "src": "U.S. Attorney's Office, S.D. W.Va., press release, Nov. 16, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/doj_pc_06.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_05.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Then, prosecutors say, Hunt signed anyway. Over the objections of those career employees, the indictments allege, Hunt personally signed and issued deeds for eight of the properties on March twenty-eighth, twenty twenty-five. And a deed for the ninth on June sixth, twenty twenty-five.",
+   "tone": "hype",
+   "show": "Then, prosecutors say, Hunt signed anyway. Over the objections of those career employees, the indictments allege, Hunt personally signed and issued deeds for eight of the properties on March 28, 2025. And a deed for the ninth on June 6, 2025.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_b.jpg",
+    "pan": [
+     0.458,
+     0.518
+    ],
+    "hl": [
+     0.0,
+     0.4729,
+     1.0,
+     0.4105
+    ],
+    "kicker": "U.S. ATTORNEY'S OFFICE RELEASE · NOV 16, 2026",
+    "title": "“Over the objections of these career employees”",
+    "src": "U.S. Attorney's Office, S.D. W.Va., press release, Nov. 16, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/doj_pc_07.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_pc_01.mp4",
+      "from": 0.0,
+      "label": "Source: WSAZ NewsChannel 3 · Hunt indicted by a federal grand jury · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "This is how count one reads. It is dated March twenty-eighth, twenty twenty-five. It uses the words of the federal statute. Embezzled. Stole. Obtained by fraud.",
+   "tone": "normal",
+   "scene": {
+    "type": "doc",
+    "img": "img/d1_p01.jpg",
+    "pan": [
+     0.57,
+     0.63
+    ],
+    "hl": [
+     0.0,
+     0.76,
+     1.0,
+     0.06
+    ],
+    "kicker": "INDICTMENT · COUNT ONE",
+    "title": "“Embezzled, stole, obtained by fraud”",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "cuts": [
+    {
+     "at": 0.45,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_06.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.725,
+     "scene": {
+      "type": "clip",
+      "file": "footage/doj_pc_08.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The count says Hunt executed, and caused to be recorded in the official records of the Kuh-naw County Commission, a quit claim tax deed to Business Entity One for that property.",
+   "tone": "normal",
+   "scene": {
+    "type": "doc",
+    "img": "img/d1_p02.jpg",
+    "pan": [
+     0.025,
+     0.085
+    ],
+    "hl": [
+     0.0,
+     0.2205,
+     1.0,
+     0.049
+    ],
+    "kicker": "INDICTMENT · COUNT ONE",
+    "title": "A quit claim tax deed to “Business Entity 1”",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_g4_01.mp4",
+      "from": 0.0,
+      "label": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_ind_03.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · state auditor and office employees indicted · Nov 17, 2026"
+     }
+    }
+   ],
+   "show": "The count says Hunt executed, and caused to be recorded in the official records of the Kanawha County Commission, a quit claim tax deed to Business Entity One for that property."
+  },
+  {
+   "say": "The counts cite a federal statute, section six sixty-six of Title eighteen. The indictment says the auditor's office received more than ten thousand dollars in federal assistance in a one-year period. Count nine is dated June sixth, twenty twenty-five, and it concerns a property in Boone County.",
+   "tone": "normal",
+   "show": "The counts cite a federal statute, section 666 of Title 18. The indictment says the auditor's office received more than $10,000 in federal assistance in a one-year period. Count nine is dated June 6, 2025, and it concerns a property in Boone County.",
+   "scene": {
+    "type": "doc",
+    "img": "img/d1_p17.jpg",
+    "pan": [
+     0.258,
+     0.318
+    ],
+    "hl": [
+     0.0,
+     0.0864,
+     1.0,
+     0.7836
+    ],
+    "kicker": "INDICTMENT · COUNT NINE",
+    "title": "June 6, 2025 · Boone County",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "cuts": [
+    {
+     "at": 0.45,
+     "scene": {
+      "type": "clip",
+      "file": "footage/doj_pc_09.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.725,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_fed_03.mp4",
+      "from": 0.0,
+      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Nine deeds. Seven in Kuh-naw County, two in Boone County.",
+   "tone": "hype",
+   "scene": {
+    "type": "stat",
+    "kicker": "COUNTS ONE THROUGH NINE · INDICTMENT",
+    "value": "9 DEEDS",
+    "label": "7 in Kanawha County · 2 in Boone County",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "show": "Nine deeds. Seven in Kanawha County, two in Boone County."
+  },
+  {
+   "say": "Who stood to gain? The release alleges the scheme was meant to benefit a longtime friend and business associate of Hunt's, Robert Johns. It says Johns is associated with a business entity that sought to buy the nine properties.",
+   "tone": "normal",
+   "show": "Who stood to gain? The release alleges the scheme was meant to benefit a longtime friend and business associate of Hunt's, Robert Johns. It says Johns is associated with a business entity that sought to buy the nine properties.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/doj_pc_10.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_01.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Put the dates in order. January twenty twenty-five, Hunt takes office. March twenty-eighth, eight deeds. June sixth, the ninth deed. And in June, the release says, Johns was hired as special counsel to the auditor's office, a full-time position. The release does not say whether those events are connected.",
+   "tone": "normal",
+   "show": "Put the dates in order. January 2025, Hunt takes office. March 28, eight deeds. June 6, the ninth deed. And in June, the release says, Johns was hired as special counsel to the auditor's office, a full-time position.",
+   "scene": {
+    "type": "timeline",
+    "kicker": "U.S. v. HUNT · 2025, AS ALLEGED",
+    "events": [
+     {
+      "date": "JAN 2025",
+      "text": "Hunt takes office as State Auditor"
+     },
+     {
+      "date": "MAR 28, 2025",
+      "text": "Eight deeds signed and issued, per the indictment"
+     },
+     {
+      "date": "JUN 6, 2025",
+      "text": "Ninth deed signed and issued"
+     },
+     {
+      "date": "JUN 2025 (day not stated)",
+      "text": "Johns hired as special counsel to the office"
+     }
+    ],
+    "at": 1,
+    "src": "U.S. Attorney's Office, S.D. W.Va., press release, Nov. 16, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.65,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_fed_04.mp4",
+      "from": 0.0,
+      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
+     }
+    },
+    {
+     "at": 0.825,
+     "scene": {
+      "type": "clip",
+      "file": "footage/doj_pc_11.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "A week before the indictment, the news site West Virginia Watch reported that Hunt had personally signed nine deeds between March and June twenty twenty-five, and that state law gives that task to a deputy land commissioner, not the auditor. The indictment describes him as the elected State Auditor and ex officio State Commissioner of Delinquent and Nonentered Lands.",
+   "tone": "normal",
+   "show": "A week before the indictment, the news site West Virginia Watch reported that Hunt had personally signed nine deeds between March and June 2025, and that state law gives that task to a deputy land commissioner, not the auditor.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_res_01.mp4",
+    "from": 0.0,
+    "label": "Source: WCHS-TV · lawmaker calls for the auditor's resignation over the deed controversy · Nov 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_res_02.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · lawmaker calls for the auditor's resignation over the deed controversy · Nov 10, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_res_03.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · lawmaker calls for the auditor's resignation over the deed controversy · Nov 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter three. His answer.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "III",
+    "title": "His Answer"
+   }
+  },
+  {
+   "say": "Hunt has not stayed silent. West Virginia Watch reported that on the day of the indictment he said in a statement that he is innocent of the charges. In a Facebook post he said he remains focused on the work of the Auditor's Office, and will keep serving while the case goes forward.",
+   "tone": "normal",
+   "show": "Hunt has not stayed silent. West Virginia Watch reported that on the day of the indictment he said in a statement that he is innocent of the charges. In a Facebook post he said he remains focused on the work of the Auditor's Office, and will keep serving while the case goes forward.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wbmoy_stmt_01.mp4",
+    "from": 0.0,
+    "label": "Source: WBOY 12 News · Hunt issues statement after the indictment · Nov 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_ind_01.mp4",
+      "from": 6.79,
+      "label": "Source: WCHS-TV · state auditor and office employees indicted · Nov 17, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_fed_02.mp4",
+      "from": 4.24,
+      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "About a week earlier, West Virginia Watch reported how Hunt explained the deeds. He said the land division was disorganized when he arrived, with deeds piled in boxes. After a call from Johns about unsigned deeds, he said, he decided to sign them to avoid lawsuits. He said two of the nine were signed after a legal deadline, and blamed the office's disorder.",
+   "tone": "normal",
+   "show": "About a week earlier, West Virginia Watch reported how Hunt explained the deeds. He said the land division was disorganized when he arrived, with deeds piled in boxes. After a call from Johns about unsigned deeds, he said, he decided to sign them to avoid lawsuits. He said two of the nine were signed after a legal deadline, and blamed the office's disorder.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_res_04.mp4",
+    "from": 0.0,
+    "label": "Source: WCHS-TV · lawmaker calls for the auditor's resignation over the deed controversy · Nov 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/capitol_04.mp4",
+      "from": 7.37,
+      "label": "Charleston, W.Va. · drone footage (2024) · Source: Infinite Destinations"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_rep_02.mp4",
+      "from": 0.0,
+      "label": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Before the indictment, he also argued that he has the authority to sign, and that none of the allegations were criminal. That is his position. The government's account differs on one central point. It says career staff had already found the purchaser ineligible, and that Hunt signed anyway.",
+   "tone": "normal",
+   "show": "Before the indictment, he also argued that he has the authority to sign, and that none of the allegations were criminal. That is his position. The government's account differs on one central point. It says career staff had already found the purchaser ineligible, and that Hunt signed anyway.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_pc_02.mp4",
+    "from": 6.85,
+    "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_03.mp4",
+      "from": 7.57,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_rep_03.mp4",
+      "from": 0.0,
+      "label": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter four. The Friday afternoons.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "IV",
+    "title": "The Friday Afternoons"
+   }
+  },
+  {
+   "say": "Count ten is a different charge. It has nothing to do with the deeds. It is about timecards, and the charge is bank fraud.",
+   "tone": "normal",
+   "show": "Count ten is a different charge. It has nothing to do with the deeds. It is about timecards, and the charge is bank fraud.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wowk_ind_02.mp4",
+    "from": 0.0,
+    "label": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_pc_02.mp4",
+      "from": 3.6,
+      "label": "Source: WSAZ NewsChannel 3 · Hunt indicted by a federal grand jury · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "To explain a bank fraud charge, the indictment describes how state pay works. It says the bank it calls Bank One was a federally insured bank, and the state's primary designated depository. And that all state employee payroll payments were paid from an account held there.",
+   "tone": "normal",
+   "scene": {
+    "type": "doc",
+    "img": "img/d1_p19.jpg",
+    "pan": [
+     0.04,
+     0.1
+    ],
+    "hl": [
+     0.0,
+     0.15,
+     1.0,
+     0.22
+    ],
+    "kicker": "INDICTMENT · COUNT TEN",
+    "title": "State payroll, paid through “Bank 1”",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_ind_02.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · state auditor and office employees indicted · Nov 17, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/capitol_01.mp4",
+      "from": 0.0,
+      "label": "Charleston, W.Va. · drone footage (2024) · Source: Infinite Destinations"
+     }
+    }
+   ]
+  },
+  {
+   "say": "It also says Hunt was an attorney, and the sole member of a private law firm in Charleston, Mark A. Hunt and Associates.",
+   "tone": "normal",
+   "scene": {
+    "type": "doc",
+    "img": "img/d1_p19.jpg",
+    "pan": [
+     0.63,
+     0.69
+    ],
+    "hl": [
+     0.0,
+     0.8091,
+     1.0,
+     0.0818
+    ],
+    "kicker": "INDICTMENT · COUNT TEN",
+    "title": "Hunt's private law firm",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_fed_03.mp4",
+      "from": 6.17,
+      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_04.mp4",
+      "from": 6.12,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Two other people worked for both. The indictment says David Cole was deputy chief of staff at the auditor's office, and office manager at the law firm. Marie Ann Hoff-man was a tax clerk in the Land Division call center, and a paralegal at the law firm. Cole was her supervisor at the firm. At the state, her supervisor was someone else, and Cole approved her state timecard, despite that.",
+   "tone": "normal",
+   "scene": {
+    "type": "list",
+    "kicker": "COUNT TEN · WHO WORKED WHERE, PER THE INDICTMENT",
+    "items": [
+     [
+      "COLE",
+      "Deputy chief of staff, State Auditor's Office · office manager, Hunt's law firm"
+     ],
+     [
+      "HOFFMANN",
+      "Tax clerk, Land Division call center · paralegal, Hunt's law firm"
+     ],
+     [
+      "THE TIMECARD",
+      "Cole approved hers at the state, though another manager supervised her there"
+     ]
+    ],
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_ind_01.mp4",
+      "from": 7.18,
+      "label": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/doj_pc_05.mp4",
+      "from": 7.37,
+      "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+     }
+    }
+   ],
+   "show": "Two other people worked for both. The indictment says David Cole was deputy chief of staff at the auditor's office, and office manager at the law firm. Marie Ann Hoffmann was a tax clerk in the Land Division call center, and a paralegal at the law firm. Cole was her supervisor at the firm. At the state, her supervisor was someone else, and Cole approved her state timecard, despite that."
+  },
+  {
+   "say": "Here is the scheme the indictment lays out. Cole directed Hoff-man to leave her duty station at the State Auditor's Office each Friday afternoon, to do paralegal and administrative work at the law firm.",
+   "tone": "hype",
+   "scene": {
+    "type": "doc",
+    "img": "img/d1_p21.jpg",
+    "pan": [
+     0.32,
+     0.38
+    ],
+    "hl": [
+     0.0,
+     0.4641,
+     1.0,
+     0.1527
+    ],
+    "kicker": "INDICTMENT · COUNT TEN · MANNER AND MEANS",
+    "title": "“Each Friday afternoon”",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_ind_03.mp4",
+      "from": 4.14,
+      "label": "Source: WCHS-TV · state auditor and office employees indicted · Nov 17, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_rep_01.mp4",
+      "from": 6.85,
+      "label": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026"
+     }
+    }
+   ],
+   "show": "Here is the scheme the indictment lays out. Cole directed Hoffmann to leave her duty station at the State Auditor's Office each Friday afternoon, to do paralegal and administrative work at the law firm."
+  },
+  {
+   "say": "Hunt, Cole and Hoff-man frequently worked together at the firm on Fridays, during state business hours. And Hoff-man, the indictment says, did not take any accumulated leave for those afternoons.",
+   "tone": "normal",
+   "scene": {
+    "type": "doc",
+    "img": "img/d1_p21.jpg",
+    "pan": [
+     0.529,
+     0.589
+    ],
+    "hl": [
+     0.0,
+     0.6377,
+     1.0,
+     0.2223
+    ],
+    "kicker": "INDICTMENT · COUNT TEN · MANNER AND MEANS",
+    "title": "“During state business hours”",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_pc_03.mp4",
+      "from": 6.12,
+      "label": "Source: WSAZ NewsChannel 3 · Hunt indicted by a federal grand jury · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_05.mp4",
+      "from": 5.9,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    }
+   ],
+   "show": "Hunt, Cole and Hoffmann frequently worked together at the firm on Fridays, during state business hours. And Hoffmann, the indictment says, did not take any accumulated leave for those afternoons."
+  },
+  {
+   "say": "The indictment says the scheme began on or about May fifth, twenty twenty-five, and continued through at least on or about September twenty-ninth, twenty twenty-six. More than sixteen months.",
+   "tone": "hype",
+   "scene": {
+    "type": "stat",
+    "kicker": "COUNT TEN · THE ALLEGED PERIOD",
+    "value": "16+ MONTHS",
+    "label": "May 5, 2025 to at least Sept. 29, 2026",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   }
+  },
+  {
+   "say": "The indictment ends with a notice of forfeiture. If Hunt is convicted of the theft or bank fraud counts, prosecutors would seek any property that is proceeds of those offenses, including a money judgment. The notice names no dollar amount.",
+   "tone": "normal",
+   "scene": {
+    "type": "doc",
+    "img": "img/d1_p23.jpg",
+    "pan": [
+     0.233,
+     0.293
+    ],
+    "hl": [
+     0.0,
+     0.3264,
+     1.0,
+     0.2536
+    ],
+    "kicker": "INDICTMENT · NOTICE OF FORFEITURE",
+    "title": "Forfeiture, upon conviction",
+    "src": "Indictment, Nov. 16, 2026 · U.S. v. Hunt, No. 2:26-cr-00137 (S.D. W.Va.) · Dkt. 1"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_02.mp4",
+      "from": 14.23,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/doj_pc_04.mp4",
+      "from": 3.6,
+      "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter five. The FBI's questions.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "V",
+    "title": "The FBI's Questions"
+   }
+  },
+  {
+   "say": "Two of the other defendants face a different charge: making materially false statements to federal investigators. The release says Caw-dill, the general counsel, allegedly made false statements in an interview with the FBI on October twenty-sixth, including about whether he asked staff this question.",
+   "tone": "normal",
+   "show": "Two of the other defendants face a different charge: making materially false statements to federal investigators. The release says Caudill, the general counsel, allegedly made false statements in an interview with the FBI on October 26, 2026, including about whether he asked staff this question.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_c.jpg",
+    "pan": [
+     0.247,
+     0.307
+    ],
+    "hl": [
+     0.0,
+     0.145,
+     1.0,
+     0.6435
+    ],
+    "kicker": "U.S. ATTORNEY'S OFFICE RELEASE · NOV 16, 2026",
+    "title": "“who will be the whistleblower”",
+    "src": "U.S. Attorney's Office, S.D. W.Va., press release, Nov. 16, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_06.mp4",
+      "from": 3.9,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/doj_pc_01.mp4",
+      "from": 8.55,
+      "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The release says the indictment against Cole alleges he made false statements in an FBI interview on October sixth, about the disputed deeds and about approving the timecards. The word is allegedly. Neither man has been convicted of anything.",
+   "tone": "calm",
+   "show": "The release says the indictment against Cole alleges he made false statements in an FBI interview on October 6, about the disputed deeds and about approving the timecards. The word is allegedly. Neither man has been convicted of anything.",
+   "scene": {
+    "type": "verdict",
+    "kicker": "U.S. v. COLE · U.S. v. CAUDILL",
+    "stamp": "CHARGED",
+    "big": "Allegedly",
+    "sub": "false statements to the FBI · alleged",
+    "neutral": true
+   }
+  },
+  {
+   "say": "What is the exposure? If convicted, theft of property carries up to ten years for each count. False statements, up to five. Bank fraud, up to thirty. Those are maximums, the release says. And the release adds a sentence of its own.",
+   "tone": "normal",
+   "show": "What is the exposure? If convicted, theft of property carries up to ten years for each count. False statements, up to five. Bank fraud, up to thirty. Those are maximums, the release says. And the release adds a sentence of its own.",
+   "scene": {
+    "type": "list",
+    "kicker": "MAXIMUM PENALTIES · U.S. ATTORNEY'S OFFICE RELEASE",
+    "items": [
+     [
+      "10 YRS",
+      "theft of property"
+     ],
+     [
+      "5 YRS",
+      "false statements to the FBI"
+     ],
+     [
+      "30 YRS",
+      "bank fraud"
+     ]
+    ],
+    "src": "U.S. Attorney's Office, S.D. W.Va., press release, Nov. 16, 2026 (re-typeset)"
+   }
+  },
+  {
+   "say": "An indictment is merely an allegation, and all defendants are presumed innocent unless and until proven guilty beyond a reasonable doubt in a court of law.",
+   "tone": "calm",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_a.jpg",
+    "pan": [
+     0.598,
+     0.658
+    ],
+    "hl": [
+     0.0,
+     0.7374,
+     1.0,
+     0.1619
+    ],
+    "kicker": "U.S. ATTORNEY'S OFFICE RELEASE · NOV 16, 2026",
+    "title": "“Presumed innocent”",
+    "src": "U.S. Attorney's Office, S.D. W.Va., press release, Nov. 16, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/doj_pc_02.mp4",
+      "from": 6.85,
+      "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_rep_03.mp4",
+      "from": 7.37,
+      "label": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter six. The fallout.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "VI",
+    "title": "The Fallout"
+   }
+  },
+  {
+   "say": "The reaction came fast. West Virginia Watch reported that the Speaker of the House of Delegates, Roger Han-shaw, called for Hunt to resign within an hour of the announcement. The chairs of both the Republican and Democratic parties in the state did the same.",
+   "tone": "normal",
+   "show": "The reaction came fast. West Virginia Watch reported that the Speaker of the House of Delegates, Roger Hanshaw, called for Hunt to resign within an hour of the announcement. The chairs of both the Republican and Democratic parties in the state did the same.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/capitol_02.mp4",
+    "from": 4.24,
+    "label": "Charleston, W.Va. · drone footage (2024) · Source: Infinite Destinations"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_res_01.mp4",
+      "from": 8.81,
+      "label": "Source: WCHS-TV · lawmaker calls for the auditor's resignation over the deed controversy · Nov 10, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_fed_02.mp4",
+      "from": 12.27,
+      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Governor Patrick Morris-ee called on the House of Delegates to consider impeachment. His spokesperson said the allegations are troubling and must be taken seriously, and that West Virginians have every right to expect honesty, integrity and accountability from those entrusted with public office.",
+   "tone": "normal",
+   "show": "Governor Patrick Morrisey called on the House of Delegates to consider impeachment. His spokesperson said the allegations are troubling and must be taken seriously, and that West Virginians have every right to expect honesty, integrity and accountability from those entrusted with public office.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_gov_01.mp4",
+    "from": 0.0,
+    "label": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 19, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_gov_02.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "As of November thirtieth, Hunt had not resigned. WV MetroNews reported that if he stays, the House of Delegates could begin impeachment proceedings in January twenty twenty-seven, or sooner. Impeachment is a political process. It does not require a conviction.",
+   "tone": "normal",
+   "show": "As of November thirtieth, Hunt had not resigned. WV MetroNews reported that if he stays, the House of Delegates could begin impeachment proceedings in January 2027, or sooner. Impeachment is a political process. It does not require a conviction.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_gov_04.mp4",
+    "from": 0.0,
+    "label": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 19, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_gov2_02.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter seven. The courtroom.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "VII",
+    "title": "The Courtroom"
+   }
+  },
+  {
+   "say": "November thirtieth. Charleston. Hunt appeared in federal court in a suit and tie. He said little. He was before U.S. Magistrate Judge Dwane Tins-lee, and he pleaded not guilty.",
+   "tone": "hype",
+   "show": "November 30. Charleston. Hunt appeared in federal court in a suit and tie. He said little. He was before U.S. Magistrate Judge Dwane Tinsley, and he pleaded not guilty.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_plea_02.mp4",
+    "from": 0.0,
+    "label": "Source: WCHS-TV · state auditor pleads not guilty · Nov 30, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_plea_02.mp4",
+      "from": 0.0,
+      "label": "Source: WOWK 13 News · Hunt and co-defendants plead not guilty · Nov 30, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Ten counts. Not guilty.",
+   "tone": "hype",
+   "scene": {
+    "type": "verdict",
+    "kicker": "U.S. v. HUNT · NOV 30, 2026",
+    "stamp": "PLEADED NOT GUILTY",
+    "big": "10 counts",
+    "sub": "theft of property · bank fraud · released on a $10,000 unsecured bond",
+    "neutral": true
+   }
+  },
+  {
+   "say": "Johns pleaded not guilty. So did Caw-dill. Three employees of the auditor's office also made first court appearances. The judge released Hunt on a ten thousand dollar unsecured bond. He must remove any firearms from his office, and turn over his passport.",
+   "tone": "normal",
+   "show": "Johns pleaded not guilty. So did Caudill. Three employees of the auditor's office also made first court appearances. The judge released Hunt on a $10,000 unsecured bond. He must remove any firearms from his office, and turn over his passport.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_plea_03.mp4",
+    "from": 0.0,
+    "label": "Source: WCHS-TV · state auditor pleads not guilty · Nov 30, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wowk_plea_03.mp4",
+      "from": 0.0,
+      "label": "Source: WOWK 13 News · Hunt and co-defendants plead not guilty · Nov 30, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The dates. Hunt has a pretrial hearing on January thirteenth. And trial is set for February second, twenty twenty-seven, for Hunt, Caw-dill and Johns. The trial judge is U.S. District Judge Thomas Johnston.",
+   "tone": "normal",
+   "show": "The dates. Hunt has a pretrial hearing on January 13. And trial is set for February 2, 2027, for Hunt, Caudill and Johns. The trial judge is U.S. District Judge Thomas Johnston.",
+   "scene": {
+    "type": "timeline",
+    "kicker": "WHAT COMES NEXT · AS REPORTED",
+    "events": [
+     {
+      "date": "NOV 16, 2026",
+      "text": "Indictment announced"
+     },
+     {
+      "date": "NOV 30, 2026",
+      "text": "Not guilty pleas"
+     },
+     {
+      "date": "JAN 13, 2027",
+      "text": "Pretrial hearing for Hunt"
+     },
+     {
+      "date": "FEB 2, 2027",
+      "text": "Trial set"
+     }
+    ],
+    "at": 2,
+    "src": "WV MetroNews / West Virginia Watch, Nov. 30, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_plea_04.mp4",
+      "from": 0.0,
+      "label": "Source: WCHS-TV · state auditor pleads not guilty · Nov 30, 2026"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wvn_plea_03.mp4",
+      "from": 0.0,
+      "label": "Source: WVNews · Hunt pleads not guilty to 10 federal charges · Nov 30, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Hunt is still the State Auditor. His lawyer asked that he be allowed to travel to the Northern District of West Virginia for his duties, and prosecutors did not object. Prosecutors also asked the court to make clear that he may still resign.",
+   "tone": "normal",
+   "show": "Hunt is still the State Auditor. His lawyer asked that he be allowed to travel to the Northern District of West Virginia for his duties, and prosecutors did not object. Prosecutors also asked the court to make clear that he may still resign.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_plea_04.mp4",
+    "from": 3.69,
+    "label": "Source: WCHS-TV · state auditor pleads not guilty · Nov 30, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wsaz_plea_03.mp4",
+      "from": 0.0,
+      "label": "Source: WSAZ NewsChannel 3 · Hunt pleads not guilty to federal charges · Nov 30, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So what do we know? A grand jury indicted him. Prosecutors say career staff found nine properties ineligible, and that he signed the deeds anyway. Hunt says he is innocent. A jury, not a press conference, will decide.",
+   "tone": "calm",
+   "show": "So what do we know? A grand jury indicted him. Prosecutors say career staff found nine properties ineligible, and that he signed the deeds anyway. Hunt says he is innocent. A jury, not a press conference, will decide.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/doj_pc_03.mp4",
+    "from": 7.57,
+    "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wchs_pc_01.mp4",
+      "from": 8.75,
+      "label": "Source: WCHS-TV · federal prosecutors discuss the indictment · Nov 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "If a public official is indicted, should he step aside before trial, or is the presumption of innocence enough? Tell us in the comments.",
+   "tone": "normal",
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}

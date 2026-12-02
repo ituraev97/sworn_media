@@ -1,0 +1,70 @@
+{
+ "title": "Every Friday Afternoon: The Count Ten Bank Fraud Charge #shorts",
+ "template": "document-led · timecards",
+ "lines": [
+  {
+   "say": "Every Friday afternoon. That is when, the indictment says, a state employee left her duty station to work at the Auditor's private law firm.",
+   "tone": "hype",
+   "show": "Every Friday afternoon. That is when, the indictment says, a state employee left her duty station to work at the Auditor's private law firm.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_fri.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "COUNT TEN · BANK FRAUD",
+    "number": "FRIDAYS",
+    "label": "WV STATE AUDITOR'S OFFICE|INDICTMENT"
+   }
+  },
+  {
+   "say": "The indictment says she did not use accumulated leave for those afternoons. She was paid her regular state wages.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wowk_ind_02.mp4",
+    "from": 6.0,
+    "label": "Source: WOWK 13 News · Auditor Mark Hunt federally indicted · Nov 16, 2026"
+   }
+  },
+  {
+   "say": "It says the Auditor, Mark Hunt, and his deputy chief of staff knew she was being paid while working at the firm.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wsaz_pc_02.mp4",
+    "from": 8.0,
+    "label": "Source: WSAZ NewsChannel 3 · Hunt indicted by a federal grand jury · Nov 16, 2026"
+   }
+  },
+  {
+   "say": "The charge is bank fraud. The indictment says the scheme ran from May twenty twenty-five to at least September twenty twenty-six.",
+   "tone": "hype",
+   "show": "The charge is bank fraud. The indictment says the scheme ran from May 2025 to at least September 2026.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wchs_ind_02.mp4",
+    "from": 10.0,
+    "label": "Source: WCHS-TV · state auditor and office employees indicted · Nov 17, 2026"
+   }
+  },
+  {
+   "say": "Hunt pleaded not guilty. If convicted, bank fraud carries up to thirty years.",
+   "tone": "calm",
+   "show": "Hunt pleaded not guilty. If convicted, bank fraud carries up to 30 years.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wowk_plea_02.mp4",
+    "from": 10.0,
+    "label": "Source: WOWK 13 News · Hunt and co-defendants plead not guilty · Nov 30, 2026"
+   }
+  },
+  {
+   "say": "Is that a gray area, or something a jury should decide?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

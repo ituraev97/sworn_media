@@ -1,0 +1,28 @@
+# Secondary sources — fetched through a summarizing fetch tool (NOT verbatim page text; treat quotes as paraphrase unless marked)
+## West Virginia Watch / News From The States, Nov 17, 2026 (https://www.newsfromthestates.com/node/438585) — "indictment"
+- Indicted Monday Nov 16, 2026; Hunt (R), 66, Charleston; scheme to take multiple properties to benefit lawyer Robert L. Johns; Hunt signed nine tax delinquent deeds for Johns; prosecutors say Hunt overruled career employees who found Johns had not complied with the law.
+- Hunt and Johns face nine counts of theft of more than $5,000 by a public official, up to 10 years each; Hunt also faces one count of bank fraud, up to 30 years.
+- Hunt "has defended his actions as legally justifiable in his role". Hunt said in a statement Monday he is "innocent of these charges"; in a Facebook post said he "remain[s] focused on the work of the Auditor's Office" and will keep serving the public while the case proceeds.
+- House Speaker Roger Hanshaw (R-Clay) called for Hunt's immediate resignation within an hour of the announcement; said if Hunt stays the House will act swiftly in January, which could mean impeachment proceedings.
+- Senate Minority Leader Mike Woelfel (D-Cabell) called allegations, if true, "beyond troubling". WV Republican Party Chair Josh Holstein and WV Democratic Party Chair Mike Pushkin called on Hunt to resign.
+- Gov. Patrick Morrisey (via spokesperson): allegations are "troubling and must be taken seriously"; West Virginians "have every right to expect honesty, integrity and accountability from those entrusted with public office."
+- Capito quoted: "The rules governing public office are not optional." (not used in video)
+- Hunt elected 2024; previously served in the state Legislature; remains attorney with Mark A. Hunt & Associates PLLC. All five presumed innocent.
+## West Virginia Watch, Nov 8, 2026 (https://www.newsfromthestates.com/node/437377) — "deeds investigation"
+- Hunt is a former state senator, lawyer by trade; elected auditor 2024, took office January 2025; the auditor's office handles sale of properties with delinquent taxes, a responsibility shifted from county sheriffs in 2022.
+- Watch investigation found Hunt personally signed nine tax deeds between March and June 2025. State law assigns the signing of these deeds to the deputy land commissioner, not the auditor.
+- Hunt said the land division was disorganized when he arrived, deeds piled in boxes; after a call from attorney Robert L. Johns about unsigned deeds he decided to sign them to avoid potential lawsuits. Two of the nine deeds were signed after a legal deadline; he attributed delay to disorganization. He argued common law allows him to sign and said none of the allegations are criminal.
+- Johns is a bankruptcy attorney and U.S. bankruptcy trustee. (other details on private persons intentionally not used)
+## West Virginia Watch, Nov 30, 2026 (https://westvirginiawatch.com/2026/11/30/west-virginia-auditor-pleads-not-guilty-trial-date-set-for-february/)
+- Hunt pleaded not guilty Monday to a 10-count federal indictment charging theft of property and bank fraud. Appeared before Magistrate Judge Dwane Tinsley.
+- Trial Feb. 2; pretrial hearing for Hunt Jan. 13 (year not stated in the summary; MetroNews gives 2027).
+- Released on $10,000 unsecured bond, not in custody. Must remove any firearms from his office and turn his passport over to federal authorities. Tinsley modified his travel restriction so he can enter the Northern District of West Virginia because of his duties as a statewide elected official. Must maintain employment, but prosecution asked the court to clarify that he may still resign (AUSA Jonathan Storage).
+- Hunt said earlier this month he will keep serving as auditor. "Lawmakers and the governor have called for impeachment proceedings."
+- Johns pleaded not guilty, $10,000 unsecured bond; trial Feb. 2, pretrial hearing Jan. 14. Three auditor's-office employees made first court appearances; their cases assigned to U.S. District Judge Thomas E. Johnston.
+## WV MetroNews, Nov 30, 2026 (https://wvmetronews.com/2026/11/30/trial-date-set-for-february-2027-for-state-auditor-mark-hunt-associates-accused-in-fraud-corruption-scheme/)
+- Trial date Feb 2, 2027 for Hunt, Caudill and Johns; trial judge U.S. District Judge Thomas Johnston; Tinsley set the date. Hunt's attorney Connor Robertson asked that Hunt be allowed to travel to the Northern District of WV; federal prosecutors did not object.
+- Hunt pleaded not guilty and "said little during the hearing"; appeared in suit and tie; 66. Caudill pleaded not guilty (aiding and abetting; lying to FBI). Johns pleaded not guilty to nine counts of theft of property.
+- Hunt "Still the state auditor." Repeated calls to resign; if not, House of Delegates could begin impeachment proceedings in January 2027 or sooner. Pretrial hearing Jan 13, 2027, 9 a.m.; bond $10,000.
+## Court calendar page (https://www.wvsd.uscourts.gov/content/usa-vs-mark-hunt): Case 2:26-cr-137, Magistrate Judge Dwane L. Tinsley, Initial Appearance/Arraignment Monday Nov 30, 2026, 14:00, Charleston.
+## Wikipedia "Mark Hunt (politician)": born Jan 23, 1960, Charleston WV; Republican since 2022, previously Democratic; WV Senate 8th district 2022–2025; House of Delegates 1994–2000 and 2004–2014; took office as Auditor Jan 13, 2025.
+## Other indictments (RECAP archive.org gov.uscourts.wvsd.244433 Johns 2:26-cr-00139; 244431 Caudill 2:26-cr-00138; 244426 Cole 2:26-cr-00136): same nine theft counts; Caudill and Cole also 18 U.S.C. 1001(a)(2) false statements. Hunt: 2:26-cr-00137 (gov.uscourts.wvsd.244428).
