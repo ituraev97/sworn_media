@@ -1,0 +1,50 @@
+{
+ "A": {
+  "left": {
+   "img": "img/t_A.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false
+  },
+  "right": {
+   "q": [
+    "FEDS SAY",
+    "9 DEEDS"
+   ]
+  },
+  "split": 0.58,
+  "tag": "INDICTED"
+ },
+ "B": {
+  "left": {
+   "q": [
+    "WV AUDITOR",
+    "10 COUNTS"
+   ]
+  },
+  "right": {
+   "img": "img/t_B.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false
+  },
+  "split": 0.5,
+  "tag": "INDICTED"
+ },
+ "C": {
+  "left": {
+   "img": "img/t_C.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false
+  },
+  "right": {
+   "q": [
+    "EVERY",
+    "FRIDAY"
+   ]
+  },
+  "split": 0.5,
+  "tag": "BANK FRAUD COUNT"
+ }
+}
