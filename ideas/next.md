@@ -1,45 +1,45 @@
 # Ideas for today — 2026-12-02
 
-Written automatically by the analytics dashboard. Verdict: Канал проседает: 12 загрузок за 7 дней дали всего 336 просмотров, новый long 5H2dkkzRCW8 — 0 просмотров; лучшие видео остаются в прошлом (i4Uhneso1Qw — 1 151, score 25,58; TwKwSIpXuT8 — 189, score 10,5).
+Written automatically by the analytics dashboard. Verdict: Медиана Shorts 45 просмотров, лонги 16; лучший ролик i4Uhneso1Qw (37 месяцев экс-мэру Джексона, FBI-ловушка) — 1 151 просмотр (score 25.6, удержание 76.7%); остальное — 4–330.
 
 ## 20261128-sworn-1 · P1 · long
 **Elizabeth Holmes: 4 Counts, 135 Months — What the Theranos Jury Saw**
 
-Why: Elizabeth Holmes сейчас в топе Wikipedia (en); Times Radio «What Elizabeth Holmes' Former Colleagues Make of the New Film» — 100 478; «elizabeth holmes» — главный поисковый запрос канала (27).
-Evidence: https://youtu.be/efaTkaexg0U
+Why: Поисковый запрос аудитории «elizabeth holmes» — 27 («elizabeth holmes trial» ещё 4); у конкурентов свежие ролики по новому фильму: efaTkaexg0U 102 697, qQmBH03bHLY 96 144, P_SCA5M9BTg 134 958.
+Evidence: https://youtu.be/efaTkaexg0U, https://youtu.be/qQmBH03bHLY, https://youtu.be/P_SCA5M9BTg
 
 ## 20261128-sworn-2 · P1 · short
 **135 Months: Elizabeth Holmes' Sentence in 35 Seconds**
 
-Why: Тот же спрос (Wikipedia-топ, поиск 27 + «elizabeth holmes trial» 4); формат «срок + имя» дал i4Uhneso1Qw score 25,58.
+Why: Тот же повод; формат «N Months: …» уже дал нашу лучшую отдачу: i4Uhneso1Qw — 1 151 просмотр (score 25.58).
+Evidence: https://youtu.be/i4Uhneso1Qw, https://youtu.be/efaTkaexg0U
+
+## 20261202-sworn-3 · P2 · short
+**12 Years: Profit Connect's Founder and the $24 Million Crypto Fraud**
+
+Why: Новость ≤72 ч (TradingView): «Profit Connect Founder Sentenced to 12 Years for $24 Million Crypto Fraud»; приговор вынесен — «fraud» допустим; шаблон «N Months/Years» = i4Uhneso1Qw (score 25.58).
 Evidence: https://youtu.be/i4Uhneso1Qw
 
-## 20261201-sworn-3 · P2 · short
-**$1.2 Million From a City Water Utility. Then 2 Women Were Sentenced #shorts**
+## 20261202-sworn-4 · P2 · short
+**W.Va. State Auditor Pleads Not Guilty to Federal Charges: What the Indictment Alleges**
 
-Why: Новость 3–4 ч назад (AL.com, NBC 15): двое приговорены по делу Prichard Water Works, реституция больше $1,2 млн.
-Evidence: —
+Why: Новость ≤72 ч (WSAZ, WV MetroNews): аудитор Mark Hunt не признал вину; суд назначен на февраль 2027; паттерн «чиновник + ловушка/взятка» = i4Uhneso1Qw, 8YxYb_KY8DM.
+Evidence: https://youtu.be/i4Uhneso1Qw, https://youtu.be/8YxYb_KY8DM
 
-## 20261129-sworn-2 · P2 · short
-**47 Months: He Used AI to Pose as Streamer N3on and Took $260K in Crypto**
+## 20261202-sworn-5 · P3 · short
+**Backward Hat Capital: The $600 Million Fund — What Prosecutors Allege, Number by Number #shorts**
 
-Why: Новость 69 ч назад (NewsCord): Дэвид Санчес получил 47 месяцев за мошенничество с имитацией N3on; приговор есть — «fraud» допустим.
-Evidence: —
-
-## 20261130-sworn-5 · P3 · short
-**6 Years: Billy McFarland's Fyre Festival Sentence in 35 Seconds**
-
-Why: Поиск: «fyre festival» 5, «billy mcfarland» 3 — запросы уже приводят зрителей; формат «срок + имя» — лучший на канале.
-Evidence: https://youtu.be/i4Uhneso1Qw
+Why: Поиск «backward hat» (7) + «backwards hat» (7) + «backward hat capital» (5); TwKwSIpXuT8 — 209 просмотров (score 13.06), у конкурентов 5+ роликов рядом с нашим.
+Evidence: https://youtu.be/TwKwSIpXuT8, https://youtu.be/ohya5jdPX_A
 
 ## What works on this channel now
-- i4Uhneso1Qw «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting» — 1 151, score 25,58, AVP 76,7%; long wyKrcCmqwY8 — 103, 5,72.
-- TwKwSIpXuT8 «Backward Hat Capital: 2 Founders of $600M Forex Fund CHARGED» — 189, score 10,5, AVD 324 с.
-- Паттерн: срок/сумма + узнаваемое имя; поиск приносит 652 просмотра — «elizabeth holmes» (27), «chokwe antar lumumba» (8), «backward hat capital» (7).
+- i4Uhneso1Qw «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting» — 1 151 просмотр, score 25.58, удержание 76.7%.
+- 8YxYb_KY8DM «They're Not FBI by the Way: The DA Who Vouched» — 328 (7.29); TwKwSIpXuT8 «Backward Hat Capital» (лонг) — 209 (13.06); QNYrb4hLhAI — 152 (3.38).
+- Паттерн: публичное лицо + точный срок/сумма + цитата из дела; поиск «elizabeth holmes» (27), «backward hat» (19), «chokwe antar lumumba» (8).
 
 ## What does not work
-- Georgia jury duty scams: long 5H2dkkzRCW8 — 0, Shorts ZYn1YMZ1Hv4 — 8, hU3u31p0AjM — 1: дело без имени и без приговора.
-- Huawei: long 0qhF6QSVQ88 — 9 (0,5), 4 Shorts — 45–65: корпорация без человеческого лица не цепляет.
+- hU3u31p0AjM «Affidavit Details Fake Court Sites» — 4 просмотра, jekrry8wKb4 «Acquitted… Then Guilty of Bribing a Juror» — 2, _z6_a7AgXg4 «Why Did Investors Call Their Money a 'Donation'?» — 7: вопросительные/абстрактные заголовки без имени и срока.
+- Huawei-шорты и лонг 0qhF6QSVQ88 — 45–65 просмотров (score 1.0–1.4) и 10 на лонг; 5H2dkkzRCW8 «Georgia Inmates Ran Fake Jury Duty Scams» — 0.
 
 ## Fix
-Проверить дубль: дело Georgia jury duty залито дважды (3_16deUa0xU и 5H2dkkzRCW8, 0 просмотров) — оставить одно и переименовать с цифрой «800+ Targeted» в начале.
+Остановить шорты с вопросительными заголовками без имени/срока (2–7 просмотров) и дела без публичной фигуры (Huawei, jury-duty scams: 0–65).
