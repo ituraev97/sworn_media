@@ -5,6 +5,23 @@ Do these BEFORE anything else in this run; say in the run report what you fixed.
 - 5 of the last 9 videos failed the QA gate, most often 'mix'. Run tools/cinema/qa_gate.py locally BEFORE requesting the upload and fix until PASS.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
+# DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
+Measured 2026-12-03 with the YouTube API: in our own niches, channels 1–3 months old with under 20k subscribers got 0.4–4.5 MILLION views
+on long videos this month, on the SAME topics we covered (Florida Learjet: theirs 4.5M, ours 54; Midway: 1.2M vs 131; NEOM: 370k vs 63).
+The niche and the topic are fine. We lose on the title, the thumbnail and speed. So:
+1. TOPIC: take it from the "PROVEN THIS MONTH" list at the end of this file (long videos of SMALL channels that won this month) or a clear
+   sibling of one (same event, same person, same kind of story). A topic with no proven sibling is not produced as a long video.
+   News-type topics (crash, arrest, verdict, game scandal): publish within 48 h of the event, 8–12 minutes. Late = skip.
+2. TITLE: human stakes in plain words, the way the winners write: "The Last 77 Seconds of ...", "... Was Even Worse Than We Thought",
+   "The Twins Who Sold Out El Chapo". FORBIDDEN in titles: agency names as the hook (NTSB, DOJ, DEA said/found), "So Far", "What X Has Said",
+   model codes in brackets "(CRJ-900)", case numbers, hedging. Accuracy stays in the VIDEO, not in the title. Never lie; simplify.
+3. THUMBNAIL: bright and colourful, readable at phone size, PEOPLE in it (a face, or people visible inside the plane/ship/cell),
+   one phrase of 2–3 words about the people ("9 ON BOARD", "NO WARNING"). FORBIDDEN: dark grey/black backgrounds, document or "REPORT"
+   badges, HUD/terminal text, a number nobody understands ("0.0%"), a frame from the video. Look at the winners thumbnails first
+   (https://i.ytimg.com/vi/<id>/mqdefault.jpg for ids in the list) and beat them in the same visual language.
+4. FIRST 30 SECONDS: open on the most dramatic moment and the open question; no channel intro, no source list, no "in this video".
+5. Shorts are trailers of the current long video (same event, title points to the long), not separate small topics.
+
 # GROWTH RULES — all channels (owner 2026-11-28)
 Source: YouTube Help Center / Creator Insider (Todd Beaupré, Sep 2026) / YPP policy + our own YouTube Analytics (28 days).
 
@@ -160,3 +177,21 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - Voice audit 2026-11-28: SWORN narration is the flattest of all channels (pitch variation 2.6–2.7 semitones, loudness range 10 dB = monotone). Every run must really use Chatterbox via the TTS relay; if it falls back to Kokoro, use the 'livelier Kokoro' method from coldwarrant-media pipeline/tts_ep.py (commit 54a45a8, owner choice 2026-11-27): blend of voices, per-sentence synthesis, short sentences slower + longer pause, long ones quicker, ±2% jitter — measured on COLD WARRANT as lively as Chatterbox.
 - Mark ~25% of paragraphs tone "hype" (verdicts, the moment the fraud is exposed, numbers) and ~15% "calm" (context) — the relay engine became more expressive today.
 - Target 150–165 words/min for longs, no silence > 0.6 s except one deliberate beat before a reveal.
+
+## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
+views | minutes | channel (subs, channel age) | title | id
+- 4,892,074 | 32 min | Cam Stories TV (76,600 subs, 15 mo) | Scammers Return to Dealership After Buying 2 $150K Luxury Cars With Stolen Credit Cards & Fake ID | 3T1b9oEdYNU
+- 4,004,799 | 16 min | Rameshth Neekhra  (64,900 subs, 15 mo) | Finally Karma Caught Up to Bageshwar Baba? 😨 | 01cahdNSDB0
+- 1,790,868 | 9 min | Federal Desk (8,160 subs, 1 mo) | $53M Gone From A Small Illinois Town For 22 Years As 21 Audits Found Nothing | yVzpV_7nVZo
+- 790,557 | 39 min | Shashi Core  (7,610 subs, 6 mo) | Reality of Bageshwar Dham Baba | Shocking Truth | Documentary | SGs0purLoik
+- 403,874 | 24 min | Bodycam Rico (9,800 subs, 2 mo) | 3 Scammers Cashing $30,000 Fake Check Snitch on Each other After Getting Caught Red Handed | BsR9DdSAW_E
+- 346,823 | 20 min | Bodycam Rico (9,800 subs, 2 mo) | Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce | QJEONo4G17I
+- 302,092 | 28 min | Maroon Originals (18,800 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
+- 282,632 | 86 min | Blue lucky (38,500 subs, 5 mo) | Based On A True Story | Obsessed with Fame 2026 | Drama Thriller | Full Movie | 6vxyrDtX-AQ
+- 215,406 | 20 min | Forgotten Nigeria (1,730 subs, 1 mo) | Hushpuppi: The Full Story, From the Court Record | 81BOdlcQHtg
+- 192,012 | 68 min | Twistbound Stories (6,740 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
+- 159,377 | 22 min | traced_ (726 subs, 2 mo) | How This Man Faked His Own Death to Escape a Max-Security Prison | 15Y7ETyyTIw
+- 143,970 | 37 min | Lightbox Documentaries (6,860 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
+- 122,625 | 9 min | Express Report (28,100 subs, 6 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
+- 97,447 | 130 min | All Documentaries  (26,500 subs, 10 mo) | Tenant Won't Leave After Court Order | Nightmare Tenants, Slum Landlords | mcgxG6u6iHw
+- 94,801 | 12 min | All 50 report (1,880 subs, 1 mo) | $906M Medicare Fraud Allegations Against Filipino Nurse As US Authorities Seize $35M In Assets | LBogU7T_qK0
