@@ -262,15 +262,6 @@
       "from": 0.0,
       "label": "Charleston, W.Va. · drone footage (2024) · Source: Infinite Destinations"
      }
-    },
-    {
-     "at": 0.75,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wsaz_fed_02.mp4",
-      "from": 0.0,
-      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
-     }
     }
    ],
    "show": "The indictment describes the office this way. An executive agency of the state, headquartered at the State Capitol, and led by the State Auditor, a position created by the West Virginia Constitution."
@@ -524,15 +515,6 @@
       "from": 0.0,
       "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
      }
-    },
-    {
-     "at": 0.725,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wsaz_fed_03.mp4",
-      "from": 0.0,
-      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
-     }
     }
    ]
   },
@@ -603,15 +585,6 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/wsaz_fed_04.mp4",
-      "from": 0.0,
-      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
-     }
-    },
-    {
-     "at": 0.825,
-     "scene": {
-      "type": "clip",
       "file": "footage/doj_pc_11.mp4",
       "from": 0.0,
       "label": "Source: U.S. Attorney's Office, S.D. W.Va. · press conference on the indictment · Nov 16, 2026"
@@ -671,21 +644,12 @@
    },
    "cuts": [
     {
-     "at": 0.333,
+     "at": 0.5,
      "scene": {
       "type": "clip",
       "file": "footage/wchs_ind_01.mp4",
       "from": 6.79,
       "label": "Source: WCHS-TV · state auditor and office employees indicted · Nov 17, 2026"
-     }
-    },
-    {
-     "at": 0.667,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wsaz_fed_02.mp4",
-      "from": 4.24,
-      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
      }
     }
    ]
@@ -847,15 +811,6 @@
    "cuts": [
     {
      "at": 0.5,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wsaz_fed_03.mp4",
-      "from": 6.17,
-      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
-     }
-    },
-    {
-     "at": 0.75,
      "scene": {
       "type": "clip",
       "file": "footage/wchs_pc_04.mp4",
@@ -1190,26 +1145,17 @@
    "scene": {
     "type": "clip",
     "file": "footage/capitol_02.mp4",
-    "from": 4.24,
+    "from": 7.37,
     "label": "Charleston, W.Va. · drone footage (2024) · Source: Infinite Destinations"
    },
    "cuts": [
     {
-     "at": 0.333,
+     "at": 0.5,
      "scene": {
       "type": "clip",
       "file": "footage/wchs_res_01.mp4",
       "from": 8.81,
       "label": "Source: WCHS-TV · lawmaker calls for the auditor's resignation over the deed controversy · Nov 10, 2026"
-     }
-    },
-    {
-     "at": 0.667,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wsaz_fed_02.mp4",
-      "from": 12.27,
-      "label": "Source: WSAZ NewsChannel 3 · Auditor Hunt faces federal charges · Nov 17, 2026"
      }
     }
    ]
@@ -1242,18 +1188,18 @@
    "show": "As of November thirtieth, Hunt had not resigned. WV MetroNews reported that if he stays, the House of Delegates could begin impeachment proceedings in January 2027, or sooner. Impeachment is a political process. It does not require a conviction.",
    "scene": {
     "type": "clip",
-    "file": "footage/wchs_gov_04.mp4",
+    "file": "footage/wchs_gov2_02.mp4",
     "from": 0.0,
-    "label": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 19, 2026"
+    "label": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 18, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/wchs_gov2_02.mp4",
-      "from": 0.0,
-      "label": "Source: WCHS-TV · governor calls for lawmakers to consider impeachment · Nov 18, 2026"
+      "file": "footage/wchs_res_03.mp4",
+      "from": 8.81,
+      "label": "Source: WCHS-TV · lawmaker calls for the auditor's resignation over the deed controversy · Nov 10, 2026"
      }
     }
    ]
@@ -1273,18 +1219,18 @@
    "show": "November 30. Charleston. Hunt appeared in federal court in a suit and tie. He said little. He was before U.S. Magistrate Judge Dwane Tinsley, and he pleaded not guilty.",
    "scene": {
     "type": "clip",
-    "file": "footage/wchs_plea_02.mp4",
+    "file": "footage/wowk_plea_02.mp4",
     "from": 0.0,
-    "label": "Source: WCHS-TV · state auditor pleads not guilty · Nov 30, 2026"
+    "label": "Source: WOWK 13 News · Hunt and co-defendants plead not guilty · Nov 30, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/wowk_plea_02.mp4",
+      "file": "footage/wsaz_plea_02.mp4",
       "from": 0.0,
-      "label": "Source: WOWK 13 News · Hunt and co-defendants plead not guilty · Nov 30, 2026"
+      "label": "Source: WSAZ NewsChannel 3 · Hunt pleads not guilty to federal charges · Nov 30, 2026"
      }
     }
    ]
@@ -1307,21 +1253,10 @@
    "show": "Johns pleaded not guilty. So did Caudill. Three employees of the auditor's office also made first court appearances. The judge released Hunt on a $10,000 unsecured bond. He must remove any firearms from his office, and turn over his passport.",
    "scene": {
     "type": "clip",
-    "file": "footage/wchs_plea_03.mp4",
+    "file": "footage/wsaz_plea_03.mp4",
     "from": 0.0,
-    "label": "Source: WCHS-TV · state auditor pleads not guilty · Nov 30, 2026"
-   },
-   "cuts": [
-    {
-     "at": 0.5,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wowk_plea_03.mp4",
-      "from": 0.0,
-      "label": "Source: WOWK 13 News · Hunt and co-defendants plead not guilty · Nov 30, 2026"
-     }
-    }
-   ]
+    "label": "Source: WSAZ NewsChannel 3 · Hunt pleads not guilty to federal charges · Nov 30, 2026"
+   }
   },
   {
    "say": "The dates. Hunt has a pretrial hearing on January thirteenth. And trial is set for February second, twenty twenty-seven, for Hunt, Caw-dill and Johns. The trial judge is U.S. District Judge Thomas Johnston.",
@@ -1378,18 +1313,18 @@
    "show": "Hunt is still the State Auditor. His lawyer asked that he be allowed to travel to the Northern District of West Virginia for his duties, and prosecutors did not object. Prosecutors also asked the court to make clear that he may still resign.",
    "scene": {
     "type": "clip",
-    "file": "footage/wchs_plea_04.mp4",
-    "from": 3.69,
-    "label": "Source: WCHS-TV · state auditor pleads not guilty · Nov 30, 2026"
+    "file": "footage/wsaz_plea_03.mp4",
+    "from": 0.0,
+    "label": "Source: WSAZ NewsChannel 3 · Hunt pleads not guilty to federal charges · Nov 30, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/wsaz_plea_03.mp4",
-      "from": 0.0,
-      "label": "Source: WSAZ NewsChannel 3 · Hunt pleads not guilty to federal charges · Nov 30, 2026"
+      "file": "footage/wowk_plea_01.mp4",
+      "from": 8.94,
+      "label": "Source: WOWK 13 News · Hunt and co-defendants plead not guilty · Nov 30, 2026"
      }
     }
    ]
