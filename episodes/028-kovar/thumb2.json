@@ -1,0 +1,3 @@
+{"A":{"left":{"img":"img/t_A.jpg","cover":true,"pos":"50% 50%","vignette":false},"right":{"q":["$24M","12 YEARS"]},"split":0.5,"tag":"AI SUPERCOMPUTER"},
+ "B":{"left":{"q":["WHERE DID","THE $24M GO?"]},"right":{"img":"img/t_B.jpg","cover":true,"pos":"50% 50%","vignette":false},"split":0.5,"tag":"PROFIT CONNECT"},
+ "C":{"left":{"img":"img/t_C.jpg","cover":true,"pos":"50% 50%","vignette":false},"right":{"q":["15 COUNTS","GUILTY"]},"split":0.5,"tag":"SUPERCOMPUTER?"}}

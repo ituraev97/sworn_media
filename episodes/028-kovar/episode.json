@@ -1,0 +1,918 @@
+{
+ "label": "SWORN 028 · BRENT KOVAR, THE $24 MILLION AI SUPERCOMPUTER",
+ "lines": [
+  {
+   "say": "November thirtieth, twenty twenty-six. A federal judge in Las Vegas sentences a businessman to one hundred forty-four months in prison. Twelve years.",
+   "tone": "hype",
+   "show": "November 30, 2026. A federal judge in Las Vegas sentences a businessman to 144 months in prison. Twelve years.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_01.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/n3_01.mp4",
+      "from": 0.0,
+      "label": "Source: News 3 Las Vegas · report on the Kovar sentence · Dec 1, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "This is what the First Assistant United States Attorney said in the Justice Department's release.",
+   "tone": "hype",
+   "show": "This is what the First Assistant United States Attorney said in the Justice Department's release.",
+   "scene": {
+    "type": "quote",
+    "q": "You can try to fool investors with fake tech and empty promises for a little while, but you will never outrun federal law enforcement.",
+    "case": "Sigal Chattah, First Assistant U.S. Attorney, D. Nev.",
+    "doc": "Press release, Nov. 30, 2026",
+    "cite": "justice.gov/usao-nv",
+    "size": "lg"
+   }
+  },
+  {
+   "say": "His name is Brent Koh-var. His company, Profit Connect, told investors it ran an artificial intelligence supercomputer that mined cryptocurrency. Prosecutors say he took twenty-four million dollars from at least four hundred investors. In August, a jury convicted him on fifteen counts.",
+   "tone": "hype",
+   "show": "His name is Brent Kovar. His company, Profit Connect, told investors it ran an artificial intelligence supercomputer that mined cryptocurrency. Prosecutors say he took $24 million from at least 400 investors. In August, a jury convicted him on 15 counts.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_02.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/n3_02.mp4",
+      "from": 0.0,
+      "label": "Source: News 3 Las Vegas · report on the Kovar sentence · Dec 1, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The government asked for two hundred sixty-two months. The judge gave him one hundred forty-four. This is how a pitch about an AI supercomputer ended in a federal courtroom.",
+   "tone": "hype",
+   "show": "The government asked for 262 months. The judge gave him 144. This is how a pitch about an AI supercomputer ended in a federal courtroom.",
+   "scene": {
+    "type": "title",
+    "kicker": "SWORN · CASE 028 · SENTENCED",
+    "title": "The $24 Million|\"AI Supercomputer\"",
+    "sub": "Brent Kovar · convicted Aug 2026 · sentenced Nov 30, 2026 · 144 months"
+   }
+  },
+  {
+   "say": "Chapter one. The pitch.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "I",
+    "title": "The Pitch"
+   }
+  },
+  {
+   "say": "A federal judge described that pitch. In July twenty twenty-one, the Securities and Exchange Commission asked her to freeze the defendants' assets. At that early stage, the order described what the SEC's evidence showed. It was not a verdict. She wrote that Profit Connect is a software company that designed artificially intelligent software that runs on the I-B-M Watson supercomputer, and on Amazon's systems.",
+   "tone": "normal",
+   "show": "A federal judge described that pitch. In July 2021, the Securities and Exchange Commission asked her to freeze the defendants' assets. At that early stage, the order described what the SEC's evidence showed. It was not a verdict. She wrote that Profit Connect is a software company that designed artificially intelligent software that runs on the IBM Watson supercomputer, and on Amazon's systems.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p04.jpg",
+    "pan": [
+     0.071,
+     0.131
+    ],
+    "hl": [
+     0.0,
+     0.1523,
+     1.0,
+     0.277
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "“The IBM Watson supercomputer”",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "According to the order, the company sold what it called seats. A seat meant computing time on that supercomputer. To invest, people were told to open what the order calls a Wealth Builder account on the company's website, and put money in it.",
+   "tone": "normal",
+   "show": "According to the order, the company sold what it called seats. A seat meant computing time on that supercomputer. To invest, people were told to open what the order calls a Wealth Builder account on the company's website, and put money in it.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p04.jpg",
+    "pan": [
+     0.158,
+     0.218
+    ],
+    "hl": [
+     0.0,
+     0.3266,
+     1.0,
+     0.1027
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "A “seat” on the supercomputer",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "The order says the accounts came with promises of fixed returns. A lump-sum investment was guaranteed a fixed annual return between twenty and thirty percent. A monthly subscription, between fifteen and twenty. And a youth account, meant to be given as a gift to children and grandchildren, at twenty percent.",
+   "tone": "normal",
+   "show": "The order says the accounts came with promises of fixed returns. A lump-sum investment was guaranteed a fixed annual return between 20 and 30 percent. A monthly subscription, between 15 and 20. And a youth account, meant to be given as a gift to children and grandchildren, at 20 percent.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p04.jpg",
+    "pan": [
+     0.332,
+     0.392
+    ],
+    "hl": [
+     0.0,
+     0.4311,
+     1.0,
+     0.2421
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "“Guaranteed a fixed annual return”",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "There was more. The Justice Department says Koh-var also offered a one hundred percent money-back guarantee. And that he claimed Profit Connect was backed by hundreds of millions of dollars in cryptocurrency reserves. Prosecutors say the evidence at trial proved both claims false.",
+   "tone": "normal",
+   "show": "There was more. The Justice Department says Kovar also offered a 100% money-back guarantee. And that he claimed Profit Connect was backed by hundreds of millions of dollars in cryptocurrency reserves. Prosecutors say the evidence at trial proved both claims false.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_b.jpg",
+    "pan": [
+     0.037,
+     0.097
+    ],
+    "hl": [
+     0.0,
+     0.0719,
+     1.0,
+     0.3693
+    ],
+    "kicker": "U.S. ATTORNEY'S OFFICE RELEASE · NOV 30, 2026",
+    "title": "“A 100% money-back guarantee”",
+    "src": "U.S. Attorney's Office, D. Nev., press release, Nov. 30, 2026 (re-typeset)"
+   }
+  },
+  {
+   "say": "And the pitch was on YouTube. The SEC gave the court a transcript of a YouTube video in which Brent Koh-var and another person pitch the company. The judge wrote that in it, Koh-var assures potential investors that they will receive significant returns, with little risk, because the supercomputer makes artificially intelligent market trades.",
+   "tone": "hype",
+   "show": "And the pitch was on YouTube. The SEC gave the court a transcript of a YouTube video in which Brent Kovar and another person pitch the company. The judge wrote that in it, Kovar assures potential investors that they will receive significant returns, with little risk, because the supercomputer makes artificially intelligent market trades.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p10.jpg",
+    "pan": [
+     0.559,
+     0.619
+    ],
+    "hl": [
+     0.0,
+     0.7098,
+     1.0,
+     0.1377
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "“A pitch … made on YouTube”",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "The order says the video went further. Koh-var said the supercomputer decodes only the parts of the blockchain with a high statistical chance of containing transactions. That, he said, let the company profit from mining Bitcoin any time it was worth more than nine hundred dollars. Investors, he said, could withdraw at any time, in increments of one thousand dollars.",
+   "tone": "normal",
+   "show": "The order says the video went further. Kovar said the supercomputer decodes only the parts of the blockchain with a high statistical chance of containing transactions. That, he said, let the company profit from mining Bitcoin any time it was worth more than $900. Investors, he said, could withdraw at any time, in increments of $1,000.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p11.jpg",
+    "pan": [
+     0.0,
+     0.026
+    ],
+    "hl": [
+     0.0,
+     0.0826,
+     1.0,
+     0.2073
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "“…profitable mining Bitcoin anytime it’s valued above $900”",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "But the order says the defendants dissuaded investors from making big withdrawals. They advised them that the most financially sound option was long-term investment, to get the most from the promised interest compounding. In other words, the advice was to stay invested.",
+   "tone": "normal",
+   "show": "But the order says the defendants dissuaded investors from making big withdrawals. They advised them that the most financially sound option was long-term investment, to get the most from the promised interest compounding. In other words, the advice was to stay invested.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p11.jpg",
+    "pan": [
+     0.019,
+     0.079
+    ],
+    "hl": [
+     0.0,
+     0.1872,
+     1.0,
+     0.1027
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "“Dissuade investors from making big withdrawals”",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "Here is how the Justice Department's release describes the scheme. Koh-var knew his company was not profitable, it says. It had no reserves. And it had no legitimate means to honor the money-back guarantee.",
+   "tone": "normal",
+   "show": "Here is how the Justice Department's release describes the scheme. Kovar knew his company was not profitable, it says. It had no reserves. And it had no legitimate means to honor the money-back guarantee.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_03.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/n3_03.mp4",
+      "from": 0.0,
+      "label": "Source: News 3 Las Vegas · report on the Kovar sentence · Dec 1, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter two. The data center.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "II",
+    "title": "The Data Center"
+   }
+  },
+  {
+   "say": "So what did the data center look like? The Justice Department released four photographs of the Profit Connect data center, from the case. Here are the first two, with the labels from the Justice Department's page. The first reads, Profit Connect Data Center, Defendant's Office. The second, Profit Connect Data Center, Truck and R2D2.",
+   "tone": "normal",
+   "show": "So what did the data center look like? The Justice Department released four photographs of the Profit Connect data center, from the case. Here are the first two, with the labels from the Justice Department's page. The first reads, Profit Connect Data Center, Defendant's Office. The second, Profit Connect Data Center, Truck and R2D2.",
+   "scene": {
+    "type": "doc",
+    "img": "img/photos_a.jpg",
+    "pan": [
+     0.0,
+     0.0
+    ],
+    "hl": [
+     0.0,
+     0.1,
+     1.0,
+     0.8
+    ],
+    "kicker": "PHOTOS FROM U.S. v. KOVAR · U.S. ATTORNEY'S OFFICE, D. NEV.",
+    "title": "Profit Connect data center",
+    "src": "U.S. Attorney's Office, D. Nev., press release, Nov. 30, 2026 (re-typeset)"
+   }
+  },
+  {
+   "say": "And here are the other two. One is labeled, alleged tube supercomputer, at back. The other is labeled, dune buggies at front, and row of alleged tube supercomputers at back. The word alleged is the Justice Department's. A jury heard the trial evidence and convicted Koh-var.",
+   "tone": "hype",
+   "show": "And here are the other two. One is labeled, Alleged tube \"supercomputer\" at back. The other is labeled, Dune Buggies at front and Row of alleged tube \"supercomputers\" at back. The word alleged is the Justice Department's. A jury heard the trial evidence and convicted Kovar.",
+   "scene": {
+    "type": "doc",
+    "img": "img/photos_b.jpg",
+    "pan": [
+     0.0,
+     0.0
+    ],
+    "hl": [
+     0.0,
+     0.1,
+     1.0,
+     0.8
+    ],
+    "kicker": "PHOTOS FROM U.S. v. KOVAR · U.S. ATTORNEY'S OFFICE, D. NEV.",
+    "title": "Alleged tube \"supercomputers\"",
+    "src": "U.S. Attorney's Office, D. Nev., press release, Nov. 30, 2026 (re-typeset)"
+   }
+  },
+  {
+   "say": "Chapter three. Where the money went.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "III",
+    "title": "Where the Money Went"
+   }
+  },
+  {
+   "say": "Back in twenty twenty-one, an SEC accountant reviewed the money. The judge's order describes what the accountant told the court. Between May twenty eighteen and April twenty twenty-one, thirteen million, six hundred eighty thousand, one hundred ninety-six dollars and fifty-four cents was deposited into Profit Connect's main checking account. Over ninety percent of the deposits, the order says, appeared to come from people investing in the Wealth Builder accounts.",
+   "tone": "normal",
+   "show": "Back in 2021, an SEC accountant reviewed the money. The judge's order describes what the accountant told the court. Between May 2018 and April 2021, $13,680,196.54 was deposited into Profit Connect's main checking account. Over 90 percent of the deposits, the order says, appeared to come from people investing in the Wealth Builder accounts.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p04.jpg",
+    "pan": [
+     0.541,
+     0.601
+    ],
+    "hl": [
+     0.0,
+     0.7098,
+     1.0,
+     0.1028
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "$13,680,196.54 deposited",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "The accountant looked for the investing. She told the court she did not identify any transactions consistent with investing activities. And no incoming cash from investment or brokerage accounts that would result from profitable stock trades.",
+   "tone": "hype",
+   "show": "The accountant looked for the investing. She told the court she did not identify any transactions consistent with investing activities. And no incoming cash from investment or brokerage accounts that would result from profitable stock trades.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p05.jpg",
+    "pan": [
+     0.0,
+     0.0
+    ],
+    "hl": [
+     0.0,
+     0.0826,
+     1.0,
+     0.1376
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "“…did not identify any transactions consistent with investing activities”",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "The website had promised something else. According to the order, it said the company's financial reserves were significantly higher than all of its seat purchasers' deposits combined. But the accountant's review of the bank records, the order says, showed the main checking account held less than twenty percent of the roughly twelve million dollars investors had presumably deposited.",
+   "tone": "normal",
+   "show": "The website had promised something else. According to the order, it said the company's financial reserves were significantly higher than all of its seat purchasers' deposits combined. But the accountant's review of the bank records, the order says, showed the main checking account held less than 20 percent of the roughly $12 million investors had presumably deposited.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p05.jpg",
+    "pan": [
+     0.262,
+     0.322
+    ],
+    "hl": [
+     0.0,
+     0.2917,
+     1.0,
+     0.3815
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "Reserves: “less than 20 percent”",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "And the order says the money was leaving fast. The money presumed to come from investors was being paid out at an alarming rate. A footnote adds one number. More than five million dollars was paid out in two months, April and May of twenty twenty-one.",
+   "tone": "hype",
+   "show": "And the order says the money was leaving fast. The money presumed to come from investors was being paid out at an alarming rate. A footnote adds one number. More than $5 million was paid out in two months, April and May of 2021.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p05.jpg",
+    "pan": [
+     0.402,
+     0.462
+    ],
+    "hl": [
+     0.0,
+     0.5705,
+     1.0,
+     0.1027
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "“Disbursed at an alarming rate”",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "Then the order lists where the money went, according to the accountant. More than three million dollars to people she believed were promoters, described as social media influencers. More than two million to individuals associated with Profit Connect, including Brent Koh-var. A house in Nevada, bought for four hundred forty thousand dollars. More than two hundred thousand dollars of motorcycles. And only six hundred twenty-nine thousand, seven hundred twenty-nine dollars that appeared to have gone to investors.",
+   "tone": "hype",
+   "show": "Then the order lists where the money went, according to the accountant. More than $3 million to people she believed were promoters, described as social media influencers. More than $2 million to individuals associated with Profit Connect, including Brent Kovar. A house in Nevada, bought for $440,000. More than $200,000 of motorcycles. And only $629,729 that appeared to have gone to investors.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p06.jpg",
+    "pan": [
+     0.106,
+     0.166
+    ],
+    "hl": [
+     0.0,
+     0.29,
+     1.0,
+     0.139
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "“…only a paltry $629,729”",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "The order also noted something about Koh-var's past. The SEC's evidence, the judge wrote, showed that he appears to have been permanently enjoined from violating federal securities laws involving penny stocks, in an earlier case, S-E-C versus Sky Way Global, in Florida.",
+   "tone": "normal",
+   "show": "The order also noted something about Kovar's past. The SEC's evidence, the judge wrote, showed that he appears to have been permanently enjoined from violating federal securities laws involving penny stocks, in an earlier case, SEC versus Sky Way Global, in Florida.",
+   "scene": {
+    "type": "doc",
+    "img": "img/tro_p07.jpg",
+    "pan": [
+     0.123,
+     0.183
+    ],
+    "hl": [
+     0.0,
+     0.2917,
+     1.0,
+     0.1027
+    ],
+    "kicker": "COURT ORDER · SEC v. PROFIT CONNECT · 2021",
+    "title": "“Appears to have been permanently enjoined”",
+    "src": "SEC v. Profit Connect Wealth Services, No. 2:21-cv-01298 (D. Nev.), Dkt. 9 (2021)"
+   }
+  },
+  {
+   "say": "Years later, after the trial, the Justice Department summed up where the investors' money went. He used it to operate Profit Connect, to buy gifts for employees, and to buy a house for himself. And to repay investors as if those repayments came from mining cryptocurrency.",
+   "tone": "normal",
+   "show": "Years later, after the trial, the Justice Department summed up where the investors' money went. He used it to operate Profit Connect, to buy gifts for employees, and to buy a house for himself. And to repay investors as if those repayments came from mining cryptocurrency.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_b.jpg",
+    "pan": [
+     0.465,
+     0.525
+    ],
+    "hl": [
+     0.0,
+     0.4757,
+     1.0,
+     0.4194
+    ],
+    "kicker": "U.S. ATTORNEY'S OFFICE RELEASE · NOV 30, 2026",
+    "title": "“…as if those repayments came from mining”",
+    "src": "U.S. Attorney's Office, D. Nev., press release, Nov. 30, 2026 (re-typeset)"
+   }
+  },
+  {
+   "say": "Chapter four. The freeze.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "IV",
+    "title": "The Freeze"
+   }
+  },
+  {
+   "say": "The timeline starts in February twenty twenty-one, when the SEC began investigating Koh-var and his company. In June, SEC lawyers told prosecutors about what they called criminal conduct resembling a Ponzi scheme. On July eighth, twenty twenty-one, the SEC filed its civil complaint. About a week later, the court granted its request to freeze Profit Connect's and Koh-var's assets.",
+   "tone": "normal",
+   "show": "The timeline starts in February 2021, when the SEC began investigating Kovar and his company. In June, SEC lawyers told prosecutors about what they called criminal conduct resembling a Ponzi scheme. On July 8, 2021, the SEC filed its civil complaint. About a week later, the court granted its request to freeze Profit Connect's and Kovar's assets.",
+   "scene": {
+    "type": "doc",
+    "img": "img/o68_p02.jpg",
+    "pan": [
+     0.019,
+     0.079
+    ],
+    "hl": [
+     0.0,
+     0.1191,
+     1.0,
+     0.2392
+    ],
+    "kicker": "COURT ORDER · U.S. v. KOVAR · JUNE 30, 2026",
+    "title": "The SEC begins investigating, Feb. 2021",
+    "src": "U.S. v. Kovar, No. 2:25-cr-00028 (D. Nev.), Dkt. 68 (June 30, 2026)"
+   }
+  },
+  {
+   "say": "On July twenty-third, the court appointed a temporary receiver, who was granted access to Profit Connect's financial records and properties. In September twenty twenty-one, an FBI agent interviewed that receiver. The FBI opened a case file on Koh-var and his business afterward, which the order dates to October first. And in August twenty twenty-two, an IRS agent interviewed Koh-var himself, after reading him a statement of his rights.",
+   "tone": "normal",
+   "show": "On July 23, the court appointed a temporary receiver, who was granted access to Profit Connect's financial records and properties. In September 2021, an FBI agent interviewed that receiver. The FBI opened a case file on Kovar and his business afterward, which the order dates to October 1. And in August 2022, an IRS agent interviewed Kovar himself, after reading him a statement of his rights.",
+   "scene": {
+    "type": "timeline",
+    "kicker": "U.S. v. KOVAR · THE PARALLEL INVESTIGATIONS",
+    "events": [
+     {
+      "date": "FEB 2021",
+      "text": "SEC begins investigating"
+     },
+     {
+      "date": "JUL 8, 2021",
+      "text": "SEC files civil complaint; assets frozen a week later"
+     },
+     {
+      "date": "JUL 23, 2021",
+      "text": "Court appoints temporary receiver, with access to records and properties"
+     },
+     {
+      "date": "SEP 2021",
+      "text": "FBI agent interviews the receiver"
+     },
+     {
+      "date": "OCT 1, 2021",
+      "text": "FBI opens its criminal investigation"
+     },
+     {
+      "date": "AUG 2022",
+      "text": "IRS agent interviews Kovar"
+     },
+     {
+      "date": "FEB 2025",
+      "text": "Federal grand jury indicts Kovar"
+     }
+    ],
+    "at": 5,
+    "src": "U.S. v. Kovar, No. 2:25-cr-00028 (D. Nev.), Dkt. 68 (June 30, 2026)"
+   }
+  },
+  {
+   "say": "Then came a long gap. Judge Dor-see wrote that about two and a half years passed before a federal grand jury returned an indictment against Koh-var, in February twenty twenty-five. It charged wire fraud, mail fraud, and money laundering.",
+   "tone": "normal",
+   "show": "Then came a long gap. Judge Dorsey wrote that about two and a half years passed before a federal grand jury returned an indictment against Kovar, in February 2025. It charged wire fraud, mail fraud, and money laundering.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_10.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/pc_04.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Koh-var fought it. He asked the judge to dismiss the criminal case, or to throw out any evidence that came from the SEC's civil investigation. He suggested his rights may have been violated by the parallel investigations. On June thirtieth, twenty twenty-six, the judge said no. He had not provided any information that would warrant what she called a fishing expedition.",
+   "tone": "normal",
+   "show": "Kovar fought it. He asked the judge to dismiss the criminal case, or to throw out any evidence that came from the SEC's civil investigation. He suggested his rights may have been violated by the parallel investigations. On June 30, 2026, the judge said no. He had not provided any information that would warrant what she called a fishing expedition.",
+   "scene": {
+    "type": "doc",
+    "img": "img/o68_p01.jpg",
+    "pan": [
+     0.455,
+     0.515
+    ],
+    "hl": [
+     0.0,
+     0.6427,
+     1.0,
+     0.0647
+    ],
+    "kicker": "COURT ORDER · U.S. v. KOVAR · JUNE 30, 2026",
+    "title": "“A fishing expedition”",
+    "src": "U.S. v. Kovar, No. 2:25-cr-00028 (D. Nev.), Dkt. 68 (June 30, 2026)"
+   }
+  },
+  {
+   "say": "He also asked her to bar prosecutors from using two words at trial. Ponzi scheme. The judge denied that too. She wrote that Ponzi scheme accurately describes the government's allegations against him.",
+   "tone": "hype",
+   "scene": {
+    "type": "doc",
+    "img": "img/o68_p01.jpg",
+    "pan": [
+     0.56,
+     0.62
+    ],
+    "hl": [
+     0.0,
+     0.7122,
+     1.0,
+     0.1346
+    ],
+    "kicker": "COURT ORDER · U.S. v. KOVAR · JUNE 30, 2026",
+    "title": "“Ponzi scheme” accurately describes the allegations",
+    "src": "U.S. v. Kovar, No. 2:25-cr-00028 (D. Nev.), Dkt. 68 (June 30, 2026)"
+   }
+  },
+  {
+   "say": "Meanwhile, the civil case kept moving. The court-appointed receiver brought settlements to the judge. The court approved a revised settlement with Al-ee-ants Life Insurance Company of North America in September twenty twenty-four. A settlement with Citibank in November twenty twenty-four. And, after a final approval hearing on October seventeenth, twenty twenty-five, a settlement with Bank of America. The Bank of America order says the settlement is not an admission of any wrongdoing.",
+   "tone": "normal",
+   "show": "Meanwhile, the civil case kept moving. The court-appointed receiver brought settlements to the judge. The court approved a revised settlement with Allianz Life Insurance Company of North America in September 2024. A settlement with Citibank in November 2024. And, after a final approval hearing on October 17, 2025, a settlement with Bank of America. The Bank of America order says the settlement is not an admission of any wrongdoing.",
+   "scene": {
+    "type": "timeline",
+    "kicker": "SEC v. PROFIT CONNECT · THE RECEIVER'S SETTLEMENTS, APPROVED BY THE COURT",
+    "events": [
+     {
+      "date": "SEP 20, 2024",
+      "text": "Revised settlement with Allianz Life approved"
+     },
+     {
+      "date": "NOV 4, 2024",
+      "text": "Settlement with Citibank approved"
+     },
+     {
+      "date": "OCT 17, 2025",
+      "text": "Final approval: settlement with Bank of America"
+     }
+    ],
+    "at": 2,
+    "src": "SEC v. Profit Connect, No. 2:21-cv-01298 (D. Nev.), Dkt. 208, 214, 261"
+   }
+  },
+  {
+   "say": "Chapter five. The trial.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "V",
+    "title": "The Trial"
+   }
+  },
+  {
+   "say": "The jury trial lasted nine days, according to the Justice Department. On day eight, Koh-var was in court and not in custody. His lawyers asked the court to acquit him before the jury could decide. The judge refused.",
+   "tone": "normal",
+   "show": "The jury trial lasted nine days, according to the Justice Department. On day eight, Kovar was in court and not in custody. His lawyers asked the court to acquit him before the jury could decide. The judge refused.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_11.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/pc_06.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "This is the court's own record of day eight, August twentieth, twenty twenty-six. The defense's oral Rule twenty-nine motion is denied. Then the minutes say this. The defendant is sworn and canvassed. The defendant requests a brief recess to talk with counsel. And when court reconvenes, the defendant advises the court that he will testify.",
+   "tone": "hype",
+   "show": "This is the court's own record of day eight, August 20, 2026. The defense's oral Rule 29 motion is denied. Then the minutes say this. The defendant is sworn and canvassed. The defendant requests a brief recess to talk with counsel. And when court reconvenes, the defendant advises the court that he will testify.",
+   "scene": {
+    "type": "doc",
+    "img": "img/min_p1.jpg",
+    "pan": [
+     0.525,
+     0.585
+    ],
+    "hl": [
+     0.0,
+     0.6785,
+     1.0,
+     0.1333
+    ],
+    "kicker": "COURT MINUTES · U.S. v. KOVAR · AUG 20, 2026",
+    "title": "“He will testify”",
+    "src": "U.S. v. Kovar, No. 2:25-cr-00028 (D. Nev.), Dkt. 121 (Aug. 20, 2026)"
+   }
+  },
+  {
+   "say": "Brent Koh-var took the stand, was questioned by his own lawyer, and then cross-examined by the prosecutor. The minutes record the order of events. They do not record what he said, and we will not guess. What we know is what the jury decided.",
+   "tone": "normal",
+   "scene": {
+    "type": "doc",
+    "img": "img/min_p2.jpg",
+    "pan": [
+     0.0,
+     0.018
+    ],
+    "hl": [
+     0.0,
+     0.0856,
+     1.0,
+     0.1856
+    ],
+    "kicker": "COURT MINUTES · U.S. v. KOVAR · AUG 20, 2026",
+    "title": "Direct and cross examination",
+    "src": "U.S. v. Kovar, No. 2:25-cr-00028 (D. Nev.), Dkt. 121 (Aug. 20, 2026)"
+   },
+   "show": "Brent Kovar took the stand, was questioned by his own lawyer, and then cross-examined by the prosecutor. The minutes record the order of events. They do not record what he said, and we will not guess. What we know is what the jury decided."
+  },
+  {
+   "say": "In August twenty twenty-six, the jury convicted Koh-var of eleven counts of wire fraud. Two counts of mail fraud. And two counts of money laundering. Fifteen counts.",
+   "tone": "hype",
+   "show": "In August 2026, the jury convicted Kovar of 11 counts of wire fraud. Two counts of mail fraud. And two counts of money laundering. 15 counts.",
+   "scene": {
+    "type": "verdict",
+    "kicker": "U.S. v. KOVAR · AUGUST 2026",
+    "stamp": "GUILTY",
+    "big": "15 counts",
+    "sub": "11 wire fraud · 2 mail fraud · 2 money laundering"
+   }
+  },
+  {
+   "say": "Chapter six. The sentence.",
+   "tone": "normal",
+   "scene": {
+    "type": "chapter",
+    "n": "VI",
+    "title": "The Sentence"
+   }
+  },
+  {
+   "say": "On November thirtieth, Judge Jennifer Dor-see sentenced Koh-var to one hundred forty-four months in prison, followed by three years of supervised release. The government had recommended two hundred sixty-two months. That is nearly twenty-two years.",
+   "tone": "normal",
+   "show": "On November 30, Judge Jennifer Dorsey sentenced Kovar to 144 months in prison, followed by three years of supervised release. The government had recommended 262 months. That is nearly 22 years.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_a.jpg",
+    "pan": [
+     0.443,
+     0.503
+    ],
+    "hl": [
+     0.0,
+     0.4378,
+     1.0,
+     0.4498
+    ],
+    "kicker": "U.S. ATTORNEY'S OFFICE RELEASE · NOV 30, 2026",
+    "title": "“144 months in prison … The government recommended a sentence of 262 months in prison”",
+    "src": "U.S. Attorney's Office, D. Nev., press release, Nov. 30, 2026 (re-typeset)"
+   }
+  },
+  {
+   "say": "One hundred forty-four months against two hundred sixty-two.",
+   "tone": "hype",
+   "scene": {
+    "type": "bars",
+    "kicker": "SENTENCE VS. GOVERNMENT RECOMMENDATION · MONTHS",
+    "title": "What prosecutors asked, what the judge ordered",
+    "items": [
+     {
+      "label": "Government recommended",
+      "value": 262,
+      "display": "262 months"
+     },
+     {
+      "label": "Sentence imposed",
+      "value": 144,
+      "display": "144 months"
+     }
+    ],
+    "src": "U.S. Attorney's Office, D. Nev., press release, Nov. 30, 2026 (re-typeset)"
+   }
+  },
+  {
+   "say": "News 3 Las Vegas reported that Koh-var's defense had asked for probation. That is what the defense team sought, according to remarks at the news conference after the sentencing. Twelve years in prison is what the judge chose.",
+   "tone": "normal",
+   "show": "News 3 Las Vegas reported that Kovar's defense had asked for probation. That is what the defense team sought, according to remarks at the news conference after the sentencing. Twelve years in prison is what the judge chose.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/n3_02.mp4",
+    "from": 9.34,
+    "label": "Source: News 3 Las Vegas · report on the Kovar sentence · Dec 1, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/pc_12.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "After the sentence, officials from the agencies that investigated released statements. The FDIC Office of Inspector General said Koh-var harmed hundreds of investors, depriving them of their hard-earned money and life savings. It also said he made false claims about F-D-I-C insurance.",
+   "tone": "normal",
+   "show": "After the sentence, officials from the agencies that investigated released statements. The FDIC Office of Inspector General said Kovar harmed hundreds of investors, depriving them of their hard-earned money and life savings. It also said he made false claims about FDIC insurance.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_07.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/pc_08.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The F-B-I's special agent in charge in Las Vegas, Christopher Del-zot-oh, gave this warning. Investors should be cautious of investments that promise fixed or guaranteed returns or claim to be risk-free, as these are often significant red flags for fraud.",
+   "tone": "normal",
+   "show": "The FBI's special agent in charge in Las Vegas, Christopher Delzotto, gave this warning. Investors should be cautious of investments that promise fixed or guaranteed returns or claim to be risk-free, as these are often significant red flags for fraud.",
+   "scene": {
+    "type": "quote",
+    "q": "Investors should be cautious of investments that promise fixed or guaranteed returns or claim to be risk-free, as these are often significant red flags for fraud.",
+    "case": "Christopher S. Delzotto, FBI Las Vegas",
+    "doc": "Press release, Nov. 30, 2026",
+    "cite": "justice.gov/usao-nv",
+    "size": "lg"
+   }
+  },
+  {
+   "say": "Here is how that warning lines up with what was alleged. Fixed returns of fifteen to thirty percent. A money-back guarantee. Hundreds of millions in reserves. A supercomputer that, according to the twenty twenty-one court order, investors were told would trade and mine for them. Prosecutors say the company was not what investors were told.",
+   "tone": "normal",
+   "show": "Here is how that warning lines up with what was alleged. Fixed returns of 15 to 30 percent. A money-back guarantee. Hundreds of millions in reserves. A supercomputer that, according to the 2021 court order, investors were told would trade and mine for them. Prosecutors say the company was not what investors were told.",
+   "scene": {
+    "type": "list",
+    "kicker": "THE PROMISES · COURT ORDER (2021) AND U.S. ATTORNEY'S OFFICE RELEASE (2026)",
+    "items": [
+     [
+      "15–30%",
+      "fixed annual returns, guaranteed"
+     ],
+     [
+      "100%",
+      "money-back guarantee"
+     ],
+     [
+      "HUNDREDS OF MILLIONS",
+      "claimed crypto reserves, per the release"
+     ],
+     [
+      "1 SUPERCOMPUTER",
+      "the release says the company “purportedly” used one"
+     ]
+    ],
+    "src": "U.S. Attorney's Office, D. Nev., press release, Nov. 30, 2026 (re-typeset)"
+   }
+  },
+  {
+   "say": "The case was investigated by the FDIC Office of Inspector General, IRS Criminal Investigation, and the FBI. It was prosecuted by Assistant United States Attorneys Joshua Brister and James Gaeta. The release does not say when Koh-var must report to prison.",
+   "tone": "normal",
+   "scene": {
+    "type": "list",
+    "kicker": "WHO INVESTIGATED AND PROSECUTED · U.S. ATTORNEY'S OFFICE RELEASE",
+    "items": [
+     [
+      "FDIC-OIG",
+      "Office of Inspector General"
+     ],
+     [
+      "IRS-CI",
+      "Criminal Investigation"
+     ],
+     [
+      "FBI",
+      "Federal Bureau of Investigation"
+     ],
+     [
+      "BRISTER · GAETA",
+      "Assistant U.S. Attorneys"
+     ]
+    ],
+    "src": "U.S. Attorney's Office, D. Nev., press release, Nov. 30, 2026 (re-typeset)"
+   },
+   "show": "The case was investigated by the FDIC Office of Inspector General, IRS Criminal Investigation, and the FBI. It was prosecuted by Assistant United States Attorneys Joshua Brister and James Gaeta. The release does not say when Kovar must report to prison."
+  },
+  {
+   "say": "So here is where the story ends, for now. A jury convicted Brent Koh-var of fifteen counts. A judge gave him twelve years. And a pitch about a supercomputer cost more than four hundred investors twenty-four million dollars, prosecutors say.",
+   "tone": "calm",
+   "show": "So here is where the story ends, for now. A jury convicted Brent Kovar of 15 counts. A judge gave him 12 years. And a pitch about a supercomputer cost more than 400 investors $24 million, prosecutors say.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_09.mp4",
+    "from": 0.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/pc_14.mp4",
+      "from": 0.0,
+      "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutors asked for nearly twenty-two years, and the judge gave twelve. Was that enough? Tell us in the comments.",
+   "tone": "normal",
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}

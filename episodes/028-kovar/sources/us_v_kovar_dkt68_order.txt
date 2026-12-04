@@ -1,0 +1,665 @@
+           Case 2:25-cr-00028-JAD-MDC           Document 68       Filed 06/30/26      Page 1 of 12
+
+
+
+
+ 1                                   UNITED STATES DISTRICT COURT
+
+ 2                                        DISTRICT OF NEVADA
+
+ 3                                                           Case No.: 2:25-cr-00028-JAD-MDC
+         United States of America,
+ 4
+                Plaintiff                                  Order Denying Defendant’s Motion to
+ 5 v.                                                      Dismiss or Suppress and Defendant’s
+                                                                    Motion in Limine
+ 6 Brent Kovar,
+                                                                      [ECF Nos. 59, 62]
+ 7              Defendant
+
+ 8             Defendant Brent Kovar is less than two months away from a jury trial on criminal wire-
+
+ 9 fraud, mail-fraud, and money-laundering charges. The Securities and Exchange Commission
+
+10 (SEC) first began investigating Kovar and his company Profit Connect for civil liability and later
+
+11 looped in the United States Attorney’s Office (USAO) after concluding that Kovar and his
+
+12 business may have been engaging in criminal activity. Kovar moves to dismiss the criminal case
+
+13 or alternatively to suppress any evidence derived from the SEC’s civil investigation at trial,
+
+14 suggesting that his constitutional rights may have been violated by the parallel investigations.
+
+15 He seeks discovery and an evidentiary hearing to explore the coordination between the SEC, the
+
+16 USAO, and the Internal Revenue Service (IRS) in order to determine whether they conducted the
+
+17 criminal investigation in bad faith. But Kovar doesn’t provide any information that would
+
+18 warrant such a fishing expedition, so I deny his motion.
+
+19             Kovar also moves in limine to exclude the use of the term “Ponzi scheme” at trial.1 But
+
+20 “Ponzi scheme” accurately describes the government’s allegations against him, and Kovar
+
+21 doesn’t demonstrate that using the term would cause unfair prejudice. So I deny that motion,
+
+22 too.
+
+23
+     1
+         ECF No. 62.
+           Case 2:25-cr-00028-JAD-MDC           Document 68       Filed 06/30/26      Page 2 of 12
+
+
+
+
+ 1                                              Background2
+
+ 2            The SEC began investigating Kovar and Profit Connect in February 2021.3 In June 2021,
+
+ 3 SEC attorneys participated in a phone call with attorneys for the USAO to make a criminal
+
+ 4 referral after the SEC “uncovered criminal conduct resembling a Ponzi scheme” while
+
+ 5 investigating Profit Connect.4 According to SEC attorney Kathryn Wanner, who was one of the
+
+ 6 attorneys on that call, that was the first time the SEC spoke with the USAO about Kovar or Profit
+
+ 7 Connect.5 The SEC filed its civil complaint against Profit Connect, Kovar, and other employees
+
+ 8 on July 8, 2021.6 Wanner emailed Kovar a courtesy copy of the court’s order granting the SEC’s
+
+ 9 motion for a temporary restraining order to freeze Profit Connect and Kovar’s assets in that case
+
+10 a week later, but that’s the only communication that SEC attorneys had with Kovar at that point.
+
+11            On July 23, 2021, I granted the parties’ stipulation to appoint a temporary receiver who
+
+12 was granted access to Profit Connect’s financial records and properties.7 On July 25th, the
+
+13 receiver, who is not employed by the SEC, interviewed Kovar.8 And about a week later, the
+
+14 parties communicated about Kovar’s decision to assert his Fifth Amendment right against self-
+
+15 incrimination and decline to provide a schedule of his personal assets.9
+
+16
+
+17 2
+     This summary concerns only the facts related to the parallel investigations at issue in Kovar’s
+   motion to dismiss. It is based on the exhibits attached to the parties’ briefs and is not intended as
+18
+   findings of fact.
+19 3 ECF No. 63-1 at 2, ¶ 3 (decl. of SEC attorney Kathryn C. Wanner).
+     4
+         ECF No. 63-2 at 2 (incident summary of SEC referral).
+20
+     5
+         ECF No. 63-1 at 2, ¶ 4.
+21 6 See SEC v. Profit Connect Wealth Servs. Inc., Case No. 2:21-cv-01298-JAD-BNW (D. Nev.).
+     7
+22       ECF No. 23 in SEC v. Profit Connect, Case No. 2:21-cv-01298-JAD-BNW.
+     8
+         See ECF No. 63-3 (receiver’s interview notes).
+23 9
+      See ECF No. 63 at 5 (summarizing email communications from the SEC concerning Kovar’s
+     decision to plead the Fifth).
+
+                                                      2
+           Case 2:25-cr-00028-JAD-MDC           Document 68        Filed 06/30/26      Page 3 of 12
+
+
+
+
+ 1             In September 2021, an FBI special agent interviewed the receiver appointed by the court
+
+ 2 in the SEC case about Profit Connect.10 Following that interview, the FBI opened a case file into
+
+ 3 Kovar and his business and later subpoenaed the receiver for the documents and records he had
+
+ 4 obtained through the SEC action.11 In August 2022, a special agent from the IRS interviewed
+
+ 5 Kovar after reading him a statement of rights informing Kovar that anything he says and any
+
+ 6 documents he provides “may be used against [him] in any criminal proceeding which may be
+
+ 7 undertaken.”12 About two-and-a-half years passed before a federal grand jury returned a
+
+ 8 criminal indictment against Kovar in February 2025, charging him with wire fraud, mail fraud,
+
+ 9 and money laundering.13
+
+10
+                                                  Discussion
+11
+     A.       Kovar’s speculation concerning the parallel civil and criminal investigations into his
+12            conduct does not warrant dismissal, suppression, or an evidentiary hearing.
+
+13            Kovar invokes the principles articulated in the Ninth Circuit’s opinion in United States v.
+
+14 Stringer14 to contend that the government may have violated his constitutional rights when it
+
+15 conducted parallel civil and criminal investigations into his conduct. He “alleges constitutional
+
+16 violations on information and belief,” contending that he does not have “sufficient information”
+
+17 to determine whether the SEC and USAO violated his due-process and Fifth Amendment rights,
+
+18 but believes he is entitled to discovery to see if they did.15 He specifically seeks information
+
+19
+
+20 10 ECF No. 63-4 (FBI summary of receiver interview).
+     11
+21        ECF No. 63-5.
+     12
+          ECF No. 63 at 6 n.34.
+22 13
+          ECF No. 1.
+23 14 United States v. Stringer, 535 F.3d 929 (9th Cir. 2008).
+     15
+          ECF No. 59 at 9.
+
+                                                       3
+           Case 2:25-cr-00028-JAD-MDC             Document 68        Filed 06/30/26     Page 4 of 12
+
+
+
+
+ 1 concerning “whether the government brought the SEC action solely to develop evidence for a
+
+ 2 criminal prosecution, . . . failed to disclose the possibility of criminal prosecution to [] Kovar, . . .
+
+ 3 or made affirmative misrepresentations about the parallel investigations.”16
+
+ 4
+                1.      Parallel proceedings do not raise due-process concerns absent bad-faith
+ 5                      conduct.
+
+ 6              “The Supreme Court has long held that the government may conduct parallel civil and
+
+ 7 criminal investigations without violating the due process clause, so long as it does not act in bad
+
+ 8 faith.”17 Bad faith can be shown if an agency “made affirmative misrepresentations or conducted
+
+ 9 a civil investigation solely for purposes of advancing a criminal case.”18 And a civil agency need
+
+10 only put a defendant on “sufficient notice . . . that any information could be used against [him] in
+
+11 a subsequent criminal proceeding” to allay any self-incrimination concerns.19 Finally, the Fourth
+
+12 Amendment may be violated if the civil agency engaged in “trickery or deceit” to gain a
+
+13 defendant’s consent for a search.20
+
+14              In Stringer, the SEC opened an investigation against the defendants for possible civil-
+
+15 securities-fraud violations.21 Two weeks later, the SEC conducted its first of several meetings
+
+16 with the local USAO to discuss pursuing a criminal investigation, too.22 The USAO and the FBI
+
+17 quickly opened a criminal case, and the civil and criminal investigation “proceeded in tandem”
+
+18
+
+19
+     16
+      Id.
+20 17 Stringer, 535 F.3d at 936.
+     18
+21        Id. at 937.
+     19
+          Id. at 938.
+22 20
+          Id. at 940.
+23 21 Id. at 933.
+     22
+          Id.
+
+                                                         4
+           Case 2:25-cr-00028-JAD-MDC            Document 68       Filed 06/30/26     Page 5 of 12
+
+
+
+
+ 1 while the SEC continued to communicate and share documents with the USAO and the FBI.23
+
+ 2 At one point the USAO decided to keep the criminal investigation confidential to avoid
+
+ 3 compromising the defendants’ cooperation with the SEC, but it still planned on bringing criminal
+
+ 4 charges against them.24 While these investigations were ongoing, the SEC interviewed the
+
+ 5 defendants and gave them a form explaining that the “Commission often makes its files available
+
+ 6 to other governmental agencies, particularly the United States Attorneys and state prosecutors.”25
+
+ 7 It also advised the defendants that any information given to the SEC “may be used against you in
+
+ 8 any federal . . . civil or criminal proceedings” and that they had the Fifth Amendment right to
+
+ 9 refuse to provide information that may incriminate them.26 But when one of the defendants was
+
+10 deposed and his lawyer asked the SEC attorney whether the USAO was involved in the
+
+11 investigation, SEC counsel evaded the question, referred him to the form explaining that
+
+12 investigation records may be shared with prosecutors, and told him to direct his questions to the
+
+13 USAO.27
+
+14              The defendants raised three challenges to the SEC and USAO’s parallel investigations.
+
+15 They contended that the agencies violated their due-process and Fourth Amendment rights, along
+
+16 with their right to invoke the Fifth Amendment’s right against self-incrimination. The Ninth
+
+17 Circuit rejected all three challenges. It held that the SEC did not act in bad faith when it
+
+18 withheld information about the subsequent criminal proceeding because informing the
+
+19 defendants that information discovered in the SEC case could be shared with criminal
+
+20
+     23
+21        Id.
+     24
+          Id. at 934.
+22 25
+          Id. at 934–35.
+23 26 Id.
+     27
+          Id. at 935.
+
+                                                       5
+           Case 2:25-cr-00028-JAD-MDC             Document 68       Filed 06/30/26      Page 6 of 12
+
+
+
+
+ 1 prosecutors was sufficient to satisfy due process.28 It also found that the SEC agents did not
+
+ 2 make affirmative misrepresentations about the existence of the criminal proceedings by refusing
+
+ 3 to answer direct questions about the criminal investigation.29 And it held that the SEC didn’t
+
+ 4 engage in trickery or deceit to trigger Fourth Amendment protections, either.30
+
+ 5             2.       Kovar’s unfounded speculation about collaboration between the civil and
+                        criminal agencies investigating his behavior does not demonstrate that he is
+ 6                      entitled to any relief.
+
+ 7             Kovar offers nothing other than the bare existence of the parallel investigations to argue
+
+ 8 that he is entitled to discovery on the topic. But nothing in Stringer promotes that fishing
+
+ 9 expedition. The Ninth Circuit instead emphasized how rare it is that duel investigations would
+
+10 raise constitutional concerns, emphasizing that “[e]ffective enforcement of the securities laws
+
+11 requires that the SEC and [the Department of] Justice be able to investigate possible violations
+
+12 simultaneously” and holding that only the government’s bad-faith conduct can cause parallel
+
+13 investigations to violate a defendant’s due-process rights.31 At no point did the Ninth Circuit
+
+14 suggest that a district court is required to prophylactically hold a hearing to probe the
+
+15 communications between agencies whenever parallel investigations are involved.32
+
+16
+     28
+          Id. at 938.
+17 29
+          Id. at 939.
+18 30 Id.
+     31
+     The Ninth Circuit hasn’t articulated a standard to determine whether a defendant may seek
+19
+   discovery into the government’s conduct during parallel investigations. But I presume that the
+   Circuit would adopt a threshold similar to that used in selective-prosecution cases, in which the
+20
+   discovery standard is less stringent than the showing necessary to make out a prima facie case of
+   selective prosecution, but it is still “nearly as rigorous as that for proving the claim itself.”
+21
+   United States v. Sellers, 906 F.3d 848, 852 (9th Cir. 2018) (cleaned up).
+22 32 Kovar’s reply appears to suggest that the court is required to do so if the government doesn’t
+   “disprove” the need for an evidentiary hearing. See ECF No. 65 at 4 (contending that the
+23 government’s arguments “are insufficient to disprove the need for an evidentiary hearing”), 5
+   (arguing that the government’s evidence “is insufficient to defuse the need for an evidentiary
+   hearing”). But Kovar does not cite to any authority to suggest that the burden is on the
+                                                        6
+           Case 2:25-cr-00028-JAD-MDC              Document 68       Filed 06/30/26      Page 7 of 12
+
+
+
+
+ 1              Kovar’s speculation that certain events in his case raise the specter of bad-faith conduct
+
+ 2 does not warrant discovery or further consideration of his contentions. Kovar first points to the
+
+ 3 fact that the SEC spoke with the USAO in June 2021, but he contends that he doesn’t know if
+
+ 4 any conversations between the agencies happened earlier. In response, the SEC produced a
+
+ 5 declaration from one of their lead attorneys in the civil case confirming that the June
+
+ 6 conversation was the first one with the USAO concerning Kovar and Profit Connect.33 The
+
+ 7 record thus reflects that conversations began in June 2021, and the FBI didn’t open its criminal
+
+ 8 investigation until October 1, 2021.34 In Stringer, it was “significant” to the Ninth Circuit’s
+
+ 9 finding of no bad faith that “the SEC began its civil investigation first and brought in the U.S.
+
+10 Attorney later,” noting that this particular sequence of events “tends to negate any likelihood that
+
+11 the government began the civil investigation in bad faith . . . .”35 The same is true here. It is
+
+12 uncontroverted that the SEC’s investigation began first, and Kovar has not presented any
+
+13 evidence or plausible theories suggesting otherwise.
+
+14              Nor has Kovar presented any evidence suggesting that the SEC brought its civil action
+
+15 “solely for purposes of advancing a criminal case.”36 The court in Stringer found that the SEC
+
+16 action in that case was not merely pretext to obtain evidence in the subsequent criminal case
+
+17 because that action “led to SEC sanctions and was conducted [under] the SEC’s own civil
+
+18
+
+19
+   government to disprove the need for a hearing after a defendant brings a speculative motion to
+20 dismiss because parallel investigations were involved in his case, and I have not found any.
+     33
+      ECF No. 63-1 at 4. Kovar retorts that one SEC attorney may not know if any other
+21 conversations occurred before June 2021, but Kovar’s speculation cannot overcome a signed
+   declaration, made upon personal knowledge, that no such conversations occurred.
+22 34
+      ECF No. 63 at 6.
+23 35 Stringer, 535 F.3d at 939.
+     36
+          Id.
+
+                                                         7
+           Case 2:25-cr-00028-JAD-MDC            Document 68       Filed 06/30/26    Page 8 of 12
+
+
+
+
+ 1 enforcement jurisdiction.”37 Kovar’s SEC action was brought under the SEC’s civil jurisdiction,
+
+ 2 has been actively ongoing for five years, generated nearly 300 docket entries, resulted in the
+
+ 3 recovery of and distribution to investors of millions of dollars, and spawned additional lawsuits
+
+ 4 to recover company assets.38 The record of that case clearly reflects that the SEC had its own
+
+ 5 interest in enforcing civil securities laws against Kovar and his business, separate from the
+
+ 6 USAO’s interest in criminally prosecuting him.
+
+ 7              Kovar next contends that “the government’s use of statements obtained from [him] raises
+
+ 8 substantial Fifth Amendment concerns.”39 He points to the interview that he had with the
+
+ 9 receiver appointed in the civil-enforcement case, noting that he was questioned “for hours
+
+10 regarding Profit Connect’s operations, finances, cryptocurrency holdings, bank accounts,
+
+11 business plans, personnel, customers, assets, and internal records,” and notes that there is no
+
+12 indication that the receiver informed Kovar that his statements could be used in a criminal
+
+13 proceeding.40 But a court-appointed receiver is not an SEC agent or an extension of the SEC’s
+
+14 litigation team. The receiver rather “stand[s] in the shoes of the injured corporation[]” and “is
+
+15 entitled to pursue the corporation’s claims for the benefit not of the wrongdoers but of innocent
+
+16 investors.”41 Kovar presents no legal theory or evidence suggesting that the obligation of law
+
+17 enforcement to give self-incrimination warnings can be foisted upon a receiver from a private
+
+18 fiduciary-services provider.
+
+19
+
+20
+     37
+21        Id.
+     38
+          See generally SEC v. Profit Connect, Case No. 2:21-cv-01298-JAD-BNW.
+22 39
+          ECF No. 59 at 10.
+23 40 Id.
+     41
+          SEC v. Peterson, 129 F.4th 599, 607 (9th Cir. 2025) (cleaned up).
+
+                                                       8
+           Case 2:25-cr-00028-JAD-MDC           Document 68       Filed 06/30/26      Page 9 of 12
+
+
+
+
+ 1            But even if the receiver’s interview could be considered a law-enforcement interview,
+
+ 2 Kovar has not shown that he was given insufficient notice that his participation in the SEC action
+
+ 3 may be used against him in criminal proceedings or that he was entitled to invoke his Fifth
+
+ 4 Amendment rights during his civil case. Indeed, a stipulation filed by both parties on July 21st—
+
+ 5 three days before his interview with the receiver—acknowledged that Kovar could “assert [his]
+
+ 6 Fifth Amendment privilege against compulsory self-incrimination” and refuse to provide
+
+ 7 accountings of their finances.42 Kovar exercised that right in a stipulation filed about a week
+
+ 8 after his interview.43 So the record reflects that Kovar was on notice that his involvement in the
+
+ 9 SEC case could have criminal ramifications when he attended the receiver’s interview.
+
+10            Finally, Kovar suggests that the IRS’s April 2022 interview raises self-incrimination
+
+11 concerns. He contends that, “[d]espite [the] knowledge” that he exercised his Fifth Amendment
+
+12 rights in some capacity in the SEC action, the IRS interviewed him anyway.44 Kovar suggests
+
+13 that the IRS interview “may be vulnerable to suppression” because it’s unknown whether the IRS
+
+14 agent informed him of his Fifth Amendment rights before speaking with him.45
+
+15            But on this point too, the evidence suggests otherwise. An IRS document memorializing
+
+16 the interview states that the special agent “read K[ovar] Document 5661-A (Non-Custody
+
+17 Statement of Rights) from the card,” and the government provided a current copy of that card,
+
+18 which includes a warning about the Fifth Amendment implications of answering the IRS’s
+
+19
+
+20
+
+21
+     42
+          ECF No. 21 in SEC v. Profit Connect, 2:21-cv-01298-JAD-BNW.
+22 43
+          ECF No. 25 at 4 in SEC v. Profit Connect, 2:21-cv-01298-JAD-BNW.
+23 44 ECF No. 59 at 11.
+     45
+          ECF No. 65 at 10.
+
+                                                      9
+          Case 2:25-cr-00028-JAD-MDC          Document 68       Filed 06/30/26     Page 10 of 12
+
+
+
+
+ 1 questions. Only Kovar’s untethered speculation suggests that he wasn’t made aware of his right
+
+ 2 against self-incrimination when interviewed by the IRS, while the record reflects that he was.46
+
+ 3           In short, Kovar has not provided the court with any evidence or argument suggesting that
+
+ 4 the government may have made affirmative misrepresentations about its parallel proceedings or
+
+ 5 acted in bad faith when pursuing civil and criminal investigations at the same time. Nor has he
+
+ 6 shown that he has any support for his unfounded speculation that the collaboration between the
+
+ 7 SEC, FBI, IRS, or USAO was somehow improper. Because the motion lacks any support, I
+
+ 8 decline to permit discovery and an evidentiary hearing on this topic, and I deny Kovar’s motion
+
+ 9 to dismiss or suppress.
+
+10 B.        Kovar’s motion in limine to exclude the term “Ponzi scheme” from trial is denied.
+
+11           Kovar moves to exclude the term “Ponzi scheme” from his trial, contending that allowing
+
+12 the term “would create a substantial risk of unfair prejudice, confuse the issues, and improperly
+
+13 substitute a shorthand accusation for proof of specific elements such as intent, materiality, and
+
+14 knowledge.”47 Black’s Law Dictionary defines a Ponzi scheme as “[a] fraudulent investment
+
+15 scheme in which money contributed by later investors generates artificially high dividends or
+
+16 returns for the original investors, whose example attracts even larger investments.”48 Kovar’s
+
+17
+
+18
+     46
+      To the extent that Kovar seeks a hearing on the basis of his alternative suppression request, I
+19 deny that request because Kovar has not identified any facts to support his conclusory
+   allegations. See United States v. Wilson, 7 F.3d 828, 834 (9th Cir. 1993) (“A hearing is not
+20 required if the grounds for suppression consist solely of conclusory allegations of illegality.”
+   (citation omitted)); United States v. Howell, 231 F.3d 615, 620 (9th Cir. 2000) (affirming district
+21 court’s denial of motion for a suppression hearing because the defendant “identified no facts
+   which, if proved, would allow the court to suppress” his confession).
+22 47
+      ECF No. 62.
+23 48 Ponzi scheme, Black’s Law Dictionary (12th ed. 2024); see also Donnell v. Kowell, 533 F.3d
+   762, 767 n.2 (9th Cir. 2008) (defining “Ponzi scheme” as “a financial fraud that induces
+   investment by promising extremely high, risk-free returns . . . from an allegedly legitimate
+                                                    10
+          Case 2:25-cr-00028-JAD-MDC           Document 68       Filed 06/30/26      Page 11 of 12
+
+
+
+
+ 1 indictment alleges that he falsely represented to investors that Profit Connect was a successful
+
+ 2 cryptocurrency-mining company that “paid investors a fixed rate of return of 15–30% APR,”
+
+ 3 when it was in fact not a legitimate operation, could not pay out fixed rates of return, and used
+
+ 4 investor money to, among other things, “repay investors as if those repayments came from
+
+ 5 mining cryptocurrency and verifying cryptocurrency transactions.”49
+
+ 6            Kovar doesn’t deny that the government’s allegations clearly fit within the “Ponzi
+
+ 7 scheme” definition. He instead argues that the term is “uniquely inflammatory” and “risks
+
+ 8 encouraging the jury to reason that if the conduct resembles a ‘Ponzi scheme,’ then the defendant
+
+ 9 must be guilty, regardless of whether the government has actually proven each required element
+
+10 beyond a reasonable doubt.”50 The government points out that Kovar didn’t cite any authority in
+
+11 his motion and argues that the term is an accurate description of Kovar’s conduct and thus is
+
+12 relevant and not prejudicial.51
+
+13            I deny Kovar’s motion. “Ponzi scheme” is a succinct, accurate description of how the
+
+14 government alleges Kovar’s fraud was conducted. And “there is no rule of evidence or ethics
+
+15 that forbids the prosecutor from referring to the crime by its common name” or that “requir[es]
+
+16 the prosecutor to use a euphemism for it.”52 Kovar hasn’t shown that using the term “Ponzi
+
+17 scheme” would confuse the jury into believing that it does not need to determine every element
+
+18 of the wire-fraud, mail-fraud, or money-laundering charges that the government brings against
+
+19
+
+20 business venture” that consists of “funneling proceeds received from new investors to previous
+   investors in the guise of profits from the alleged business venture” (cleaned up)).
+21 49 ECF No. 1 at ¶¶ 3–4.
+     50
+22        ECF No. 62 at 3.
+     51
+          ECF No. 66.
+23 52
+       United States v. Rude, 88 F.3d 1538, 1548 (9th Cir. 1996) (quoting Guam v. Torre, 68 F.3d
+     1177, 1180 (9th Cir. 1995)).
+
+                                                      11
+          Case 2:25-cr-00028-JAD-MDC       Document 68        Filed 06/30/26     Page 12 of 12
+
+
+
+
+ 1 him. Other courts in this circuit have reached the same conclusion, and I am persuaded by their
+
+ 2 well-reasoned opinions.53
+
+ 3                                           Conclusion
+
+ 4           IT IS THEREFORE ORDERED that Kovar’s motion to dismiss or, in the alternative, to
+
+ 5 suppress [ECF No. 59 is DENIED].
+
+ 6           IT IS FURTHER ORDERED that Kovar’s motion in limine to exclude the term “Ponzi
+
+ 7 scheme” from trial [ECF No. 62] is DENIED.
+
+ 8                                                           _______________________________
+                                                             U.S. District Judge Jennifer A. Dorsey
+ 9                                                                                    June 30, 2026
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+     53
+     See, e.g., United States v. Ruskjer, 2011 WL 3841854, at *4 (D. Haw. Aug. 29, 2011) (denying
+21
+   motion in limine to exclude the term “Ponzi scheme” from trial); Altaa Invs. LLC v. Prod. Cap.
+   LLC, 2023 WL 4157365, at *6 (C.D. Cal. June 7, 2023) (same); see also Rude, 88 F.3d at 1547–
+22
+   48 (affirming fraud conviction and rejecting claim that the prosecution engaged in misconduct by
+   using “inflammatory jingles such as ‘scam,’ ‘Ponzi Scheme,’ ‘gibberish,’ ‘victim,’ ‘outlandish,’
+23
+   ‘charlatan,’ ‘con,’ ‘deceit,’” etc., in opening statements, finding that the terms “reasonably
+   described the practices of defendants”).
+
+                                                  12
+

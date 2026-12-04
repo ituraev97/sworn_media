@@ -1,0 +1,60 @@
+{
+ "title": "Profit Connect: 'No Transactions Consistent With Investing' #shorts",
+ "template": "document-led · 2021 court order",
+ "lines": [
+  {
+   "say": "Did not identify any transactions consistent with investing activities. That is what an S-E-C accountant told a federal court in twenty twenty-one.",
+   "tone": "hype",
+   "show": "Did not identify any transactions consistent with investing activities. That is what an SEC accountant told a federal court in 2021.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_noinv.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "COURT ORDER · 2021",
+    "number": "NONE FOUND",
+    "label": "INVESTING TRANSACTIONS|PER SEC ACCOUNTANT"
+   }
+  },
+  {
+   "say": "Investors were told their money bought supercomputer time, the order says.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_05.mp4",
+    "from": 6.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   }
+  },
+  {
+   "say": "The judge's order says over thirteen million dollars was deposited in its main account.",
+   "tone": "normal",
+   "show": "The judge's order says over $13 million was deposited in its main account.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/n3_03.mp4",
+    "from": 3.0,
+    "label": "Source: News 3 Las Vegas · report on the Kovar sentence · Dec 1, 2026"
+   }
+  },
+  {
+   "say": "It says only six hundred twenty-nine thousand, seven hundred twenty-nine dollars appeared to reach investors. That was the S-E-C's evidence. A jury later convicted Koh-var.",
+   "tone": "hype",
+   "show": "It says only $629,729 appeared to reach investors. That order described the SEC's evidence. A jury later convicted Kovar.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_06.mp4",
+    "from": 6.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   }
+  },
+  {
+   "say": "Would you check a company's bank records first?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

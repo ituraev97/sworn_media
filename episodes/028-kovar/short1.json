@@ -1,0 +1,61 @@
+{
+ "title": "$24M AI Supercomputer Pitch: Kovar Gets 12 Years #shorts",
+ "template": "number reveal (release hook, footage-led)",
+ "lines": [
+  {
+   "say": "Twenty-four million dollars from at least four hundred investors. Prosecutors say it was pitched as an A-I supercomputer that mined crypto.",
+   "tone": "hype",
+   "show": "$24 million from at least 400 investors. Prosecutors say it was pitched as an AI supercomputer that mined crypto.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_lead.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "SENTENCED NOV 30",
+    "number": "$24M",
+    "label": "BRENT KOVAR|PROFIT CONNECT"
+   }
+  },
+  {
+   "say": "Brent Koh-var's Las Vegas company, Profit Connect, promised fixed returns of fifteen to thirty percent a year, prosecutors say.",
+   "tone": "normal",
+   "show": "Brent Kovar's Las Vegas company, Profit Connect, promised fixed returns of 15 to 30 percent a year, prosecutors say.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_02.mp4",
+    "from": 4.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   }
+  },
+  {
+   "say": "And a one hundred percent money-back guarantee, the Justice Department says.",
+   "tone": "normal",
+   "show": "And a 100% money-back guarantee, the Justice Department says.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_03.mp4",
+    "from": 6.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   }
+  },
+  {
+   "say": "A jury convicted him on fifteen counts. On November thirtieth, a judge gave him one hundred forty-four months.",
+   "tone": "hype",
+   "show": "A jury convicted him on 15 counts. On November 30, a judge gave him 144 months.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/n3_01.mp4",
+    "from": 4.0,
+    "label": "Source: News 3 Las Vegas · report on the Kovar sentence · Dec 1, 2026"
+   }
+  },
+  {
+   "say": "Would you have trusted a guarantee like that?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

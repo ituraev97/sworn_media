@@ -1,0 +1,60 @@
+{
+ "title": "262 Months Asked, 144 Given: Brent Kovar's Sentence #shorts",
+ "template": "sentence math (footage-led)",
+ "lines": [
+  {
+   "say": "Prosecutors asked for two hundred sixty-two months. The judge gave Brent Koh-var one hundred forty-four.",
+   "tone": "hype",
+   "show": "Prosecutors asked for 262 months. The judge gave Brent Kovar 144.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_trial.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "SENTENCED NOV 30",
+    "number": "262 vs 144",
+    "label": "MONTHS ASKED|MONTHS GIVEN"
+   }
+  },
+  {
+   "say": "That is nearly twenty-two years asked, and twelve years ordered, plus three years of supervised release.",
+   "tone": "normal",
+   "show": "That is nearly 22 years asked, and 12 years ordered, plus three years of supervised release.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/n3_02.mp4",
+    "from": 3.0,
+    "label": "Source: News 3 Las Vegas · report on the Kovar sentence · Dec 1, 2026"
+   }
+  },
+  {
+   "say": "News 3 Las Vegas reported that his defense had asked for probation.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/n3_03.mp4",
+    "from": 4.0,
+    "label": "Source: News 3 Las Vegas · report on the Kovar sentence · Dec 1, 2026"
+   }
+  },
+  {
+   "say": "A jury convicted Koh-var on fifteen counts, over a company that told investors it ran an A-I supercomputer.",
+   "tone": "hype",
+   "show": "A jury convicted Kovar on 15 counts, over a company that told investors it ran an AI supercomputer.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_04.mp4",
+    "from": 6.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   }
+  },
+  {
+   "say": "Was twelve years enough?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

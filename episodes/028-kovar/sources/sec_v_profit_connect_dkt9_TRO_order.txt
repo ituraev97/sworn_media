@@ -1,0 +1,995 @@
+ 1                                UNITED STATES DISTRICT COURT
+
+ 2                                        DISTRICT OF NEVADA
+
+ 3 Securities and Exchange Commission,                      Case No.: 2:21-cv-01298-JAD-BNW
+
+ 4            Plaintiff
+
+ 5 v.                                                    Sealed Order re: Emergency Ex Parte
+                                                          Motion for a Temporary Restraining
+ 6 Profit Connect Wealth Services, Inc.; Joy I.         Order and Other Pretrial Equitable Relief
+   Kovar, and Brent Carson Kovar,
+ 7                                                                  [ECF Nos. 3, 4, 5, 6]
+           Defendants
+ 8
+
+ 9            The Securities and Exchange Commission sues Profit Connect Wealth Services, Inc., Joy
+
+10 Kovar, and Brent Kovar under 15 U.S.C. §§ 78j(b) and 77q(a)(1)–(3) and 17 C.F.R. § 240.10b-
+
+11 5(b), alleging that they violated the Securities Exchange Acts of 1933 and 1934 and the
+
+12 Exchange Act Rules by fraudulently soliciting the public to invest with their unregistered
+
+13 enterprise, which purportedly uses proprietary artificially intelligent software and a
+
+14 supercomputer to provide greater-than-average returns on securities investments and
+
+15 cryptocurrency mining without the usual risks and outlays. 1 The Commission moves on an ex
+
+16 parte and emergency basis for an order (1) temporarily restraining defendants from (a) violating
+
+17 federal securities laws and rules in connection with any offer, sale, or purchase of any security,
+
+18 (b) destroying records of their busines operations, and (c) dissipating their assets; (2) requiring
+
+19 defendants to provide accounting of their personal assets; (3) allowing the Commission to
+
+20 conduct expedited discovery; and (4) appointing a receiver with carte blanche access to and
+
+21 control over defendants’ assets and business operations. 2 The Commission also seeks an order
+
+22
+
+23 1 ECF No. 1.
+     2
+         ECF Nos. 3 (motion for temporary restraining order), 7 (motion to appoint receiver).
+ 1 converting the restraining order—if one is entered—into a preliminary injunction. 3 It
+
+ 2 additionally moves to seal the docket and its contents until the earlier of 48 hours after the court
+
+ 3 rules on its motion for a temporary restraining order or the Commission moves to unseal the
+
+ 4 docket. 4 Finally, the Commission moves to permit two government attorneys to practice before
+
+ 5 the court in all matters relating to this case. 5
+
+ 6             For the reasons discussed below, I grant in part the motion for a temporary restraining
+
+ 7 order without notice. I grant the motion to temporarily seal the docket and its contents. I also
+
+ 8 grant the motions to permit government attorneys to practice before the court in this case. I set
+
+ 9 the motion for a preliminary injunction and the motion to appoint a receiver for hearing at which
+
+10 I will also consider the Commission’s request for an order requiring the defendants to prepare a
+
+11 detailed accounting of their assets and provide it to the Commission. Finally, I deny the
+
+12 Commission’s motion for expedited discovery without prejudice to its ability to reurge that
+
+13 request in a separate motion.
+
+14 I.          Emergency ex parte motion for a temporary restraining order [ECF No. 3]
+
+15             A.     Standard to obtain a temporary restraining order without notice
+
+16             Federal Civil Procedure Rule 65 authorizes district courts to “issue a temporary
+
+17 restraining order without written or oral notice to the adverse party or its attorney only if” two
+
+18 conditions are met. 6 First, specific facts that “clearly show that immediate and irreparable
+
+19 injury, loss[,] or damage will result to the movant before the adverse party can be heard in
+
+20
+
+21
+     3
+         ECF No. 8.
+22 4
+         ECF No. 4.
+23 5 ECF Nos. 5, 6.
+     6
+         Fed. R. Civ. P. 65(b)(1).
+
+                                                        2
+ 1 opposition” must be established by affidavit or verified complaint. 7 Second, “the movant’s
+
+ 2 attorney” must certify “in writing any efforts made to give notice and the reasons why it should
+
+ 3 not be required.” 8
+
+ 4                     1.      Imminent irreparable harm
+
+ 5             The Commission largely relies on the declaration of Dora M. Zaldivar to show
+
+ 6 irreparable injury. Zaldivar is a certified public accountant, employed by the Commission since
+
+ 7 2008. Her duties include conducting inquiries and assisting investigations into possible
+
+ 8 violations of federal securities laws. As part of her work, Zaldivar analyzes financial records,
+
+ 9 business-operations records, and other information and documents that the Commission obtains
+
+10 in the course of its investigations. The documents that Zaldivar reviews are the type that
+
+11 accountants routinely rely on to form opinions and make inferences about issues like the forms,
+
+12 uses, and sources of a company’s finances. Zaldivar makes calculations and observations based
+
+13 on her review and analysis of records that the Commission obtains. She also prepares charts and
+
+14 spreadsheets summarizing her calculations and observations. Zaldivar was assigned to
+
+15 investigate Profit Connect’s and the Kovars’ activities.
+
+16             Zaldivar declares that from May 2018 to the present, Profit Connect and the Kovars have
+
+17 run a securities-investment Ponzi scheme. 9 The alleged scheme involves selling securities in the
+
+18 form of a “Profit Connect Wealth Builder” account, which the Commission argues constitutes a
+
+19 security—specifically an investment contract—because the investors are passive, they deposit
+
+20 money with Profit Connect, which pools all investor funds, makes all investments using its
+
+21
+
+22 7
+         Id. at 65(b)(1)(A).
+23 8 Id. at 65(b)(1)(B).
+     9
+         ECF No. 3-3 at ¶¶ 8–23.
+
+                                                      3
+ 1 proprietary supercomputer and artificially intelligent software, and pays some investors from the
+
+ 2 pooled funds.
+
+ 3              Defendants’ pitch is that Profit Connect is a software company that designed artificially
+
+ 4 intelligent software that runs on “the IBM Watson supercomputer” and “Amazon’s systems.”
+
+ 5 Profit Connect uses its artificially intelligent supercomputer to mine for cryptocurrency and trade
+
+ 6 on the New York Stock Exchange and foreign- and crypto-currency markets. Not satisfied
+
+ 7 keeping all of the profits for itself, Profit Connect publicly offers the ability for anyone to buy a
+
+ 8 seat, i.e., computing time, with its supercomputer. To invest and benefit from Profit Connect’s
+
+ 9 supercomputer’s mining and trading activities, defendants instruct potential investors to open a
+
+10 “Wealth Builder Account” through Profit Connect’s website and put money into that account.
+
+11 Profit Connect offers various accounts and ways to fund them, including (1) a lump-sum
+
+12 investment that’s guaranteed a fixed annual return between 20–30 percent, (2) a monthly
+
+13 subscription with deposits between $50 to $1,000 with a guaranteed annual return between 15–
+
+14 20 percent, (3) a partial home-equity lien account with a guaranteed a fixed annual return of 20
+
+15 percent and monthly compounded interest, (4) and a youth account intended to be given as a gift
+
+16 to children and grandchildren with a fixed annual return of 20 percent and monthly compounded
+
+17 interest.
+
+18              Zaldivar declares that by using this pitch, defendants have solicited and obtained more
+
+19 than $12,000,000 from at least 277 different people, sometimes through their retirement
+
+20 accounts, in various states. 10 But when Zaldivar reviewed the transactions in Profit Connect’s
+
+21 main checking account, into which $13,680,196.54 had been deposited between May 2018 and
+
+22
+
+23
+     10
+          Id. at ¶ 9.
+
+                                                         4
+ 1 April 2021, she “did not identify any transactions consistent with investing activities.” 11 Nor did
+
+ 2 she “identify any transactions that appear to be returns or proceeds from investments” like
+
+ 3 “incoming cash from investment/brokerage accounts that would result from profitable stock
+
+ 4 trades.” 12 She declares that over 90 percent of the deposits in the account come from individuals
+
+ 5 and entities that she opines are likely deposits from people investing in the Wealth Builder
+
+ 6 scheme. 13
+
+ 7             Zaldivar declares that deposits into Profit Connect’s accounts have increased over time. 14
+
+ 8 She theorizes that is due in part to the fact that Profit Connect’s website assures investors that
+
+ 9 their funds are protected because the company’s “‘financial reserves are significantly higher than
+
+10 all of its Seat purchaser’s deposits combined’ and ‘Profit Connect Wealth Builder APR, Deposits
+
+11 and Money Back Guarantee are protected by Profit Connects [sic] substantial financial reserves
+
+12 that it maintains to ensure that all of its Seat purchaser’s deposits are secure at all times.’” 15 Yet
+
+13 Zaldivar’s review of Profit Connect’s bank records show that the balance in its main checking
+
+14 account is less than 20 percent of the total $12,000,000 that investors presumably deposited into
+
+15 that account when they purchased wealth-builder accounts. 16 Worse, Zaldivar explains, the
+
+16 presumed investor-deposited funds are being disbursed at an alarming rate, and disbursements
+
+17 have also picked up speed. 17
+
+18
+
+19
+     11
+      Id. at ¶ 9(c).
+20 12 Id.
+     13
+21        Id. at ¶ 9(d).
+     14
+          Id. at ¶¶ 9(f), 10.
+22 15
+          Id. at ¶ 9(g).
+23 16 Id.
+     17
+          See id. at ¶ 10(b) (more than $5,000,000 was disbursed from April to May 2021).
+
+                                                        5
+ 1              The Commission contends that the scheme is animated by defendants’ clever use of
+
+ 2 social-medial influencers who shill for Profit Connect. These promoters are handsomely paid
+
+ 3 from investor-deposited funds. Indeed, the evidence shows that over $3,000,000 has been
+
+ 4 disbursed to individuals whom Zaldivar believes are merely promoters. 18
+
+ 5              But promoters aren’t the only people who’ve been paid from Profit Connect’s coffers.
+
+ 6 Zaldivar declares that more than $2,000,000 has been disbursed to individuals associated with
+
+ 7 Profit Connect like Joy and Brent Kovar. 19 Profit Connect purchased a single-family residence
+
+ 8 in Nevada for $440,000 in January 2021. 20 Profit Connect’s funds have been used to purchase
+
+ 9 over $200,000 worth of motorcycles and for payroll in the amount of $180,000, 21 yet only a
+
+10 paltry $629,729 appears to have been disbursed to investors. 22
+
+11              Zaldivar explains that Joy and Brent Kovar are the authorized signatories for Profit
+
+12 Connect’s checking and savings accounts. 23 According to Zaldivar, over 90 percent of the funds
+
+13 in Profit Connect’s checking account were provided by investors who were promised that their
+
+14 deposits were buying time on Profit Connect’s supercomputer to make trades and mine
+
+15 cryptocurrency. 24 But there is no evidence that funds were used for investment purposes, rather,
+
+16 they have been used to personally benefit the Kovars and Profit Connect’s promoters, with a
+
+17
+
+18
+
+19
+     18
+          Id. at ¶ 9(h)(i).
+20 19
+          Id. at ¶ 9(h)(ii)–(iii), (viii), (ix).
+21 20 Id. at ¶ 9(h)(vii).
+     21
+          Id. at ¶ 10(b).
+22
+     22
+          Id. at ¶ 9(h)(v).
+23 23 Id. at ¶ 8.
+     24
+          Id. at ¶ 23.
+
+                                                         6
+ 1 minimal amount paid to investors who sought early returns—all in the manner of a Ponzi
+
+ 2 scheme. 25
+
+ 3              Zaldivar rounds out Profit Connect’s finances by explaining that it has numerous bank
+
+ 4 accounts with little to no funds and minimal or no activity. 26 It also has a credit card for which
+
+ 5 Joy, Brent, and five “Profit Connect” associates are authorized users. 27 Finally, the Commission
+
+ 6 provides evidence to show that Brent Kovar has defrauded investors in the past. Indeed, he
+
+ 7 appears to have been permanently enjoined from violating numerous federal securities associated
+
+ 8 with penny stocks in a case styled Securities and Exchange Commission v. Sky Way Global,
+
+ 9 LLC, et al., Case No. 8L09-cv-455 (M.D. Fla). 28
+
+10              The Commission’s evidence shows that defendants have the means and ability to move
+
+11 their assets and business records and that defendants have a pattern of dissipating assets. It can
+
+12 be reasonably inferred from the evidence that, if defendants were provided notice and an
+
+13 opportunity to be heard, they would dissipate, move, hide, and conceal their assets, business
+
+14 equipment, and records, and that the Kovars would continue their operations in another fashion.
+
+15 Should that occur, it appears that a large amount of investor-provided funds will be
+
+16 unrecoverable. This would irreparably harm the investors who are victims of this alleged
+
+17 scheme and potential investors, who are the people that the Commission seeks to protect with
+
+18 this statutory-enforcement action. The Commission has therefore shown that immediate and
+
+19 irreparable injury, loss, or damage will result if defendants are permitted to be heard in
+
+20 opposition on the motion for a temporary restraining order.
+
+21
+     25
+          Id.
+22 26
+          Id. at ¶¶ 13–20.
+23 27 Id. at ¶ 21.
+     28
+          ECF No. 3-2 at 12–14.
+
+                                                       7
+ 1                     2.     Explanation for why notice should not be required
+
+ 2             Counsel for the Commission explains that defendants have not received—and should not
+
+ 3 receive—notice because the evidence shows that they have a habit of disregarding the law, their
+
+ 4 scheme is ongoing, and they have already dissipated copious amounts of investor assets,
+
+ 5 including at least $1,200,000 of those funds that Joy Kovar transferred to her personal account in
+
+ 6 the past two months. Counsel has adequately explained why notice should not be required in this
+
+ 7 case.
+
+ 8             B.      Standard to obtain a temporary injunction
+
+ 9             The legal standard for obtaining a temporary restraining order and the legal standard for
+
+10 preliminary injunctive relief are “substantially identical.” 29 The Supreme Court clarified in
+
+11 Winter v. Natural Resources Defense Council, Inc. that, to obtain an injunction, the plaintiff
+
+12 “must establish that [it] is likely to succeed on the merits, that [it] is likely to suffer irreparable
+
+13 injury in the absence of preliminary relief, that the balance of equities tips in [its] favor, and that
+
+14 an injunction is in the public interest.” 30 The Ninth Circuit also recognizes an additional
+
+15 standard: “if a plaintiff can only show that there are ‘serious questions going to the merits’—a
+
+16 lesser showing than likelihood of success on the merits—then a preliminary injunction may still
+
+17 issue if the ‘balance of hardships tips sharply in the plaintiff’s favor,’ and the other two Winter
+
+18 factors are satisfied.” 31
+
+19              Relying on decisions from district courts in the Ninth Circuit, the Commission argues
+
+20 that an even less stringent standard applies here, it must make a two-pronged showing that: (1) a
+
+21 29
+      Stuhlbarg Intern. Sales Co. v. John D. Bush and Co., 240 F.3d 832, 839 n.7 (9th Cir. 2001)
+22 (stating that the “analysis is substantially identical for the injunction and the [temporary
+   restraining order]”).
+23 30 Winter v. Nat. Res. Def. Council, Inc., 555 U.S. 7, 24 (2008).
+     31
+          Id. at 20 (emphasis original).
+
+                                                        8
+ 1 prima facie case exists that defendants have violated federal securities laws and (2) reasonable
+
+ 2 likelihood that the defendants will repeat their violations. 32 In Federal Trade Commission v.
+
+ 3 Consumer Defense, LLC, the Ninth Circuit recently explained that “precedent eliminating the
+
+ 4 requirement of a showing of irreparable harm in cases of statutory enforcement, where an
+
+ 5 injunction is authorized by the applicable statute,” which “pre-dates the Supreme Court’s Winter
+
+ 6 decision,” remains good law and does not conflict with Winter. 33 The Consumer Defense panel
+
+ 7 reiterated the Ninth Circuit’s standard: “[i]n the ordinary case, i.e. one not involving statutory
+
+ 8 enforcement, the traditional irreparable injury showing is required. On the other hand, in a case
+
+ 9 involving statutory enforcement, where the applicable statute authorizes injunctive relief, the
+
+10 traditional irreparable injury showing is not required.” 34 The Commission relies on two statutes
+
+11 that authorize it to obtain a permanent or temporary injunction or restraining order without
+
+12 posting a bond. 35 So the Commission faces a lighter burden to obtain a restraining order or
+
+13 injunction in this statutory-enforcement action—it need not show irreparable harm. 36
+
+14             Consumer Defense does not expressly address which, if any, of the remaining Winter
+
+15 factors must be met in statutory-enforcement cases. The panel in that case didn’t need to. The
+
+16 statute at issue in Consumer Defense instructed that the remaining elements must be met: “[u]pon
+
+17 a proper showing that, weighing the equities and considering the Commission’s likelihood of
+
+18
+     32
+          ECF No. 3-1 at 9 (collecting cases).
+19 33 Fed. Trade Comm’n v. Consumer Defense, LLC, 926 F.3d 1208, 1213 (9th Cir. 2019).
+     34
+20        Id. at 1214 (collecting cases).
+     35
+     15 U.S.C. § 77t(b) (Securities Act of 1933); accord id. at § 78u(d) (Securities Exchange Act of
+21 1934).
+     36
+22    See Consumer Defense, 926 F.3d at 1212–14. If the Commission were bound by the Winter
+   standard that applies to private litigants, I would find, as explained above, that the Commission
+23 has shown that the class of persons it seeks to protect is likely to suffer irreparable harm if the
+   defendants are not temporarily restrained from disposing of or concealing their books, records,
+   assets, and other property.
+
+                                                      9
+ 1 ultimate success, such action would be in the public interest, and after notice to the defendant, a
+
+ 2 temporary restraining order or a preliminary injunction may be granted . . . .” 37 The statutes at
+
+ 3 issue here do not instruct what factors must be met, but merely state that a restraining order or
+
+ 4 injunction can issue “upon a proper showing . . . .” 38 Because the Commission has not provided
+
+ 5 Ninth Circuit precedent stating what factors must be met in a statutory-enforcement action where
+
+ 6 the enabling statute is silent on that point, out of an abundance of caution, I consider whether the
+
+ 7 Commission has met the remaining Winter factors.
+
+ 8                    1.      Likelihood of success on the merits
+
+ 9             The Commission asserts five claims for relief alleging, among other things, that
+
+10 defendants have violated, are violating, and are about to violate federal securities laws and rules
+
+11 by defrauding, deceiving, and misrepresenting material facts to persons in connection with
+
+12 defendants’ offering securities for purchase or sale. The Commission relies on Zaldivar’s
+
+13 declaration and defendants’ bank, financial, and business records that it has obtained to
+
+14 demonstrate that it is likely to succeed on the merits of its claims. Zaldivar declares that she did
+
+15 not see any activity in defendants’ accounts that is consistent with investing activities or
+
+16 receiving returns on investments. Profit Connect and the securities it offers are not registered
+
+17 with the Commission. Joy Kovar is not licensed to sell securities, nor is she registered with the
+
+18 Commission in any capacity.
+
+19             The Commission also provides the transcript of a pitch that Brent Kovar and another
+
+20 individual made on YouTube. In the video, Brent Kovar uses language assuring potential
+
+21 investors that they’ll receive significant returns on their investments and that there’s little risk to
+
+22 the system because Profit Connect’s supercomputer makes artificially intelligent market trades
+
+23 37 Id. at 1212 (quoting 15 U.S.C. § 53(b)).
+     38
+          15 U.S.C. § 77t(b); accord id. at § 78u(d).
+
+                                                        10
+ 1 and decodes only the parts of the blockchain that have “a high statistical chance” of containing
+
+ 2 transactions, which allows the company to be profitable mining Bitcoin anytime it’s valued
+
+ 3 above $900. 39 Brent assures potential investors that they can withdraw their deposits, returns,
+
+ 4 and any interest earned at any time, so as long as it’s in increments of $1,000. But defendants
+
+ 5 dissuade investors from making big withdrawals, advising them that the most financially sound
+
+ 6 option is long-term investment, to get the most from the promised interest compounding.
+
+ 7            Despite Brent Kovar’s promises and assurances in the video, defendants’ financial
+
+ 8 records show that investors’ funds have not been invested, are not earning returns or interest, and
+
+ 9 in most instances have been disbursed to people like Joy Kovar and Profit Connect’s promoters.
+
+10 I find that the Commission has made a prima facie case that defendants are knowingly engaged
+
+11 in a scheme to defraud the public with statements about their securities-investing system that are
+
+12 at least materially misleading if not outright false. The Commission has also shown that
+
+13 defendants are likely to continue violating federal securities laws unless they are temporarily
+
+14 restrained. Indeed, the alleged scheme is ongoing, several years old, and is picking up speed.
+
+15 Finally, the evidence tends to show that Brent Kovar has already been permanently enjoined
+
+16 from violating other federal securities laws. This factor favors granting a restraining order.
+
+17                   2.      Balance of equities
+
+18            The balance-of-equities factor requires me to weigh the potential harm to the plaintiff in
+
+19 the absence of a temporary restraining order against the potential harm to the defendants if such
+
+20 an order is granted. The Commission seeks to restrain the defendants from committing three
+
+21 categories of acts, so I address the relative harms for each category.
+
+22
+
+23
+     39
+          ECF No. 3-2 at 56–57.
+
+                                                      11
+ 1         The Commission seeks to prevent defendants from directly or indirectly violating several
+
+ 2 federal securities laws, rules, and regulations. I do not perceive any harm that could befall
+
+ 3 defendants if they are so enjoined. I perceive that the Commission and public will be harmed if,
+
+ 4 in the absence of a restraining order, defendants continue to commit acts of or in furtherance of
+
+ 5 their alleged securities-fraud scheme. The harms to the members of the public who participate in
+
+ 6 defendants’ investment program include the loss of money with little chance of recovery; false
+
+ 7 feelings of hope that they’ve found a successful investment system; false feelings of urgency to
+
+ 8 reinvest in that system; and feelings of anger, duress, or embarrassment when no return or money
+
+ 9 is forthcoming. The harms to the Commission include the continued use of instrumentalities of
+
+10 interstate commerce and federal agencies like the United States Post Office to defraud U.S.
+
+11 citizens and any distrust or anger those citizens feel toward that system or the United States as a
+
+12 result of being defrauded. With no harm to befall defendants in complying with the law, the
+
+13 equities for this element balance in the Commission’s favor.
+
+14         The Commission also seeks to freeze defendants’ assets. I perceive that the Commission
+
+15 and pubic will be harmed in the same manners described above if, in the absence of a restraining
+
+16 order, the defendants continue their allegedly fraudulent securities scheme. The only harm I
+
+17 perceive that could befall defendants if they are so enjoined is that Joy and Brent Kovar might be
+
+18 unable to pay for ordinary living expense like food, shelter, transportation, and insurance
+
+19 premiums. The court has no evidence of what the Kovars need for their legitimate and
+
+20 reasonable living expenses. The Kovars can present evidence of their legitimate needs at the
+
+21 hearing for the Commission’s motion for a preliminary injunction. With the ability to address
+
+22 this potential harm at the upcoming hearing, I find that the harms to the Commission and the
+
+23 public outweigh the harms to the Kovars.
+
+
+
+                                                    12
+ 1         The Commission also seeks to restrain defendants from destroying, deleting, removing,
+
+ 2 or transferring any and all business, financial, accounting, and other records concerning their
+
+ 3 business operations and assets. The only harm I perceive that could befall the defendants if they
+
+ 4 are so enjoined is having to pay to maintain their records. This is a minimal harm, and I
+
+ 5 anticipate that the defendants are already required to maintain many of these records for several
+
+ 6 years under federal or state law. The harm to the Commission and the public it seeks to protect
+
+ 7 with this enforcement, especially the victims of this alleged scheme, is loss of documentation
+
+ 8 necessary for recovery, which outweighs the defendants’ potential harm.
+
+ 9         I therefore conclude that the balance of equities weighs in favor of issuing a narrowly
+
+10 tailored restraining order for these categories of relief. The Commission also seeks an order
+
+11 requiring the defendants to prepare a detailed accounting of their assets and provide it to the
+
+12 Commission. I find that the request for an accounting is better addressed in the context of the
+
+13 Commission’s motion to appoint a receiver, not in the motion for a temporary restraining order
+
+14 without notice to the defendants. I therefore decline to rule on the Commission’s request for an
+
+15 accounting at this time.
+
+16                 3.     Public interest
+
+17         The final Winter factor requires me to determine whether the requested temporary
+
+18 restraining order would advance or impair the public’s interest. The purpose of the requested
+
+19 order is to prevent future harm to the public by denying defendants’ ability to continue operating
+
+20 an allegedly fraudulent scheme. The public has a strong interest in protecting its members from
+
+21 being used by schemers and fraudsters. I find that the requested temporary restraining order
+
+22 would advance that public interest. So I conclude that this factor is also met.
+
+23
+
+
+
+                                                    13
+ 1             The Commission has met its burden to obtain a temporary restraining order without
+
+ 2 notice freezing the defendants’ assets and prohibiting them from disposing of their business and
+
+ 3 financial records and from violating federal securities laws, rules, and regulations. I therefore
+
+ 4 grant the Commission’s motion in part as to that relief and move on to its remaining motions.
+
+ 5 II.         Motion to temporarily seal case [ECF No. 4]
+
+ 6             “The public has a ‘general right to inspect and copy public records and documents
+
+ 7 including judicial records and documents.’” 40 “Although the common law right of access is not
+
+ 8 absolute, ‘[courts] start with a strong presumption in favor of access to a court record.’” 41 “A
+
+ 9 party seeking to seal judicial records can overcome the strong presumption of access by
+
+10 providing ‘sufficiently compelling reasons’ that override the public policies favoring
+
+11 disclosure.” 42 “When ruling on a motion to seal court records, the district court must balance the
+
+12 competing interests of the public and the party seeking to seal judicial records.” 43 “To seal the
+
+13 records, the district court must articulate a factual basis for each compelling reason to seal[,]
+
+14 [which] must continue to exist to keep judicial records sealed.” 44 “The Ninth Circuit has,
+
+15 however, “‘carved out an exception to the presumption of access’ to judicial records” that is
+
+16 “‘expressly limited to’ judicial records ‘filed under seal when attached to a non-dispositive
+
+17 motion.’” 45 “Under the exception, ‘the usual presumption of the public’s right is rebutted[,]’” so
+
+18 “a particularized showing of ‘good cause’ under [Federal Civil Procedure Rule] 26(c) is
+
+19 40
+     In re Midland Nat. Life Ins. Co. Annuity Sales Practices Litig., 686 F.3d 1115, 1118–19 (9th
+20 Cir. 2012) (quoting Nixon v. Warner Commcns., Inc., 435 U.S. 589, 597 (1978)).
+     41
+     Id. at 1119 (quoting Foltz v. St. Farm Mut. Auto. Ins. Co., 331 F.3d 1122, 1135 (9th Cir.
+21 2003)).
+     42
+22        Id. (quoting Foltz, 331 F.3d at 1135).
+     43
+          Id. (quoting Kamakana v. City & Cnty. of Honolulu, 447 F.3d 1172, 1179 (9th Cir. 2006)).
+23 44
+          Id. (quoting Kamakana, 447 F.3d at 1179; Foltz, 331 F.3d at 1136).
+     45
+          Id. (quoting Foltz, 331 F.3d at 1135) (emphasis in original).
+                                                        14
+ 1 sufficient to preserve the secrecy of sealed discovery documents attached to non-dispositive
+
+ 2 motions.” 46
+
+ 3            The Commission does not state what standard applies to its motion.47 I find that the
+
+ 4 higher “compelling reasons” standard applies in this context—the motion for a temporary
+
+ 5 restraining order is dispositive because it addresses the merits of the action and seeks a
+
+ 6 restraining order before trial on the basis of those merits. The Commission argues that
+
+ 7 compelling reasons exist to seal the record in this case because the defendants’ allegedly
+
+ 8 fraudulent scheme has been ongoing for several years and has recently picked up speed, and the
+
+ 9 evidence shows that defendants have not invested the investors’ funds but dissipated them to
+
+10 people connected to Profit Connect like Joy Kovar and the company’s promoters. The
+
+11 Commission argues and provides evidence that there is a real danger that the defendants will
+
+12 seek to dissipate any remaining investor funds if they learn about this action before the
+
+13 Commission can secure a restraining order prohibiting that conduct. The evidence shows that
+
+14 defendants have the means and willingness to continue their operations and divert investors’
+
+15 funds for their own purposes. The Commission seeks to seal this case for a maximum of 48
+
+16 hours after the court enters this order ruling on its motion for a restraining order. Based on this
+
+17 record, I find compelling reasons exist to temporarily seal the entirety of this case.
+
+18 III.       Motions to permit appearance of government attorneys [ECF Nos. 5, 6]
+
+19            Finally, the Commission moves to permit government attorneys Kathryn C. Wanner and
+
+20 Teri M. Melson to practice before the court for all matters related to this case. 48 Counsel
+
+21
+     46
+22     Id. (quoting Phillips ex rel. Estates of Byrd v. Gen. Motors Corp., 307 F.3d 1206, 1213 (9th
+     Cir. 2002); Foltz, 331 F.3d at 1135, 1138).
+23 47 ECF No. 4.
+     48
+          ECF Nos. 5, 6.
+
+                                                     15
+ 1 represent that they are attorneys with the U.S. Securities and Exchange Commission, an agency
+
+ 2 of the federal government, and are members of good standing in the Bar of the California. The
+
+ 3 Commission has met its burden for this relief, so I grant its motions.
+
+ 4                                             Conclusion
+
+ 5 I.      IT IS THEREFORE ORDERED that the Commission’s emergency ex parte motion for a
+
+ 6 temporary restraining order [ECF No. 3] is GRANTED IN PART. Defendants Profit Connect
+
+ 7 Wealth Services, Inc., Joy I. Kovar, and Brent Carson Kovar; their officers, agents, servants,
+
+ 8 employees, and attorneys; and any persons who are in active concert or participation with any of
+
+ 9 the aforementioned persons (provided they receive actual notice of this order by personal service
+
+10 or otherwise), are temporarily restrained from:
+
+11         A.      Employing any device, scheme, or artifice to defraud; obtaining money or
+
+12 property by means of any untrue statement of a material fact or any omission to state a material
+
+13 fact necessary in order to make the statements made, in light of the circumstances under which
+
+14 they were made, not misleading; or engaging in any transaction, practice, or course of business
+
+15 that operates or would operate as a fraud or deceit upon the purchaser; in violation of Section
+
+16 17(a) of the Securities Act, 15 U.S.C. § 77q(a);
+
+17         B.      Employing any device, scheme, or artifice to defraud; making any untrue
+
+18 statement of a material fact or any omission to state a material fact necessary in order to make
+
+19 the statements made, in light of the circumstances under which they were made, not misleading;
+
+20 or engaging in any transaction, practice, or course of business that operates or would operate as a
+
+21 fraud or deceit upon the purchaser; in violation of Section 10(b) of the Exchange Act, 15 U.S.C.
+
+22 § 78j(b), and Rule 10b-5 thereunder, 17 C.F.R. § 240.10b-5;
+
+23
+
+
+
+                                                      16
+ 1         C.      Transferring, assigning, selling, hypothecating, changing, wasting, dissipating,
+
+ 2 converting, concealing, encumbering, or otherwise disposing of in any manner, directly or
+
+ 3 indirectly, any funds, assets, securities, claims, or real or personal property, including any notes
+
+ 4 or deeds of trust or other interest in real property, wherever located, of any one of the defendants
+
+ 5 or their subsidiaries or affiliates, or owned, controlled, or managed by or in the possession or
+
+ 6 custody of any of them, including but not limited to the real property located in North Las Vegas,
+
+ 7 Nevada 89084 and owned by Profit Connect, and from transferring, encumbering, dissipating, or
+
+ 8 incurring charges or cash advances on any debt or credit card of the credit arrangement of any
+
+ 9 one of the defendants or their subsidiaries or affiliates; and
+
+10         D.      Destroying, mutilating, concealing, transferring, altering, or otherwise disposing
+
+11 of, in any manner, directly or indirectly, any document including all books, records, computer
+
+12 programs, computer files, computer printouts, contracts, emails, correspondence, memoranda,
+
+13 brochures, or any other documents of any kind in their possession, custody, or control, however
+
+14 created, produced, or stored, pertaining in any manner to Profit Connect Wealth Services, Inc.,
+
+15 Joy I. Kovar, and Brent C. Kovar.
+
+16 II.     IT IS FURTHER ORDERED THAT:
+
+17         A.      An immediate freeze is placed on all monies and assets—with an allowance for
+
+18 any necessary and reasonable living expenses to be granted upon good cause shown by
+
+19 application to the court—in all accounts at any bank, financial institution, brokerage firm, or
+
+20 third-party payment processor, all certificates of deposit and other funds or assets held in the
+
+21 name of, for the benefit of, or over which account authority is held by Profit Connect Wealth
+
+22 Services, Inc., Joy I. Kovar, or Brent C. Kovar, including:
+
+23
+
+
+
+                                                     17
+ 1    Brokerage or Bank Name                 Account Name                   Account Number
+     Bank of America                 Profit Connect Wealth              XXXXXX8677
+ 2                                   Services, Inc.
+     Bank of America                 Profit Connect Wealth              XXXXX6622
+ 3                                   Services, Inc.
+     Bank of America                 Profit Connect Wealth              XXXXX7665
+ 4                                   Services, Inc.
+     Bank of America                 Profit Connect Wealth              XXXXX7678
+ 5                                   Services, Inc.
+     Bank of America                 Profit Connect Wealth              XXXXX8722
+ 6                                   Services, Inc.
+   Bank of America                   Joy Kovar                          XXXXX7043
+ 7 JPMorgan Chase & Co.              Profit Connect Wealth              XXXXX9032
+                                     Services, Inc.
+ 8 JPMorgan Chase & Co.              Profit Connect Wealth              XXXXX8820
+                                     Services, Inc.
+ 9 Navy Federal Credit Union         Profit Connect Wealth              XXXXX1215
+                                     Services, Inc.
+10
+     Navy Federal Credit Union       Profit Connect Wealth              XXXXX3304
+                                     Services, Inc.
+11
+     HSBC Bank                       Profit Connect Wealth              Unknown
+                                     Services, Inc.; Joy I. Kovar; or
+12
+                                     Brent C. Kovar
+     Citibank                        Profit Connect Wealth              Unknown
+13
+                                     Services, Inc.; Joy I. Kovar; or
+                                     Brent C. Kovar
+14
+     Wells Fargo Bank, N.A.          Profit Connect Wealth              Unknown
+                                     Services, Inc.; Joy I. Kovar; or
+15
+                                     Brent C. Kovar
+16
+
+17         B.      Any bank, financial institution, brokerage firm, or third-party payment processing
+
+18 holding any of the money or assets described in paragraphs I(C) and II(A) above must hold and
+
+19 retain them within their control and prohibit the withdrawal, removal, transfer, or disposal of
+
+20 such money or assets until further order of this court.
+
+21
+
+22
+
+23
+
+
+
+                                                    18
+ 1         IT IS FURTHER ORDERED that this temporary restraining order will automatically
+
+ 2 EXPIRE at 5:00 p.m. on July 26, 2021, unless it is extended by the court for cause or converted
+
+ 3 into a preliminary injunction.
+
+ 4         IT IS FURTHER ORDERED that the Commission is directed to serve the defendants
+
+ 5 with summonses and copies of the complaint, all motions, and this order as soon as practicably
+
+ 6 possible and thereafter to file proof of that service.
+
+ 7         IT IS FURTHER ORDERED that the Commission is not required to post a bond as
+
+ 8 security for the issuance of this temporary restraining order.
+
+ 9         IT IS FURTHER ORDERED that the motion to temporarily seal this case [ECF No. 4] is
+
+10 GRANTED. This case will remain SEALED until the earlier of 5:00 p.m. on July 15, 2021, or
+
+11 the Commission moves to unseal this case, after which time the court will direct the Clerk of
+
+12 Court to unseal this case without further prior notice.
+
+13         IT IS FURTHER ORDERED that the Commission’s motions to permit government
+
+14 attorneys to practice [ECF Nos. 5, 6] are GRANTED.
+
+15         IT IS FURTHER ORDERED that the Commission’s request to conduct expedited
+
+16 discovery, which is made within the body of its motion for a temporary restraining order, is
+
+17 DENIED WITHOUT PREJUDICE to the Commission’s ability to reurge that request in a
+
+18 separate motion.
+
+19         IT IS FURTHER ORDERED that the Commission’s motion for a preliminary injunction
+
+20 and motion to appoint a receiver [ECF Nos. 7, 8] will be heard in Courtroom 6D of the Lloyd
+
+21 D. George Federal Courthouse, 333 Las Vegas Blvd. So., Las Vegas, Nevada 89101, at 2:00
+
+22 p.m. on July 26, 2021. Defendants must file any response to those motions by July 19, 2021,
+
+23 and the Commission must file any reply by July 22, 2021.
+
+
+
+                                                     19
+ 1        The Clerk of Court is directed to SEND an electronic copy of this order to the
+
+ 2 Commission’s attorneys at their listed email addresses.
+
+ 3                                                     ___________________________________
+                                                       U.S. District Judge Jennifer A. Dorsey
+ 4                                                     Dated: July 14, 2021
+
+ 5
+
+ 6
+
+ 7
+
+ 8
+
+ 9
+
+10
+
+11
+
+12
+
+13
+
+14
+
+15
+
+16
+
+17
+
+18
+
+19
+
+20
+
+21
+
+22
+
+23
+
+
+
+                                                  20
+

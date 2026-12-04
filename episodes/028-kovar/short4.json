@@ -1,0 +1,50 @@
+{
+ "title": "Dune Buggies and \"Supercomputers\": DOJ Data Center Photos #shorts",
+ "template": "photo-led · trailer",
+ "lines": [
+  {
+   "say": "Dune buggies at the front. A row of alleged tube supercomputers at the back. That is how the Justice Department labels one of its photos.",
+   "tone": "hype",
+   "show": "Dune buggies at the front. A row of alleged tube supercomputers at the back. That is how the Justice Department labels one of its photos.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_photob.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOJ PHOTOS",
+    "number": "12 YEARS",
+    "label": "PROFIT CONNECT|DATA CENTER"
+   }
+  },
+  {
+   "say": "The photos are from the case against Brent Koh-var of Las Vegas. His company, Profit Connect, said it ran an A-I supercomputer.",
+   "tone": "normal",
+   "show": "The photos are from the case against Brent Kovar of Las Vegas. His company, Profit Connect, said it ran an AI supercomputer.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_07.mp4",
+    "from": 6.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   }
+  },
+  {
+   "say": "A jury heard the trial evidence and convicted him on fifteen counts. The judge ordered one hundred forty-four months.",
+   "tone": "hype",
+   "show": "A jury heard the trial evidence and convicted him on 15 counts. The judge ordered 144 months.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pc_08.mp4",
+    "from": 6.0,
+    "label": "Source: U.S. Attorneys (DOJ) video · the Kovar sentence · posted Dec 1, 2026"
+   }
+  },
+  {
+   "say": "Full story on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}
