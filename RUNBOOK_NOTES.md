@@ -188,3 +188,9 @@
 - make_spec `have()` falls back to the missing names when none of a line's clips exist → dark label frames; I patched 8 dark blocks with an ffmpeg overlay (y 0–940, new label, replacement cuts of WCHS/WOWK clips) = `work/027/patch.py`.
 - Long 027 (686.8 s, 74 clip blocks, footage_share 63.5 %) FAILS qa_gate: repeat_share 35 % (max 15), top picture 13 % (max 12), 4 frozen stretches (≥2 s), frame 0 black. Cause: the case's only rich video is ONE 58-s DOJ podium shot ×12 + near-identical local-news podium shots; dHash sees them as repeats. NOT uploaded (would be held). Charged-only mid-profile case with monotone footage = poor pick; next time check footage VARIETY (distinct scenes, not minutes) before choosing.
 - Shorts s1/s2 passed qa_gate cleanly (uploaded: sworn-027-s1 → Dec 4 15:00Z, sworn-027-s2 → Dec 5 15:00Z). s3/s4 FAIL mix (voice only 11.2–11.8 dB over music, need ≥ 12) – need an audio-only remix.
+
+## 2026-12-04 (run for T = Dec 5) — episode 028 Brent Kovar BLOCKED on relays
+- Case: Brent Kovar / Profit Connect ($24M "AI supercomputer", 12 years, sentenced Nov 30). Research, long script (46 lines) + 4 Shorts, 2 independent fact-check rounds (40 fixes) all applied; evidence images + 3 thumbnails (thumbs/) done; AI plates arrived after 31 min.
+- BLOCKER: footage relay run 028a (request 07:27Z) got no clips in 3+ h; TTS relay run 028b (long + 4 Shorts) still `pending` after ~3 h. Nothing built or uploaded; no Short/long scheduled for Dec 5.
+- Next run: first check `tts_client.py status 028b` / `footage_client wait 028a` (clips may have landed under suffixed ids); if both done, build (episodes/028-kovar: make_spec.py → episode.json, apply_lex.py, make_shorts.py, thumb2.json) and upload. Do NOT edit any `say` text before the voice lands (else Kokoro fallback lines).
+- Lesson: order voice and footage FIRST (before research/fact-check) so the relay queue runs in parallel with writing.
