@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-03)
+# FIX FIRST — automatic health check of this channel (2026-12-04)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - REJECTED by the QA gate and never re-released: "Over $19M Reported Lost to Jury Duty Fraud at One ATM Firm" (short): mix: music too loud: voice only 10.2 dB over the background (need >= 12); picture: real picture fills only 41% of the 9:16 frame; the rest is blurred/flat fill or static text. Fill the frame with the picture (crop/zoom t. Fix exactly this and re-request with a new run id before making anything new.
 - REJECTED by the QA gate and never re-released: "Postal Inspectors Warn 1,300+ Alleged Money Mules" (short): mix: music too loud: voice only 11.0 dB over the background (need >= 12); picture: real picture fills only 39% of the 9:16 frame; the rest is blurred/flat fill or static text. Fill the frame with the picture (crop/zoom t. Fix exactly this and re-request with a new run id before making anything new.
@@ -207,18 +207,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 4,892,074 | 32 min | Cam Stories TV (76,600 subs, 15 mo) | Scammers Return to Dealership After Buying 2 $150K Luxury Cars With Stolen Credit Cards & Fake ID | 3T1b9oEdYNU
-- 4,004,799 | 16 min | Rameshth Neekhra  (64,900 subs, 15 mo) | Finally Karma Caught Up to Bageshwar Baba? 😨 | 01cahdNSDB0
-- 1,790,868 | 9 min | Federal Desk (8,160 subs, 1 mo) | $53M Gone From A Small Illinois Town For 22 Years As 21 Audits Found Nothing | yVzpV_7nVZo
-- 790,557 | 39 min | Shashi Core  (7,610 subs, 6 mo) | Reality of Bageshwar Dham Baba | Shocking Truth | Documentary | SGs0purLoik
-- 403,874 | 24 min | Bodycam Rico (9,800 subs, 2 mo) | 3 Scammers Cashing $30,000 Fake Check Snitch on Each other After Getting Caught Red Handed | BsR9DdSAW_E
-- 346,823 | 20 min | Bodycam Rico (9,800 subs, 2 mo) | Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce | QJEONo4G17I
-- 302,092 | 28 min | Maroon Originals (18,800 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
-- 282,632 | 86 min | Blue lucky (38,500 subs, 5 mo) | Based On A True Story | Obsessed with Fame 2026 | Drama Thriller | Full Movie | 6vxyrDtX-AQ
-- 215,406 | 20 min | Forgotten Nigeria (1,730 subs, 1 mo) | Hushpuppi: The Full Story, From the Court Record | 81BOdlcQHtg
-- 192,012 | 68 min | Twistbound Stories (6,740 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
-- 159,377 | 22 min | traced_ (726 subs, 2 mo) | How This Man Faked His Own Death to Escape a Max-Security Prison | 15Y7ETyyTIw
-- 143,970 | 37 min | Lightbox Documentaries (6,860 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
-- 122,625 | 9 min | Express Report (28,100 subs, 6 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
-- 97,447 | 130 min | All Documentaries  (26,500 subs, 10 mo) | Tenant Won't Leave After Court Order | Nightmare Tenants, Slum Landlords | mcgxG6u6iHw
-- 94,801 | 12 min | All 50 report (1,880 subs, 1 mo) | $906M Medicare Fraud Allegations Against Filipino Nurse As US Authorities Seize $35M In Assets | LBogU7T_qK0
+- 4,902,278 | 32 min | Cam Stories TV (76,600 subs, 15 mo) | Scammers Return to Dealership After Buying 2 $150K Luxury Cars With Stolen Credit Cards & Fake ID | 3T1b9oEdYNU
+- 4,008,260 | 16 min | Rameshth Neekhra  (65,000 subs, 15 mo) | Finally Karma Caught Up to Bageshwar Baba? 😨 | 01cahdNSDB0
+- 1,792,154 | 9 min | Federal Desk (8,170 subs, 1 mo) | $53M Gone From A Small Illinois Town For 22 Years As 21 Audits Found Nothing | yVzpV_7nVZo
+- 790,996 | 39 min | Shashi Core  (7,620 subs, 6 mo) | Reality of Bageshwar Dham Baba | Shocking Truth | Documentary | SGs0purLoik
+- 404,013 | 24 min | Bodycam Rico (10,000 subs, 2 mo) | 3 Scammers Cashing $30,000 Fake Check Snitch on Each other After Getting Caught Red Handed | BsR9DdSAW_E
+- 347,506 | 20 min | Bodycam Rico (10,000 subs, 2 mo) | Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce | QJEONo4G17I
+- 305,777 | 28 min | Maroon Originals (18,800 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
+- 215,610 | 20 min | Forgotten Nigeria (1,730 subs, 1 mo) | Hushpuppi: The Full Story, From the Court Record | 81BOdlcQHtg
+- 193,218 | 68 min | Twistbound Stories (6,760 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
+- 157,868 | 24 min | Forgotten Nigeria (1,730 subs, 1 mo) | Invictus Obi: The $11 Million FBI Case, and What Happened Next | 1RQuaQkm0P0
+- 144,059 | 37 min | Lightbox Documentaries (6,890 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
+- 122,694 | 9 min | Express Report (28,100 subs, 6 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
+- 94,889 | 12 min | All 50 report (1,910 subs, 1 mo) | $906M Medicare Fraud Allegations Against Filipino Nurse As US Authorities Seize $35M In Assets | LBogU7T_qK0
+- 87,761 | 22 min | AllAboutCrime (37,400 subs, 14 mo) | Church Bookkeeper Steals $440K While Pretending to Catch the Fraud | RPNVJAVHqQg
+- 52,638 | 45 min | CrimeTV (8,880 subs, 4 mo) | Two Women Take on the Romance Scammers | Love Rats 107 | e4yCVXHMj8U

@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-03
+# Ideas for today — 2026-12-04
 
-Written automatically by the analytics dashboard. Verdict: 37Ddyr3rCjs «15 Years, and the Defendant Wasn't There» набрал 412 за 3 часа (score 8.86), тогда как остальные свежие шорты — 9–65, а лонг 5H2dkkzRCW8 — 1.
+Written automatically by the analytics dashboard. Verdict: 37Ddyr3rCjs «15 Years, and the Defendant Wasn't There» набрал 466 (score 9.71) при медиане 48, а серия про jury duty и фальшивые сайты — 1–55.
 
-## 20261128-sworn-2 · P1 · short
-**135 Months: Elizabeth Holmes' Sentence in 35 Seconds**
+## 20261204-sworn-1 · P1 · short
+**10 Years for a 67-Year-Old: Inside a $4 Million Fraud Case #shorts**
 
-Why: Elizabeth Holmes в топе Wikipedia 6 дней подряд (706 510 просмотров за 7 дн.), запрос «elizabeth holmes» уже приводит зрителей.
-Evidence: https://youtu.be/efaTkaexg0U, https://youtu.be/i4Uhneso1Qw
+Why: WKRG и WEAR-TV (3 декабря): 67-летний житель Пенсаколы получил 10 лет федеральной тюрьмы по схеме на $4 млн.
+Evidence: https://youtu.be/37Ddyr3rCjs, https://youtu.be/i4Uhneso1Qw
 
-## 20261128-sworn-1 · P1 · long
-**Elizabeth Holmes: 4 Counts, 135 Months — What the Theranos Jury Saw**
+## 20261204-sworn-2 · P1 · short
+**A New Orleans Lawyer, a Fake $250K Settlement, and Then the Sentence #shorts**
 
-Why: Тот же пик интереса (706 510 за 7 дн.), конкурент Times Radio о новом фильме — 104 358.
-Evidence: https://youtu.be/efaTkaexg0U, https://youtu.be/TwKwSIpXuT8
-
-## 20261203-sworn-1 · P1 · short
-**He Got Away. She Got Prison for Helping Him Flee a Fraud Case #shorts**
-
-Why: LA Times (51 ч): бывшая партнёрша малибуского беглеца получила срок; формула поворота как в 37Ddyr3rCjs (412).
+Why: FOX 8 (3 декабря): адвокат из Нового Орлеана получил приговор по делу о фальшивом урегулировании на $250K.
 Evidence: https://youtu.be/37Ddyr3rCjs
 
-## 20261202-sworn-3 · P2 · short
-**12 Years: Profit Connect's Founder and the $24 Million Crypto Fraud**
+## 20261203-sworn-1 · P2 · short
+**He Got Away. She Got Prison for Helping Him Flee a Fraud Case #shorts**
 
-Why: FOX5 Vegas и The Block (30–46 ч): бизнесмен из Лас-Вегаса получил 12 лет по крипто-мошенничеству на $24 млн.
-Evidence: https://youtu.be/37Ddyr3rCjs, https://youtu.be/i4Uhneso1Qw
+Why: LA Times сообщала о сроке для партнёрши беглеца из Малибу; формула поворота повторяет 37Ddyr3rCjs (score 9.71).
+Evidence: https://youtu.be/37Ddyr3rCjs
 
 ## 20261202-sworn-5 · P2 · short
 **Backward Hat Capital: The $600 Million Fund — What Prosecutors Allege, Number by Number #shorts**
 
-Why: Лонг TwKwSIpXuT8 — score 11.55, «backward hat capital» в поиске, соседи YouTube разбирают то же дело.
-Evidence: https://youtu.be/TwKwSIpXuT8, https://youtu.be/ohya5jdPX_A
+Why: «backward hat capital» (8) и «backwards hat» (7) в поиске, соседи YouTube разбирают то же дело, лонг TwKwSIpXuT8 — score 11.95.
+Evidence: https://youtu.be/TwKwSIpXuT8, https://youtu.be/Z3ukfOT40_s, https://youtu.be/uRS4mh62YPQ
+
+## 20261128-sworn-1 · P3 · long
+**Elizabeth Holmes: 4 Counts, 135 Months — What the Theranos Jury Saw**
+
+Why: Лонга не было 4.6 дня, а «elizabeth holmes» и «sunny balwani interview» (5) уже ищут зрители; Times Radio о новом фильме — 105 387.
+Evidence: https://youtu.be/efaTkaexg0U, https://youtu.be/TwKwSIpXuT8
 
 ## What works on this channel now
-- 37Ddyr3rCjs — 412 за 3 ч, score 8.86: срок + неожиданный поворот.
-- i4Uhneso1Qw «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting» — 1 151, score 24.75, удержание 76.8%.
-- TwKwSIpXuT8 «Backward Hat Capital…» (лонг) — 231, score 11.55: дело, которое ищут.
+- 37Ddyr3rCjs — 466 (9.71): срок + парадокс про человека.
+- i4Uhneso1Qw «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting» — 1 151 (23.98), удержание 77%.
+- TwKwSIpXuT8 (Backward Hat, лонг) — 239 (11.95): дело, которое ищут по имени.
 
 ## What does not work
-- hU3u31p0AjM «Affidavit Details Fake Court Sites» — 9, score 0.19: документ вместо человека.
-- 5H2dkkzRCW8 «DOJ Says Georgia Inmates Ran Fake Jury Duty Scams» — 1 просмотр: безымянная массовая схема.
+- 5H2dkkzRCW8 (1, score 0.05) и hU3u31p0AjM (10, 0.21): схемы без человека и названия документов.
+- S0a1HfFs_8c (34 за 11 ч, 0.71): цитата без имени и срока стартует слабее.
 
 ## Fix
-Перевыпустить с исправленным миксом и картинкой или снять с очереди забракованные шорты про jury duty и money mules; новые безымянные схемы не брать.
+Перемикшировать задержанные шорты и лонг про jury duty или снять их; новые безымянные «предупреждения о схемах» не брать.
