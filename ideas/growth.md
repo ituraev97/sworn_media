@@ -1,7 +1,5 @@
 # FIX FIRST — automatic health check of this channel (2026-12-04)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
-- REJECTED by the QA gate and never re-released: "Over $19M Reported Lost to Jury Duty Fraud at One ATM Firm" (short): mix: music too loud: voice only 10.2 dB over the background (need >= 12); picture: real picture fills only 41% of the 9:16 frame; the rest is blurred/flat fill or static text. Fill the frame with the picture (crop/zoom t. Fix exactly this and re-request with a new run id before making anything new.
-- REJECTED by the QA gate and never re-released: "Postal Inspectors Warn 1,300+ Alleged Money Mules" (short): mix: music too loud: voice only 11.0 dB over the background (need >= 12); picture: real picture fills only 39% of the 9:16 frame; the rest is blurred/flat fill or static text. Fill the frame with the picture (crop/zoom t. Fix exactly this and re-request with a new run id before making anything new.
 - 5 of the last 9 videos failed the QA gate, most often 'mix'. Run tools/cinema/qa_gate.py locally BEFORE requesting the upload and fix until PASS.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
