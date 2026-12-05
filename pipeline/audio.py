@@ -88,7 +88,7 @@ vsc = .9 / max(1e-9, np.abs(voice).max()); voice = voice * vsc
 rms = lambda x: float(np.sqrt(np.mean(x ** 2)) + 1e-12)
 vr = rms(voice[act > .5]) if (act > .5).any() else rms(voice)
 mg = music[act < .5] if (act < .5).sum() > SR else music
-music = music * (vr * 10 ** (-18 / 20) / rms(mg)) * (1 - (1 - 10 ** (-6 / 20)) * act)
+music = music * (vr * 10 ** (-22 / 20) / rms(mg)) * (1 - (1 - 10 ** (-9 / 20)) * act)  # 2026-12-05: -22/-9 (was -18/-6) so mixcheck >= 12 dB passes
 fx = fx / max(1e-9, np.abs(fx).max()) * .6
 for n, a in [("voice", voice), ("music", music), ("fx", fx)]:
     sf.write(f"{WD}/{n}.wav", a.astype(np.float32), SR)

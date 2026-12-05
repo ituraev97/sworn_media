@@ -194,3 +194,11 @@
 - BLOCKER: footage relay run 028a (request 07:27Z) got no clips in 3+ h; TTS relay run 028b (long + 4 Shorts) still `pending` after ~3 h. Nothing built or uploaded; no Short/long scheduled for Dec 5.
 - Next run: first check `tts_client.py status 028b` / `footage_client wait 028a` (clips may have landed under suffixed ids); if both done, build (episodes/028-kovar: make_spec.py → episode.json, apply_lex.py, make_shorts.py, thumb2.json) and upload. Do NOT edit any `say` text before the voice lands (else Kokoro fallback lines).
 - Lesson: order voice and footage FIRST (before research/fact-check) so the relay queue runs in parallel with writing.
+
+## 2026-12-05 (Saturday, long 028 Kovar built and uploaded)
+- Both relays had answered by the run start: TTS `028b` ready, footage `028a` 19/20 clips (FOX5 failed). 14 clips = windows of ONE DOJ press conference → footage_share only 16.3 % (script was written as graphics + short podium cutaways; 16 clip blocks). Next time: write the script AFTER seeing which clips arrived and give footage 60 %+ of the lines.
+- qa_gate on the plain build: FAIL mix 10.6 dB + frozen stills 12× (2.5–3.1 s static doc cards). The mix gap is the voice's own pacing (voice-only stem measures the same; music already -40 dB in pauses): lowering music did nothing. pipeline/audio.py now uses -22/-9 dB (was -18/-6) but cannot fix it; needs longer pauses between lines or a quieter voice floor.
+- Fixing frozen stills with film grain works (noise=alls=1.5:allf=t+u at 1440p) BUT `deliver.py --finish` also applies a VIGNETTE, which makes all dark doc cards hash alike → variety repeat_share 12 % → 61–75 % FAIL. Use grain WITHOUT vignette (own ffmpeg command, eq+scale+unsharp+noise) → repeat 17 %.
+- NEVER start two deliver.py runs on one output: `kill` of a wrapper left the first ffmpeg running and both wrote long_final.mp4 → corrupt NAL units. Check `ps aux | grep ffmpeg` before restarting.
+- Shorts built with make.sh: S2 (footage-led) WARN only → uploaded; S1/S4 FAIL picture 0 % (doc-led hook image), S3 FAIL picture + mix 11.9 → not uploaded.
+- Title draft "Jury Said 12 Years" was wrong (judge sentenced) → "Judge Gave 12 Years".
