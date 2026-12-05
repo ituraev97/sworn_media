@@ -1,6 +1,7 @@
 # FIX FIRST — automatic health check of this channel (2026-12-05)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
-- 5 of the last 9 videos failed the QA gate, most often 'mix'. Run tools/cinema/qa_gate.py locally BEFORE requesting the upload and fix until PASS.
+- REJECTED by the QA gate and never re-released: "Brent Kovar: $24M "AI Supercomputer" FRAUD — Judge Gave 12 Years" (long): mix: music too loud: voice only 10.8 dB over the background (need >= 12). Fix exactly this and re-request with a new run id before making anything new.
+- 6 of the last 10 videos failed the QA gate, most often 'mix'. Run tools/cinema/qa_gate.py locally BEFORE requesting the upload and fix until PASS.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
 # DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
