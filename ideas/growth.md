@@ -1,7 +1,7 @@
-# FIX FIRST — automatic health check of this channel (2026-12-05)
+# FIX FIRST — automatic health check of this channel (2026-12-06)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - REJECTED by the QA gate and never re-released: "Brent Kovar: $24M "AI Supercomputer" FRAUD — Judge Gave 12 Years" (long): mix: music too loud: voice only 10.8 dB over the background (need >= 12). Fix exactly this and re-request with a new run id before making anything new.
-- 6 of the last 10 videos failed the QA gate, most often 'mix'. Run tools/cinema/qa_gate.py locally BEFORE requesting the upload and fix until PASS.
+- 6 of the last 11 videos failed the QA gate, most often 'mix'. Run tools/cinema/qa_gate.py locally BEFORE requesting the upload and fix until PASS.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 
 # DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
@@ -260,18 +260,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 4,936,393 | 32 min | Cam Stories TV (76,700 subs, 15 mo) | Scammers Return to Dealership After Buying 2 $150K Luxury Cars With Stolen Credit Cards & Fake ID | 3T1b9oEdYNU
-- 4,023,634 | 16 min | Rameshth Neekhra  (65,200 subs, 15 mo) | Finally Karma Caught Up to Bageshwar Baba? 😨 | 01cahdNSDB0
-- 1,796,685 | 9 min | Federal Desk (8,190 subs, 1 mo) | $53M Gone From A Small Illinois Town For 22 Years As 21 Audits Found Nothing | yVzpV_7nVZo
-- 793,388 | 39 min | Shashi Core  (7,650 subs, 6 mo) | Reality of Bageshwar Dham Baba | Shocking Truth | Documentary | SGs0purLoik
-- 404,582 | 24 min | Bodycam Rico (10,500 subs, 2 mo) | 3 Scammers Cashing $30,000 Fake Check Snitch on Each other After Getting Caught Red Handed | BsR9DdSAW_E
-- 348,666 | 20 min | Bodycam Rico (10,500 subs, 2 mo) | Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce | QJEONo4G17I
-- 314,139 | 28 min | Maroon Originals (19,000 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
-- 216,338 | 20 min | Forgotten Nigeria (1,740 subs, 1 mo) | Hushpuppi: The Full Story, From the Court Record | 81BOdlcQHtg
-- 197,201 | 68 min | Twistbound Stories (6,830 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
-- 188,305 | 12 min | The Dark Side OF Casino (453 subs, 2 mo) | He Could See Everyone's Cards — The Biggest Poker Cheating Scandal | Ltg0EPD8ngc
-- 157,924 | 24 min | Forgotten Nigeria (1,740 subs, 1 mo) | Invictus Obi: The $11 Million FBI Case, and What Happened Next | 1RQuaQkm0P0
-- 145,618 | 234 min | Nagorik Multimedia Group (11,900 subs, 5 mo) | ABC 20/20 New 2026 🍀🍀🍀 The Perfect Couple’s Perfect Scam 🍀🍀🍀ABC 20/20 Season 2026 Full Episode | 9DumWCahWfs
-- 144,202 | 37 min | Lightbox Documentaries (7,010 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
-- 122,842 | 9 min | Express Report (28,100 subs, 6 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
-- 101,395 | 130 min | All Documentaries  (26,600 subs, 10 mo) | Tenant Won't Leave After Court Order | Nightmare Tenants, Slum Landlords | mcgxG6u6iHw
+- 4,957,091 | 32 min | Cam Stories TV (76,800 subs, 15 mo) | Scammers Return to Dealership After Buying 2 $150K Luxury Cars With Stolen Credit Cards & Fake ID | 3T1b9oEdYNU
+- 4,039,475 | 16 min | Rameshth Neekhra  (65,400 subs, 15 mo) | Finally Karma Caught Up to Bageshwar Baba? 😨 | 01cahdNSDB0
+- 1,799,512 | 9 min | Federal Desk (8,210 subs, 1 mo) | $53M Gone From A Small Illinois Town For 22 Years As 21 Audits Found Nothing | yVzpV_7nVZo
+- 405,005 | 24 min | Bodycam Rico (10,900 subs, 2 mo) | 3 Scammers Cashing $30,000 Fake Check Snitch on Each other After Getting Caught Red Handed | BsR9DdSAW_E
+- 349,474 | 20 min | Bodycam Rico (10,900 subs, 2 mo) | Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce | QJEONo4G17I
+- 321,005 | 28 min | Maroon Originals (19,200 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
+- 220,787 | 8 min | Scam Interceptors (1,640 subs, 12 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
+- 216,854 | 20 min | Forgotten Nigeria (1,750 subs, 2 mo) | Hushpuppi: The Full Story, From the Court Record | 81BOdlcQHtg
+- 200,421 | 68 min | Twistbound Stories (6,870 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
+- 189,835 | 12 min | The Dark Side OF Casino (455 subs, 2 mo) | He Could See Everyone's Cards — The Biggest Poker Cheating Scandal | Ltg0EPD8ngc
+- 157,984 | 24 min | Forgotten Nigeria (1,750 subs, 2 mo) | Invictus Obi: The $11 Million FBI Case, and What Happened Next | 1RQuaQkm0P0
+- 147,086 | 234 min | Nagorik Multimedia Group (12,000 subs, 5 mo) | ABC 20/20 New 2026 🍀🍀🍀 The Perfect Couple’s Perfect Scam 🍀🍀🍀ABC 20/20 Season 2026 Full Episode | 9DumWCahWfs
+- 144,316 | 37 min | Lightbox Documentaries (7,140 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
+- 128,862 | 13 min | Latens (519 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
+- 122,936 | 9 min | Express Report (28,200 subs, 6 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
