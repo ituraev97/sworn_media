@@ -1,5 +1,6 @@
 # FIX FIRST — automatic health check of this channel (2026-12-06)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
+- No long video for 7 days (expected at least one every 5). Make the long video this run.
 - REJECTED by the QA gate and never re-released: "Brent Kovar: $24M "AI Supercomputer" FRAUD — Judge Gave 12 Years" (long): mix: music too loud: voice only 10.8 dB over the background (need >= 12). Fix exactly this and re-request with a new run id before making anything new.
 - 6 of the last 11 videos failed the QA gate, most often 'mix'. Run tools/cinema/qa_gate.py locally BEFORE requesting the upload and fix until PASS.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
@@ -234,6 +235,7 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - Before rendering write 5 candidate titles (known name or concrete stake in the first 45 characters, <= 60 characters, curiosity gap, facts only) and take the strongest; thumbnail = ONE subject + 2-4 huge words, readable at phone size.
 - Audio: the relay now repairs small level problems itself (music up to ~4 dB too loud, loudness, peaks) and releases the video; `autofix` in done_<RUN>.json lists what it changed. Anything else (voice, picture, repeats, Shorts layout) is still rejected - fix and re-request.
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
+- MIX CHECK FIXED (2026-12-06): `tools/cinema/mixcheck.py` used to read 10-13 dB even on a voice-only track (dense narration has no gaps long enough for its old 400 ms window), so many "music too loud: voice only 10-12 dB" rejections were false. It now measures 50 ms frames. If a video was rejected ONLY for mix at 9-12 dB, do not lengthen pauses or rebuild the mix: run the new `qa_gate.py` on the same master and, on PASS, re-request it with a new run id. Music that is really loud (voice less than ~12 dB over it) still fails.
 
 ## Last video — measured automatically (2026-12-06)
 "DOJ Says Georgia Inmates Ran Fake Jury Duty Scams, 800+ Targeted": FIX in the next episode:
