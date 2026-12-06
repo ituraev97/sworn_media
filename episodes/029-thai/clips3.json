@@ -1,0 +1,110 @@
+[
+ {
+  "name": "cnn18_ohio_a",
+  "src": "0_Ef7k8d-7E",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "cnn18_ohio_b",
+  "src": "0_Ef7k8d-7E",
+  "start": "1:30",
+  "end": "3:00"
+ },
+ {
+  "name": "cnn18_ohio_c",
+  "src": "0_Ef7k8d-7E",
+  "start": "3:00",
+  "end": "4:30"
+ },
+ {
+  "name": "news5_ohio_a",
+  "src": "y4F0GX_ECzI",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "news5_ohio_b",
+  "src": "y4F0GX_ECzI",
+  "start": "1:30",
+  "end": "2:52"
+ },
+ {
+  "name": "newsnation_a",
+  "src": "d1gDEPwTo5M",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "newsnation_b",
+  "src": "d1gDEPwTo5M",
+  "start": "1:30",
+  "end": "3:00"
+ },
+ {
+  "name": "newsnation_c",
+  "src": "d1gDEPwTo5M",
+  "start": "3:00",
+  "end": "4:30"
+ },
+ {
+  "name": "foxclips_auditor_a",
+  "src": "chcf9UPEdI8",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "foxclips_auditor_b",
+  "src": "chcf9UPEdI8",
+  "start": "1:30",
+  "end": "3:00"
+ },
+ {
+  "name": "foxclips_auditor_c",
+  "src": "chcf9UPEdI8",
+  "start": "3:00",
+  "end": "4:30"
+ },
+ {
+  "name": "wham_ohio",
+  "src": "FdUvc4Gxyys",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "mo_list_a",
+  "src": "tS6SzHDpVqw",
+  "start": "0:00",
+  "end": "1:30"
+ },
+ {
+  "name": "mo_list_b",
+  "src": "tS6SzHDpVqw",
+  "start": "2:00",
+  "end": "3:30"
+ },
+ {
+  "name": "mo_list_c",
+  "src": "tS6SzHDpVqw",
+  "start": "4:00",
+  "end": "5:30"
+ },
+ {
+  "name": "foxnews_manhunt_d",
+  "src": "_D9-hN_oZug",
+  "start": "1:30",
+  "end": "2:30"
+ },
+ {
+  "name": "foxnews_manhunt_e",
+  "src": "_D9-hN_oZug",
+  "start": "4:00",
+  "end": "5:00"
+ },
+ {
+  "name": "foxnews_manhunt_f",
+  "src": "_D9-hN_oZug",
+  "start": "6:30",
+  "end": "7:30"
+ }
+]

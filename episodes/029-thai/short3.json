@@ -3,7 +3,7 @@
  "template": "footage-led · FBI and news",
  "lines": [
   {
-   "say": "A reward of up to one hundred fifty thousand dollars. That is what the F-B-I offered for Emylee Thai.",
+   "say": "A reward of up to one hundred fifty thousand dollars. That is what the F-B-I offered for Em-uh-lee Tie.",
    "tone": "hype",
    "show": "A reward of up to $150,000. That is what the FBI offered for Emylee Thai.",
    "scene": {
@@ -28,7 +28,7 @@
    }
   },
   {
-   "say": "On September fourteenth, the F-B-I Director announced she had been arrested in Vietnam.",
+   "say": "On September fourteenth, the F-B-I Director announced she had been arrested in Vee-et-nahm.",
    "tone": "normal",
    "show": "On September 14, the FBI Director announced she had been arrested in Vietnam.",
    "scene": {

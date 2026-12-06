@@ -77,7 +77,7 @@
    },
    "cuts": [
     {
-     "at": 0.55,
+     "at": 0.38,
      "scene": {
       "type": "clip",
       "file": "footage/khou_dec4.mp4",
@@ -86,7 +86,7 @@
      }
     },
     {
-     "at": 0.775,
+     "at": 0.69,
      "scene": {
       "type": "clip",
       "file": "footage/vn_baosuckhoe_b.mp4",
@@ -140,7 +140,7 @@
    },
    "cuts": [
     {
-     "at": 0.55,
+     "at": 0.38,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun25_a.mp4",
@@ -149,16 +149,7 @@
      }
     },
     {
-     "at": 0.7,
-     "scene": {
-      "type": "clip",
-      "file": "footage/khou_jun25_b.mp4",
-      "from": 0.0,
-      "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
-     }
-    },
-    {
-     "at": 0.85,
+     "at": 0.69,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun23.mp4",
@@ -191,7 +182,7 @@
    },
    "cuts": [
     {
-     "at": 0.55,
+     "at": 0.38,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun24_reward.mp4",
@@ -200,7 +191,7 @@
      }
     },
     {
-     "at": 0.7,
+     "at": 0.587,
      "scene": {
       "type": "clip",
       "file": "footage/kvue_reward_a.mp4",
@@ -209,7 +200,7 @@
      }
     },
     {
-     "at": 0.85,
+     "at": 0.793,
      "scene": {
       "type": "clip",
       "file": "footage/kvue_reward_b.mp4",
@@ -242,21 +233,21 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_launch.mp4",
+      "file": "footage/abc_takedown_a.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel launches the Most Wanted Fraudsters list · posted Jun 4, 2026"
+      "label": "ILLUSTRATIVE · ABC News: DOJ health care fraud takedown (other cases) · posted Jun 24, 2026"
      }
     },
     {
-     "at": 0.8,
+     "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_first_arrest_a.mp4",
+      "file": "footage/foxnews_manhunt_a.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     }
    ]
@@ -284,20 +275,11 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun25_a.mp4",
-      "from": 11.49,
-      "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
-     }
-    },
-    {
-     "at": 0.8,
-     "scene": {
-      "type": "clip",
-      "file": "footage/khou_jun25_b.mp4",
-      "from": 3.92,
+      "from": 14.51,
       "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
      }
     }
@@ -337,20 +319,20 @@
    },
    "cuts": [
     {
-     "at": 0.7,
+     "at": 0.45,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun23.mp4",
-      "from": 3.92,
+      "from": 6.94,
       "label": "Source: KHOU 11 Houston · video posted Jun 23, 2026"
      }
     },
     {
-     "at": 0.85,
+     "at": 0.725,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun24_reward.mp4",
-      "from": 3.6,
+      "from": 4.34,
       "label": "Source: KHOU 11 Houston · video posted Jun 24, 2026"
      }
     }
@@ -379,20 +361,11 @@
    },
    "cuts": [
     {
-     "at": 0.6,
-     "scene": {
-      "type": "clip",
-      "file": "footage/khou_jun25_b.mp4",
-      "from": 8.4,
-      "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
-     }
-    },
-    {
-     "at": 0.8,
+     "at": 0.4,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun23.mp4",
-      "from": 7.91,
+      "from": 13.32,
       "label": "Source: KHOU 11 Houston · video posted Jun 23, 2026"
      }
     }
@@ -421,21 +394,21 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_first_arrest_b.mp4",
+      "file": "footage/fbi_8billion.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
+      "label": "ILLUSTRATIVE · FBI video: scam-center crackdown (other cases) · posted Jun 4, 2026"
      }
     },
     {
-     "at": 0.8,
+     "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_four_captured.mp4",
+      "file": "footage/foxnews_manhunt_b.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel on four captured fugitives (other cases) · posted Aug 18, 2026"
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     }
    ]
@@ -473,20 +446,11 @@
    },
    "cuts": [
     {
-     "at": 0.55,
+     "at": 0.38,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun25_a.mp4",
-      "from": 15.97,
-      "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
-     }
-    },
-    {
-     "at": 0.775,
-     "scene": {
-      "type": "clip",
-      "file": "footage/khou_jun25_b.mp4",
-      "from": 12.48,
+      "from": 25.72,
       "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
      }
     }
@@ -515,21 +479,21 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_four_captured.mp4",
-      "from": 5.49,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel on four captured fugitives (other cases) · posted Aug 18, 2026"
+      "file": "footage/foxnews_manhunt_b.mp4",
+      "from": 7.69,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     },
     {
-     "at": 0.8,
+     "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/fox9_patel_a.mp4",
+      "file": "footage/fbi_launch.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FOX 9 Minneapolis-St. Paul: Patel adds new names to the list · posted Jun 23, 2026"
+      "label": "ILLUSTRATIVE · FBI video: Director Patel launches the Most Wanted Fraudsters list · posted Jun 4, 2026"
      }
     }
    ]
@@ -557,20 +521,20 @@
    },
    "cuts": [
     {
-     "at": 0.5,
+     "at": 0.38,
      "scene": {
       "type": "clip",
       "file": "footage/kvue_reward_a.mp4",
-      "from": 11.17,
+      "from": 11.91,
       "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
      }
     },
     {
-     "at": 0.75,
+     "at": 0.69,
      "scene": {
       "type": "clip",
       "file": "footage/kvue_reward_b.mp4",
-      "from": 3.6,
+      "from": 4.34,
       "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
      }
     }
@@ -599,21 +563,21 @@
    },
    "cuts": [
     {
-     "at": 0.55,
+     "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/fox9_patel_b.mp4",
+      "file": "footage/abc_takedown_b.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FOX 9 Minneapolis-St. Paul: Patel adds new names to the list · posted Jun 23, 2026"
+      "label": "ILLUSTRATIVE · ABC News: DOJ health care fraud takedown (other cases) · posted Jun 24, 2026"
      }
     },
     {
-     "at": 0.775,
+     "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/fox9_patel_c.mp4",
+      "file": "footage/fbi_scamcenters.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FOX 9 Minneapolis-St. Paul: Patel adds new names to the list · posted Jun 23, 2026"
+      "label": "ILLUSTRATIVE · FBI video: Director Patel on overseas scam centers (other cases) · posted Jun 6, 2026"
      }
     }
    ]
@@ -641,21 +605,21 @@
    },
    "cuts": [
     {
-     "at": 0.55,
+     "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/kmbc_patel_a.mp4",
+      "file": "footage/foxnews_manhunt_c.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · KMBC 9: FBI Director Patel on the list · posted Sep 14, 2026"
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     },
     {
-     "at": 0.775,
+     "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/kmbc_patel_b.mp4",
+      "file": "footage/fbi_first_arrest_a.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · KMBC 9: FBI Director Patel on the list · posted Sep 14, 2026"
+      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
      }
     }
    ]
@@ -683,21 +647,21 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/fox9_patel_c.mp4",
-      "from": 7.54,
-      "label": "ILLUSTRATIVE · FOX 9 Minneapolis-St. Paul: Patel adds new names to the list · posted Jun 23, 2026"
+      "file": "footage/fbi_scamcenters.mp4",
+      "from": 9.97,
+      "label": "ILLUSTRATIVE · FBI video: Director Patel on overseas scam centers (other cases) · posted Jun 6, 2026"
      }
     },
     {
-     "at": 0.8,
+     "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/kmbc_patel_a.mp4",
-      "from": 4.89,
-      "label": "ILLUSTRATIVE · KMBC 9: FBI Director Patel on the list · posted Sep 14, 2026"
+      "file": "footage/foxnews_manhunt_c.mp4",
+      "from": 6.33,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     }
    ]
@@ -725,21 +689,21 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/cspan_patel_adds.mp4",
+      "file": "footage/fbi_first_arrest_b.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · C-SPAN: FBI Director adds three names to the list (other cases) · posted Aug 5, 2026"
+      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
      }
     },
     {
-     "at": 0.8,
+     "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/krcr_patel.mp4",
+      "file": "footage/fbi_four_captured.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · KRCR News Channel 7: Patel on the list · posted Jun 24, 2026"
+      "label": "ILLUSTRATIVE · FBI video: Director Patel on four captured fugitives (other cases) · posted Aug 18, 2026"
      }
     }
    ]
@@ -760,26 +724,17 @@
    "show": "An FBI agent swore out that affidavit, filed June 4, 2022, to support a criminal complaint and arrest warrant. The Justice Department dates her initial arrest to June 2022. An indictment followed on July 11, the FBI says. Thai was released on bail, with conditions.",
    "scene": {
     "type": "clip",
-    "file": "footage/khou_jun25_b.mp4",
-    "from": 18.52,
-    "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
+    "file": "footage/kvue_reward_b.mp4",
+    "from": 10.3,
+    "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
    },
    "cuts": [
     {
-     "at": 0.333,
-     "scene": {
-      "type": "clip",
-      "file": "footage/kvue_reward_b.mp4",
-      "from": 8.62,
-      "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
-     }
-    },
-    {
-     "at": 0.667,
+     "at": 0.5,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun23.mp4",
-      "from": 11.99,
+      "from": 0.0,
       "label": "Source: KHOU 11 Houston · video posted Jun 23, 2026"
      }
     }
@@ -808,7 +763,7 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
       "file": "footage/senate_schmitt_a.mp4",
@@ -817,7 +772,7 @@
      }
     },
     {
-     "at": 0.8,
+     "at": 0.7,
      "scene": {
       "type": "clip",
       "file": "footage/senate_schmitt_b.mp4",
@@ -850,21 +805,21 @@
    },
    "cuts": [
     {
-     "at": 0.55,
+     "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/cspan_patel_adds.mp4",
-      "from": 5.41,
-      "label": "ILLUSTRATIVE · C-SPAN: FBI Director adds three names to the list (other cases) · posted Aug 5, 2026"
+      "file": "footage/fbi_first_arrest_b.mp4",
+      "from": 7.57,
+      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
      }
     },
     {
-     "at": 0.775,
+     "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/krcr_patel.mp4",
-      "from": 5.41,
-      "label": "ILLUSTRATIVE · KRCR News Channel 7: Patel on the list · posted Jun 24, 2026"
+      "file": "footage/fbi_four_captured.mp4",
+      "from": 7.57,
+      "label": "ILLUSTRATIVE · FBI video: Director Patel on four captured fugitives (other cases) · posted Aug 18, 2026"
      }
     }
    ]
@@ -892,7 +847,7 @@
    },
    "cuts": [
     {
-     "at": 0.5,
+     "at": 0.38,
      "scene": {
       "type": "clip",
       "file": "footage/vn_baosuckhoe_a.mp4",
@@ -901,11 +856,11 @@
      }
     },
     {
-     "at": 0.75,
+     "at": 0.69,
      "scene": {
       "type": "clip",
       "file": "footage/vn_baosuckhoe_b.mp4",
-      "from": 3.6,
+      "from": 4.5,
       "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
      }
     }
@@ -928,7 +883,7 @@
    "scene": {
     "type": "clip",
     "file": "footage/khou_jun25_a.mp4",
-    "from": 22.01,
+    "from": 40.44,
     "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
    },
    "cuts": [
@@ -936,9 +891,9 @@
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/khou_jun25_b.mp4",
-      "from": 25.76,
-      "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
+      "file": "footage/lvrj_hangars.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · Las Vegas Review-Journal: private jet hangars at Las Vegas airport · posted Nov 9, 2026"
      }
     },
     {
@@ -946,7 +901,7 @@
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun23.mp4",
-      "from": 19.23,
+      "from": 10.32,
       "label": "Source: KHOU 11 Houston · video posted Jun 23, 2026"
      }
     }
@@ -975,20 +930,20 @@
    },
    "cuts": [
     {
-     "at": 0.55,
+     "at": 0.38,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun24_reward.mp4",
-      "from": 7.58,
+      "from": 10.73,
       "label": "Source: KHOU 11 Houston · video posted Jun 24, 2026"
      }
     },
     {
-     "at": 0.775,
+     "at": 0.69,
      "scene": {
       "type": "clip",
       "file": "footage/kvue_reward_b.mp4",
-      "from": 15.87,
+      "from": 20.62,
       "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
      }
     }
@@ -1036,7 +991,7 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
       "file": "footage/vn_baosuckhoe_c.mp4",
@@ -1045,12 +1000,12 @@
      }
     },
     {
-     "at": 0.8,
+     "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/vn_tapnews.mp4",
+      "file": "footage/vn_baosuckhoe_d.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · TAP News (Vietnam) · video posted Sep 16, 2026"
+      "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
      }
     }
    ]
@@ -1072,7 +1027,7 @@
    "scene": {
     "type": "clip",
     "file": "footage/fbi_launch.mp4",
-    "from": 4.47,
+    "from": 6.28,
     "label": "ILLUSTRATIVE · FBI video: Director Patel launches the Most Wanted Fraudsters list · posted Jun 4, 2026"
    },
    "cuts": [
@@ -1110,30 +1065,21 @@
    },
    "cuts": [
     {
-     "at": 0.5,
+     "at": 0.38,
      "scene": {
       "type": "clip",
       "file": "footage/khou_jun24_reward.mp4",
-      "from": 11.33,
+      "from": 15.47,
       "label": "Source: KHOU 11 Houston · video posted Jun 24, 2026"
      }
     },
     {
-     "at": 0.667,
+     "at": 0.69,
      "scene": {
       "type": "clip",
       "file": "footage/kvue_reward_a.mp4",
-      "from": 16.19,
+      "from": 17.88,
       "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
-     }
-    },
-    {
-     "at": 0.833,
-     "scene": {
-      "type": "clip",
-      "file": "footage/fox9_patel_a.mp4",
-      "from": 4.55,
-      "label": "ILLUSTRATIVE · FOX 9 Minneapolis-St. Paul: Patel adds new names to the list · posted Jun 23, 2026"
      }
     }
    ]
@@ -1167,7 +1113,7 @@
    "scene": {
     "type": "clip",
     "file": "footage/senate_schmitt_a.mp4",
-    "from": 3.85,
+    "from": 5.22,
     "label": "ILLUSTRATIVE · Congress Clips: Sen. Schmitt questions Director Patel · posted Sep 21, 2026"
    }
   },
@@ -1188,7 +1134,7 @@
    "scene": {
     "type": "clip",
     "file": "footage/khou_dec4.mp4",
-    "from": 11.89,
+    "from": 12.79,
     "label": "Source: KHOU 11 Houston · video posted Dec 4, 2026"
    },
    "cuts": [
@@ -1197,7 +1143,7 @@
      "scene": {
       "type": "clip",
       "file": "footage/vn_baosuckhoe_a.mp4",
-      "from": 14.68,
+      "from": 15.95,
       "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
      }
     }
@@ -1226,21 +1172,21 @@
    },
    "cuts": [
     {
-     "at": 0.55,
+     "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/vn_tapnews.mp4",
-      "from": 4.16,
-      "label": "ILLUSTRATIVE · TAP News (Vietnam) · video posted Sep 16, 2026"
+      "file": "footage/vn_baosuckhoe_d.mp4",
+      "from": 5.69,
+      "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
      }
     },
     {
-     "at": 0.775,
+     "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/vn_dannguyen.mp4",
-      "from": 8.29,
-      "label": "ILLUSTRATIVE · Đan Nguyên (Vietnamese video) · posted Dec 5, 2026"
+      "file": "footage/vn_tapnews.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · TAP News (Vietnam) · video posted Sep 16, 2026"
      }
     }
    ]
@@ -1268,21 +1214,21 @@
    },
    "cuts": [
     {
-     "at": 0.55,
+     "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/krcr_patel.mp4",
-      "from": 10.4,
-      "label": "ILLUSTRATIVE · KRCR News Channel 7: Patel on the list · posted Jun 24, 2026"
+      "file": "footage/fbi_four_captured.mp4",
+      "from": 14.02,
+      "label": "ILLUSTRATIVE · FBI video: Director Patel on four captured fugitives (other cases) · posted Aug 18, 2026"
      }
     },
     {
-     "at": 0.775,
+     "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/foxbiz_fraud_watch_a.mp4",
-      "from": 7.96,
-      "label": "ILLUSTRATIVE · Fox Business: the list debuts · posted Jun 5, 2026"
+      "file": "footage/kmbc_patel_a.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · KMBC 9: FBI Director Patel on the list · posted Sep 14, 2026"
      }
     }
    ]
@@ -1301,21 +1247,21 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_launch.mp4",
-      "from": 12.44,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel launches the Most Wanted Fraudsters list · posted Jun 4, 2026"
+      "file": "footage/abc_takedown_a.mp4",
+      "from": 6.16,
+      "label": "ILLUSTRATIVE · ABC News: DOJ health care fraud takedown (other cases) · posted Jun 24, 2026"
      }
     },
     {
-     "at": 0.8,
+     "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_first_arrest_a.mp4",
-      "from": 4.47,
-      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
+      "file": "footage/foxnews_manhunt_a.mp4",
+      "from": 6.16,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     }
    ]
@@ -1334,21 +1280,21 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_four_captured.mp4",
-      "from": 10.04,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel on four captured fugitives (other cases) · posted Aug 18, 2026"
+      "file": "footage/foxnews_manhunt_b.mp4",
+      "from": 13.96,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     },
     {
-     "at": 0.8,
+     "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/fox9_patel_a.mp4",
-      "from": 8.15,
-      "label": "ILLUSTRATIVE · FOX 9 Minneapolis-St. Paul: Patel adds new names to the list · posted Jun 23, 2026"
+      "file": "footage/fbi_launch.mp4",
+      "from": 14.24,
+      "label": "ILLUSTRATIVE · FBI video: Director Patel launches the Most Wanted Fraudsters list · posted Jun 4, 2026"
      }
     }
    ]
@@ -1366,20 +1312,20 @@
    },
    "cuts": [
     {
-     "at": 0.6,
+     "at": 0.4,
      "scene": {
       "type": "clip",
       "file": "footage/senate_schmitt_a.mp4",
-      "from": 11.61,
+      "from": 12.98,
       "label": "ILLUSTRATIVE · Congress Clips: Sen. Schmitt questions Director Patel · posted Sep 21, 2026"
      }
     },
     {
-     "at": 0.8,
+     "at": 0.7,
      "scene": {
       "type": "clip",
       "file": "footage/senate_schmitt_b.mp4",
-      "from": 3.85,
+      "from": 5.22,
       "label": "ILLUSTRATIVE · Congress Clips: Sen. Schmitt questions Director Patel · posted Sep 21, 2026"
      }
     }
@@ -1405,7 +1351,7 @@
    "scene": {
     "type": "clip",
     "file": "footage/khou_dec4.mp4",
-    "from": 21.42,
+    "from": 22.32,
     "label": "Source: KHOU 11 Houston · video posted Dec 4, 2026"
    },
    "cuts": [

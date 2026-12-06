@@ -17,14 +17,15 @@
    }
   },
   {
-   "say": "The Justice Department alleges Emylee Thai fled on a private plane to Vietnam, using a false identity.",
+   "say": "The Justice Department alleges Em-uh-lee Tie fled on a private plane to Vee-et-nahm, using a false identity.",
    "tone": "normal",
    "scene": {
     "type": "clip",
     "file": "footage/khou_jun25_a.mp4",
     "from": 4.0,
     "label": "Source: KHOU 11 Houston · video posted Jun 2026"
-   }
+   },
+   "show": "The Justice Department alleges Emylee Thai fled on a private plane to Vietnam, using a false identity."
   },
   {
    "say": "The F-B-I put her on its Most Wanted Fraudsters list, with a reward of up to one hundred fifty thousand dollars.",
