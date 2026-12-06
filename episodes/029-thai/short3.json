@@ -1,0 +1,61 @@
+{
+ "title": "FBI Offered $150K for Emylee Thai: Charged, Not Convicted #shorts",
+ "template": "footage-led · FBI and news",
+ "lines": [
+  {
+   "say": "A reward of up to one hundred fifty thousand dollars. That is what the F-B-I offered for Em-uh-lee Tie.",
+   "tone": "hype",
+   "show": "A reward of up to $150,000. That is what the FBI offered for Emylee Thai.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_photo.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "FBI REWARD",
+    "number": "$150,000",
+    "label": "MOST WANTED FRAUDSTER|CHARGED, NOT CONVICTED"
+   }
+  },
+  {
+   "say": "She is accused of a one hundred forty-two million dollar Medicare billing scheme, through a Houston lab.",
+   "tone": "normal",
+   "show": "She is accused of a $142 million Medicare billing scheme, through a Houston lab.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/kvue_reward_b.mp4",
+    "from": 4.0,
+    "label": "Source: KVUE Austin · video posted Jun 2026"
+   }
+  },
+  {
+   "say": "On September fourteenth, the F-B-I Director announced she had been arrested in Vee-et-nahm.",
+   "tone": "normal",
+   "show": "On September 14, the FBI Director announced she had been arrested in Vietnam.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fbi_sixth_a.mp4",
+    "from": 5.0,
+    "label": "Source: FBI (official video) · Director announces capture of Emylee Thai in Vietnam · posted Sep 14, 2026"
+   }
+  },
+  {
+   "say": "She was returned to Houston on December fourth. The Justice Department says she remains detained.",
+   "tone": "hype",
+   "show": "She was returned to Houston on December 4. The Justice Department says she remains detained.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/vn_baosuckhoe_a.mp4",
+    "from": 6.0,
+    "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
+   }
+  },
+  {
+   "say": "Does a reward list like this deter fugitives?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

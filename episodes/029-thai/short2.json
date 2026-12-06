@@ -1,0 +1,60 @@
+{
+ "title": "Affidavit Quotes Emylee Thai Text: \"Get Them Competing\" #shorts",
+ "template": "document-led · FBI affidavit",
+ "lines": [
+  {
+   "say": "Haha, get them competing with each other. That is a text message an F-B-I affidavit attributes to Em-uh-lee Tie, in a September twenty twenty exchange with a marketer.",
+   "tone": "hype",
+   "show": "\"Haha, get them competing w[ith] each other.\" A text message an FBI affidavit attributes to Emylee Thai, in a September 2020 exchange with a marketer.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_haha.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "FBI AFFIDAVIT · 2022",
+    "number": "“GET THEM COMPETING”",
+    "label": "TEXT QUOTED BY AN FBI AGENT|ALLEGATION, NOT A FINDING"
+   }
+  },
+  {
+   "say": "The affidavit says marketers were paid for sending genetic-test samples to her Houston lab.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/khou_jun25_b.mp4",
+    "from": 6.0,
+    "label": "Source: KHOU 11 Houston · video posted Jun 2026"
+   }
+  },
+  {
+   "say": "It says another text from her read, bonus at one thousand, then five thousand.",
+   "tone": "normal",
+   "show": "It says another text from her read, bonus at 1,000, then 5,000.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/khou_jun25_b.mp4",
+    "from": 5.0,
+    "label": "Source: KHOU 11 Houston · video posted Jun 2026"
+   }
+  },
+  {
+   "say": "Prosecutors allege about one hundred forty-two million dollars in claims. She is charged, not convicted.",
+   "tone": "hype",
+   "show": "Prosecutors allege about $142 million in claims. She is charged, not convicted.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/khou_jun23.mp4",
+    "from": 3.0,
+    "label": "Source: KHOU 11 Houston · video posted Jun 2026"
+   }
+  },
+  {
+   "say": "What do you make of the affidavit's account?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

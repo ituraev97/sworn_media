@@ -1,0 +1,61 @@
+{
+ "title": "Emylee Thai, Charged in $142M Case, Back in Houston #shorts",
+ "template": "number reveal (DOJ photo hook, footage-led)",
+ "lines": [
+  {
+   "say": "One hundred forty-two million dollars billed to Medicare, prosecutors say. And the woman charged allegedly cut off her ankle monitor.",
+   "tone": "hype",
+   "show": "$142 million billed to Medicare, prosecutors say. And the woman charged allegedly cut off her ankle monitor.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_photo.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "ON THE FBI'S MOST WANTED FRAUDSTERS LIST",
+    "number": "$142M",
+    "label": "EMYLEE THAI|CHARGED, NOT CONVICTED"
+   }
+  },
+  {
+   "say": "The Justice Department alleges Em-uh-lee Tie fled on a private plane to Vee-et-nahm, using a false identity.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/khou_jun25_a.mp4",
+    "from": 4.0,
+    "label": "Source: KHOU 11 Houston · video posted Jun 2026"
+   },
+   "show": "The Justice Department alleges Emylee Thai fled on a private plane to Vietnam, using a false identity."
+  },
+  {
+   "say": "The F-B-I put her on its Most Wanted Fraudsters list, with a reward of up to one hundred fifty thousand dollars.",
+   "tone": "normal",
+   "show": "The FBI put her on its Most Wanted Fraudsters list, with a reward of up to $150,000.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/kvue_reward_a.mp4",
+    "from": 3.0,
+    "label": "Source: KVUE Austin · video posted Jun 2026"
+   }
+  },
+  {
+   "say": "On December fourth, she was returned to Houston. She is charged, not convicted.",
+   "tone": "hype",
+   "show": "On December 4, she was returned to Houston. She is charged, not convicted.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/khou_dec4.mp4",
+    "from": 3.0,
+    "label": "Source: KHOU 11 Houston · video posted Dec 4, 2026"
+   }
+  },
+  {
+   "say": "Should people accused of fraud wear GPS monitors?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}
