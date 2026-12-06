@@ -3,7 +3,7 @@
  "template": "document-led · trailer",
  "lines": [
   {
-   "say": "Had even shipped her dogs to Vee-et-nahm. That is what an employee told F-B-I agents in May twenty twenty-two, an affidavit says.",
+   "say": "Had even shipped her dogs to Vietnam. That is what an employee told F-B-I agents in May twenty twenty-two, an affidavit says.",
    "tone": "hype",
    "show": "Had even shipped her dogs to Vietnam. That is what an employee told FBI agents in May 2022, an affidavit says.",
    "scene": {
@@ -17,18 +17,17 @@
    }
   },
   {
-   "say": "The affidavit says the employee described Em-uh-lee Tie trying to open a new lab there.",
+   "say": "The affidavit says the employee described Emylee Thai trying to open a new lab there.",
    "tone": "normal",
    "scene": {
     "type": "clip",
     "file": "footage/khou_jun25_a.mp4",
     "from": 8.0,
     "label": "Source: KHOU 11 Houston · video posted Jun 2026"
-   },
-   "show": "The affidavit says the employee described Emylee Thai trying to open a new lab there."
+   }
   },
   {
-   "say": "About seven months after that interview, the F-B-I says, her location monitor was removed, on December eighth, twenty twenty-two. The Justice Department alleges she cut it off and fled to Vee-et-nahm.",
+   "say": "About seven months after that interview, the F-B-I says, her location monitor was removed, on December eighth, twenty twenty-two. The Justice Department alleges she cut it off and fled to Vietnam.",
    "tone": "hype",
    "show": "About seven months after that interview, the FBI says, her location monitor was removed, on December 8, 2022. The Justice Department alleges she cut it off and fled to Vietnam.",
    "scene": {

@@ -1,0 +1,51 @@
+{
+ "A": {
+  "left": {
+   "img": "img/t_A.jpg",
+   "cover": true,
+   "pos": "50% 30%",
+   "vignette": false
+  },
+  "right": {
+   "q": [
+    "$142M",
+    "CHARGED"
+   ]
+  },
+  "split": 0.5,
+  "tag": "FBI MOST WANTED FRAUDSTER"
+ },
+ "B": {
+  "left": {
+   "q": [
+    "ON THE RUN",
+    "SINCE 2022"
+   ]
+  },
+  "right": {
+   "img": "img/t_A.jpg",
+   "cover": true,
+   "pos": "50% 30%",
+   "vignette": false
+  },
+  "split": 0.5,
+  "tag": "THE FBI SAYS"
+ },
+ "C": {
+  "left": {
+   "img": "img/t_A.jpg",
+   "cover": true,
+   "pos": "50% 30%",
+   "vignette": false
+  },
+  "right": {
+   "q": [
+    "ALLEGEDLY",
+    "CUT OFF HER",
+    "ANKLE MONITOR"
+   ]
+  },
+  "split": 0.5,
+  "tag": "FEDS ALLEGE \u00b7 CHARGED"
+ }
+}

@@ -37,8 +37,8 @@ shorts = [
  {"title": "Affidavit Quotes Emylee Thai Text: \"Get Them Competing\" #shorts", "template": "document-led · FBI affidavit",
   "lines": [
    L("Haha, get them competing with each other. That is a text message an F-B-I affidavit attributes to Emylee Thai, in a September twenty twenty exchange with a marketer.", hook("h_haha", tag="FBI AFFIDAVIT · 2022", number="“GET THEM COMPETING”", label="TEXT QUOTED BY AN FBI AGENT|ALLEGATION, NOT A FINDING"), show="\"Haha, get them competing w[ith] each other.\" A text message an FBI affidavit attributes to Emylee Thai, in a September 2020 exchange with a marketer.", tone="hype"),
-   L("The affidavit says marketers were paid for sending genetic-test samples to her Houston lab.", clip("khou_jun25_b", 6.0, KH)),
-   L("It says another text from her read, bonus at one thousand, then five thousand.", clip("khou_jun25_b", 5.0, KH), show="It says another text from her read, bonus at 1,000, then 5,000."),
+   L("The affidavit says marketers were paid for sending genetic-test samples to her Houston lab.", clip("khou_jun25_a", 30.0, KH)),
+   L("It says another text from her read, bonus at one thousand, then five thousand.", clip("khou_jun25_a", 45.0, KH), show="It says another text from her read, bonus at 1,000, then 5,000."),
    L("Prosecutors allege about one hundred forty-two million dollars in claims. She is charged, not convicted.", clip("khou_jun23", 3.0, KH), show="Prosecutors allege about $142 million in claims. She is charged, not convicted.", tone="hype"),
    L("What do you make of the affidavit's account?", END),
   ]},

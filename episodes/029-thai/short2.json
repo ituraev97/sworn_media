@@ -3,7 +3,7 @@
  "template": "document-led · FBI affidavit",
  "lines": [
   {
-   "say": "Haha, get them competing with each other. That is a text message an F-B-I affidavit attributes to Em-uh-lee Tie, in a September twenty twenty exchange with a marketer.",
+   "say": "Haha, get them competing with each other. That is a text message an F-B-I affidavit attributes to Emylee Thai, in a September twenty twenty exchange with a marketer.",
    "tone": "hype",
    "show": "\"Haha, get them competing w[ith] each other.\" A text message an FBI affidavit attributes to Emylee Thai, in a September 2020 exchange with a marketer.",
    "scene": {
@@ -21,8 +21,8 @@
    "tone": "normal",
    "scene": {
     "type": "clip",
-    "file": "footage/khou_jun25_b.mp4",
-    "from": 6.0,
+    "file": "footage/khou_jun25_a.mp4",
+    "from": 30.0,
     "label": "Source: KHOU 11 Houston · video posted Jun 2026"
    }
   },
@@ -32,8 +32,8 @@
    "show": "It says another text from her read, bonus at 1,000, then 5,000.",
    "scene": {
     "type": "clip",
-    "file": "footage/khou_jun25_b.mp4",
-    "from": 5.0,
+    "file": "footage/khou_jun25_a.mp4",
+    "from": 45.0,
     "label": "Source: KHOU 11 Houston · video posted Jun 2026"
    }
   },
