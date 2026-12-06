@@ -47,5 +47,55 @@
   },
   "split": 0.5,
   "tag": "FEDS ALLEGE \u00b7 CHARGED"
+ },
+ "D": {
+  "left": {
+   "img": "img/t_D.jpg",
+   "cover": true,
+   "pos": "50% 20%",
+   "vignette": false
+  },
+  "right": {
+   "q": [
+    "$142M",
+    "MEDICARE",
+    "FUGITIVE"
+   ]
+  },
+  "split": 0.5,
+  "tag": "FBI MOST WANTED FRAUDSTER"
+ },
+ "E": {
+  "left": {
+   "img": "img/t_D.jpg",
+   "cover": true,
+   "pos": "50% 20%",
+   "vignette": false
+  },
+  "right": {
+   "q": [
+    "FLED TO",
+    "VIETNAM"
+   ]
+  },
+  "split": 0.5,
+  "tag": "FEDS SAY \u00b7 CHARGED"
+ },
+ "F": {
+  "left": {
+   "img": "img/t_D.jpg",
+   "cover": true,
+   "pos": "50% 20%",
+   "vignette": false
+  },
+  "right": {
+   "q": [
+    "$142M",
+    "FLED TO",
+    "VIETNAM"
+   ]
+  },
+  "split": 0.5,
+  "tag": "FEDS SAY \u00b7 CHARGED"
  }
 }

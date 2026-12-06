@@ -4,6 +4,7 @@
   {
    "say": "December fourth, twenty twenty-six. A woman the F-B-I has called one of its Most Wanted Fraudsters arrives in Houston. The F-B-I says that since a December twenty twenty-two warrant, she was a fugitive. The Justice Department alleges she cut off her ankle monitor, boarded a private plane, and flew to Vee-et-nahm on a false identity.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "December 4, 2026. A woman the FBI has called one of its Most Wanted Fraudsters arrives in Houston. The FBI says that since a December 2022 warrant, she was a fugitive. The Justice Department alleges she cut off her ankle monitor, boarded a private plane, and flew to Vietnam on a false identity.",
    "scene": {
     "type": "clip",
@@ -35,6 +36,7 @@
   {
    "say": "Her name is Em-uh-lee Tie. Prosecutors say the laboratory she owned billed Medicare for about one hundred forty-two million dollars of genetic tests. She is charged, not convicted, and she is presumed innocent.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "Her name is Emylee Thai. Prosecutors say the laboratory she owned billed Medicare for about $142 million of genetic tests. She is charged, not convicted, and she is presumed innocent.",
    "scene": {
     "type": "clip",
@@ -57,6 +59,7 @@
   {
    "say": "On the day she came back, the Justice Department says, she was making her initial appearance before a federal magistrate judge. Here is the Justice Department's own announcement.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "On the day she came back, the Justice Department says, she was making her initial appearance before a federal magistrate judge. Here is the Justice Department's own announcement.",
    "scene": {
     "type": "doc",
@@ -99,6 +102,7 @@
   {
    "say": "How did a Houston lab owner end up on the F-B-I's Most Wanted Fraudsters list? This is the story, from the court records.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "How did a Houston lab owner end up on the FBI's Most Wanted Fraudsters list? This is the story, from the court records.",
    "scene": {
     "type": "title",
@@ -110,16 +114,19 @@
   {
    "say": "Chapter one. The lab.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "Chapter one. The lab.",
    "scene": {
-    "type": "chapter",
-    "n": "I",
-    "title": "The Lab"
+    "type": "clip",
+    "file": "footage/abc_takedown_a.mp4",
+    "from": 0.0,
+    "label": "ILLUSTRATIVE · ABC News: DOJ health care fraud takedown (other cases) · posted Jun 24, 2026"
    }
   },
   {
    "say": "According to an F-B-I affidavit filed in June twenty twenty-two, Tie incorporated a clinical laboratory in Houston in May twenty nineteen. It was called Apollo M D X. In October twenty nineteen, the affidavit says, she signed its Medicare enrollment application. The lab began billing Medicare for genetic testing that December.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "According to an FBI affidavit filed in June 2022, Thai incorporated a clinical laboratory in Houston in May 2019. It was called ApolloMDx. In October 2019, the affidavit says, she signed its Medicare enrollment application. The lab began billing Medicare for genetic testing that December.",
    "scene": {
     "type": "doc",
@@ -162,6 +169,7 @@
   {
    "say": "The Justice Department says, from about December twenty nineteen through May twenty twenty-two, Tie and others allegedly submitted about one hundred forty-two million dollars in false and fraudulent claims to Medicare. Medicare paid about ninety-five million dollars on those claims.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "The Justice Department says, from about December 2019 through May 2022, Thai and others allegedly submitted about $142 million in false and fraudulent claims to Medicare. Medicare paid about $95 million on those claims.",
    "scene": {
     "type": "doc",
@@ -213,6 +221,7 @@
   {
    "say": "In the superseding indictment, the Justice Department says, the claims were for genetic testing that was medically unnecessary, induced by illegal kickbacks and bribes, and based on fabricated doctors' orders. Those are allegations, and Tie has not been convicted of any of them.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "In the superseding indictment, the Justice Department says, the claims were for genetic testing that was medically unnecessary, induced by illegal kickbacks and bribes, and based on fabricated doctors' orders. Those are allegations, and Thai has not been convicted of any of them.",
    "scene": {
     "type": "doc",
@@ -236,18 +245,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/abc_takedown_a.mp4",
+      "file": "footage/newsnation_a.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · ABC News: DOJ health care fraud takedown (other cases) · posted Jun 24, 2026"
+      "label": "ILLUSTRATIVE · NewsNation: DOJ and Ohio announce a fraud crackdown (other cases) · posted Jun 5, 2026"
      }
     },
     {
      "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/foxnews_manhunt_a.mp4",
+      "file": "footage/foxclips_auditor_a.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
+      "label": "ILLUSTRATIVE · Fox News: Ohio Medicaid fraud hearing coverage (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -255,6 +264,7 @@
   {
    "say": "The affidavit says the enrollment form mattered. On it, Tie certified that she would abide by Medicare's laws, including the federal Anti-Kickback Statute, and that she would not knowingly present false claims or submit claims with reckless disregard of their truth or falsity.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "The affidavit says the enrollment form mattered. On it, Thai certified that she would abide by Medicare's laws, including the federal Anti-Kickback Statute, and that she would not knowingly present false claims or submit claims with reckless disregard of their truth or falsity.",
    "scene": {
     "type": "doc",
@@ -278,9 +288,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/khou_jun25_a.mp4",
-      "from": 14.51,
-      "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
+      "file": "footage/foxnews_manhunt_a.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
+     }
+    },
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/news5_ohio_a.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · News 5 Cleveland: federal Medicaid fraud claims in Ohio (other cases) · posted Jun 5, 2026"
      }
     }
    ]
@@ -288,6 +307,7 @@
   {
    "say": "From December twenty nineteen through May twenty twenty-two, the F-B-I agent wrote in the affidavit, Medicare data showed the lab billed about one hundred forty-six million dollars and was paid about ninety-seven million. The later indictment, per the Justice Department, says about one hundred forty-two million and ninety-five million.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "From December 2019 through May 2022, the FBI agent wrote in the affidavit, Medicare data showed the lab billed about $146 million and was paid about $97 million. The later indictment, per the Justice Department, says about $142 million and $95 million.",
    "scene": {
     "type": "bars",
@@ -322,18 +342,18 @@
      "at": 0.45,
      "scene": {
       "type": "clip",
-      "file": "footage/khou_jun23.mp4",
-      "from": 6.94,
-      "label": "Source: KHOU 11 Houston · video posted Jun 23, 2026"
+      "file": "footage/fbi_8billion.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · FBI video: scam-center crackdown (other cases) · posted Jun 4, 2026"
      }
     },
     {
      "at": 0.725,
      "scene": {
       "type": "clip",
-      "file": "footage/khou_jun24_reward.mp4",
-      "from": 4.34,
-      "label": "Source: KHOU 11 Houston · video posted Jun 24, 2026"
+      "file": "footage/wham_ohio.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · 13WHAM (ABC): fraud crackdown expands to Ohio (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -341,6 +361,7 @@
   {
    "say": "Here is what the affidavit says about the tests. It says Medicare would not pay for lab tests that are not reasonable and necessary, and that tests not ordered by the treating physician are not reasonable and necessary.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "Here is what the affidavit says about the tests. It says Medicare would not pay for lab tests that are not reasonable and necessary, and that tests not ordered by the treating physician are not reasonable and necessary.",
    "scene": {
     "type": "doc",
@@ -364,9 +385,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/khou_jun23.mp4",
-      "from": 13.32,
-      "label": "Source: KHOU 11 Houston · video posted Jun 23, 2026"
+      "file": "footage/foxnews_manhunt_b.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
+     }
+    },
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/newsnation_b.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · NewsNation: DOJ and Ohio announce a fraud crackdown (other cases) · posted Jun 5, 2026"
      }
     }
    ]
@@ -374,6 +404,7 @@
   {
    "say": "What does the affidavit say about the investigation? It says that in early twenty twenty-one, apparent company insiders filed anonymous complaints with the Health and Human Services inspector general and the F-B-I. It says a former employee was interviewed in August twenty twenty-one, and that an e-mail search warrant was served on Google that same month.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "What does the affidavit say about the investigation? It says that in early 2021, apparent company insiders filed anonymous complaints with the Health and Human Services inspector general and the FBI. It says a former employee was interviewed in August 2021, and that an e-mail search warrant was served on Google that same month.",
    "scene": {
     "type": "doc",
@@ -397,18 +428,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_8billion.mp4",
+      "file": "footage/abc_takedown_b.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FBI video: scam-center crackdown (other cases) · posted Jun 4, 2026"
+      "label": "ILLUSTRATIVE · ABC News: DOJ health care fraud takedown (other cases) · posted Jun 24, 2026"
      }
     },
     {
      "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/foxnews_manhunt_b.mp4",
+      "file": "footage/foxclips_auditor_b.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
+      "label": "ILLUSTRATIVE · Fox News: Ohio Medicaid fraud hearing coverage (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -416,16 +447,19 @@
   {
    "say": "Chapter two. The marketers.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "Chapter two. The marketers.",
    "scene": {
-    "type": "chapter",
-    "n": "II",
-    "title": "The Marketers"
+    "type": "clip",
+    "file": "footage/fbi_scamcenters.mp4",
+    "from": 0.0,
+    "label": "ILLUSTRATIVE · FBI video: Director Patel on overseas scam centers (other cases) · posted Jun 6, 2026"
    }
   },
   {
    "say": "The F-B-I's affidavit lays out how investigators believe the money moved. A former employee told agents that the lab used outside marketers, and that one of them, a distributor, would receive thirty-five percent of the amounts Medicare paid on all tests performed on beneficiaries' samples, with representatives under that distributor receiving a portion of the thirty-five.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "The FBI's affidavit lays out how investigators believe the money moved. A former employee told agents that the lab used outside marketers, and that one of them, a distributor, would receive 35% of the amounts Medicare paid on all tests performed on beneficiaries' samples, with representatives under that distributor receiving a portion of the 35%.",
    "scene": {
     "type": "doc",
@@ -449,9 +483,18 @@
      "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/khou_jun25_a.mp4",
-      "from": 25.72,
-      "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
+      "file": "footage/news5_ohio_b.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · News 5 Cleveland: federal Medicaid fraud claims in Ohio (other cases) · posted Jun 5, 2026"
+     }
+    },
+    {
+     "at": 0.69,
+     "scene": {
+      "type": "clip",
+      "file": "footage/foxnews_manhunt_c.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     }
    ]
@@ -459,6 +502,7 @@
   {
    "say": "The affidavit gives an example. A sales representative under that distributor would receive twenty percent of the reimbursement, and the distributor an additional fifteen. Federal law bars paying anyone to refer Medicare patients. The affidavit says the contracts were written to look like salaries.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "The affidavit gives an example. A sales representative under that distributor would receive 20% of the reimbursement, and the distributor an additional 15%. Federal law bars paying anyone to refer Medicare patients. The affidavit says the contracts were written to look like salaries.",
    "scene": {
     "type": "doc",
@@ -482,18 +526,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/foxnews_manhunt_b.mp4",
-      "from": 7.69,
-      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
+      "file": "footage/newsnation_c.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · NewsNation: DOJ and Ohio announce a fraud crackdown (other cases) · posted Jun 5, 2026"
      }
     },
     {
      "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_launch.mp4",
+      "file": "footage/foxclips_auditor_c.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel launches the Most Wanted Fraudsters list · posted Jun 4, 2026"
+      "label": "ILLUSTRATIVE · Fox News: Ohio Medicaid fraud hearing coverage (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -501,6 +545,7 @@
   {
    "say": "Then come the text messages, which the agent quotes. On September twenty-fifth, twenty twenty, a marketer wrote that one representative's doctor did nine today, and another's did twenty-five. The affidavit quotes Tie's reply. Haha, get them competing with each other.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "Then come the text messages, which the agent quotes. On September 25, 2020, a marketer wrote that one representative's doctor did nine today, and another's did 25. The affidavit quotes Thai's reply. \"Haha, get them competing w[ith] each other.\"",
    "scene": {
     "type": "doc",
@@ -524,18 +569,18 @@
      "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/kvue_reward_a.mp4",
-      "from": 11.91,
-      "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
+      "file": "footage/foxnews_manhunt_d.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     },
     {
      "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/kvue_reward_b.mp4",
-      "from": 4.34,
-      "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
+      "file": "footage/cnn18_ohio_a.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · CNN-News18: Ohio Medicaid fraud crackdown, with FBI Director Patel (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -543,6 +588,7 @@
   {
    "say": "The exchange continues in the affidavit. A message reads, will we get two thousand before Christmas. The affidavit does not name who sent that one. The marketer is quoted replying, E-Z. Car n house. And the affidavit quotes Tie, bonus at one thousand, then five thousand. The agent says the messages show reps being paid for the number of referrals. That is the agent's reading, in a sworn affidavit, not a court finding.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "The exchange continues in the affidavit. A message reads, \"Will we get 2000 before Christmas?\" The affidavit does not name who sent that one. The marketer is quoted replying, \"Ez. Car n house.\" And the affidavit quotes Thai, \"Bonus at 1000, then 5000.\" The agent says the messages show reps being paid for the number of referrals. That is the agent's reading, in a sworn affidavit, not a court finding.",
    "scene": {
     "type": "doc",
@@ -566,18 +612,18 @@
      "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/abc_takedown_b.mp4",
+      "file": "footage/livenow_takedown_a.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · ABC News: DOJ health care fraud takedown (other cases) · posted Jun 24, 2026"
+      "label": "ILLUSTRATIVE · LiveNOW from FOX: DOJ health care fraud press conference (other cases) · posted Jun 23, 2026"
      }
     },
     {
      "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_scamcenters.mp4",
+      "file": "footage/cnn18_ohio_b.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel on overseas scam centers (other cases) · posted Jun 6, 2026"
+      "label": "ILLUSTRATIVE · CNN-News18: Ohio Medicaid fraud crackdown, with FBI Director Patel (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -585,6 +631,7 @@
   {
    "say": "The agent also reviewed bank records. The affidavit says the lab paid about seven hundred six thousand dollars into one marketer's accounts, about six hundred thirty thousand into another's, and about seven hundred nineteen thousand to a third. Together, roughly two million dollars.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "The agent also reviewed bank records. The affidavit says the lab paid about $706,000 into one marketer's accounts, about $630,000 into another's, and about $719,000 to a third. Together, roughly $2 million.",
    "scene": {
     "type": "doc",
@@ -608,18 +655,9 @@
      "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/foxnews_manhunt_c.mp4",
+      "file": "footage/cnn18_ohio_c.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
-     }
-    },
-    {
-     "at": 0.69,
-     "scene": {
-      "type": "clip",
-      "file": "footage/fbi_first_arrest_a.mp4",
-      "from": 0.0,
-      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
+      "label": "ILLUSTRATIVE · CNN-News18: Ohio Medicaid fraud crackdown, with FBI Director Patel (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -627,6 +665,7 @@
   {
    "say": "The affidavit also claims Tie knew the rules. It says that in an e-mail dated January seventeenth, twenty twenty, the owner of another Houston lab wrote that Tie had been effectively asking that lab to pay her based on a formula amounting to a commission, and that such formulas were not in compliance with O-I-G rules. The affidavit says her own marketing contract was copied almost verbatim from that lab's agreement.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "The affidavit also claims Thai knew the rules. It says that in an e-mail dated January 17, 2020, the owner of another Houston lab wrote that Thai had been effectively asking that lab to pay her based on a formula amounting to a commission, and that such formulas were not in compliance with OIG rules. The affidavit says her own marketing contract was copied almost verbatim from that lab's agreement.",
    "scene": {
     "type": "doc",
@@ -650,18 +689,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_scamcenters.mp4",
-      "from": 9.97,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel on overseas scam centers (other cases) · posted Jun 6, 2026"
+      "file": "footage/fbi_first_arrest_a.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
      }
     },
     {
      "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/foxnews_manhunt_c.mp4",
-      "from": 6.33,
-      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
+      "file": "footage/fbi_first_arrest_b.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
      }
     }
    ]
@@ -669,6 +708,7 @@
   {
    "say": "The affidavit also tracks referrals to specific doctors, who are not named in it. One was an anesthesiologist in Pennsylvania. From August twenty twenty through May twenty twenty-one, the affidavit says, the lab billed Medicare about two hundred forty-two thousand dollars for genetic tests that doctor referred, and was paid about one hundred ninety-three thousand.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "The affidavit also tracks referrals to specific doctors, who are not named in it. One was an anesthesiologist in Pennsylvania. From August 2020 through May 2021, the affidavit says, the lab billed Medicare about $242,000 for genetic tests that doctor referred, and was paid about $193,000.",
    "scene": {
     "type": "doc",
@@ -692,18 +732,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_first_arrest_b.mp4",
+      "file": "footage/fbi_four_captured.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
+      "label": "ILLUSTRATIVE · FBI video: Director Patel on four captured fugitives (other cases) · posted Aug 18, 2026"
      }
     },
     {
      "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_four_captured.mp4",
+      "file": "footage/kmbc_patel_a.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel on four captured fugitives (other cases) · posted Aug 18, 2026"
+      "label": "ILLUSTRATIVE · KMBC 9: FBI Director Patel on the list · posted Sep 14, 2026"
      }
     }
    ]
@@ -711,21 +751,24 @@
   {
    "say": "Chapter three. The arrest.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "Chapter three. The arrest.",
    "scene": {
-    "type": "chapter",
-    "n": "III",
-    "title": "The Arrest"
+    "type": "clip",
+    "file": "footage/kmbc_patel_b.mp4",
+    "from": 0.0,
+    "label": "ILLUSTRATIVE · KMBC 9: FBI Director Patel on the list · posted Sep 14, 2026"
    }
   },
   {
    "say": "An F-B-I agent swore out that affidavit, filed June fourth, twenty twenty-two, to support a criminal complaint and arrest warrant. The Justice Department dates her initial arrest to June twenty twenty-two. An indictment followed on July eleventh, the F-B-I says. Tie was released on bail, with conditions.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "An FBI agent swore out that affidavit, filed June 4, 2022, to support a criminal complaint and arrest warrant. The Justice Department dates her initial arrest to June 2022. An indictment followed on July 11, the FBI says. Thai was released on bail, with conditions.",
    "scene": {
     "type": "clip",
     "file": "footage/kvue_reward_b.mp4",
-    "from": 10.3,
+    "from": 4.34,
     "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
    },
    "cuts": [
@@ -733,9 +776,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/khou_jun23.mp4",
-      "from": 0.0,
-      "label": "Source: KHOU 11 Houston · video posted Jun 23, 2026"
+      "file": "footage/fbi_first_arrest_a.mp4",
+      "from": 9.45,
+      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
      }
     }
    ]
@@ -743,6 +786,7 @@
   {
    "say": "One of those conditions, according to the Justice Department, was GPS location monitoring. Another allegation is separate. The Justice Department says a separate indictment accuses her of something that happened after she was first arrested.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "One of those conditions, according to the Justice Department, was GPS location monitoring. Another allegation is separate. The Justice Department says a separate indictment accuses her of something that happened after she was first arrested.",
    "scene": {
     "type": "doc",
@@ -766,18 +810,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/senate_schmitt_a.mp4",
+      "file": "footage/cspan_patel_adds.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · Congress Clips: Sen. Schmitt questions Director Patel · posted Sep 21, 2026"
+      "label": "ILLUSTRATIVE · C-SPAN: FBI Director adds three names to the list (other cases) · posted Aug 5, 2026"
      }
     },
     {
      "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/senate_schmitt_b.mp4",
+      "file": "footage/krcr_patel.mp4",
       "from": 0.0,
-      "label": "ILLUSTRATIVE · Congress Clips: Sen. Schmitt questions Director Patel · posted Sep 21, 2026"
+      "label": "ILLUSTRATIVE · KRCR News Channel 7: Patel on the list · posted Jun 24, 2026"
      }
     }
    ]
@@ -785,6 +829,7 @@
   {
    "say": "It alleges that she directed others to remotely delete all data from the devices that law enforcement had seized, on the pretext that the devices had been lost abroad. The release lists a charge of destruction and alteration of records in a federal investigation.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "It alleges that she directed others to remotely delete all data from the devices that law enforcement had seized, on the pretext that the devices had been lost abroad. The release lists a charge of destruction and alteration of records in a federal investigation.",
    "scene": {
     "type": "doc",
@@ -808,18 +853,18 @@
      "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_first_arrest_b.mp4",
-      "from": 7.57,
-      "label": "ILLUSTRATIVE · FBI video on the first Most Wanted Fraudsters arrest (another case) · posted Jun 10, 2026"
+      "file": "footage/foxbiz_fraud_watch_a.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · Fox Business: the list debuts · posted Jun 5, 2026"
      }
     },
     {
      "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_four_captured.mp4",
-      "from": 7.57,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel on four captured fugitives (other cases) · posted Aug 18, 2026"
+      "file": "footage/foxbiz_fraud_watch_b.mp4",
+      "from": 0.0,
+      "label": "ILLUSTRATIVE · Fox Business: the list debuts · posted Jun 5, 2026"
      }
     }
    ]
@@ -827,6 +872,7 @@
   {
    "say": "And there is one more line in the affidavit, from before the arrest. An employee told agents in May twenty twenty-two that Tie was in Vee-et-nahm, trying to open a new lab, and had even shipped her dogs there. The agent adds that the employee said Tie was directing the lab's operations from Vee-et-nahm.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "And there is one more line in the affidavit, from before the arrest. An employee told agents in May 2022 that Thai was in Vietnam, trying to open a new lab, and had even shipped her dogs there. The agent adds that the employee said Thai was directing the lab's operations from Vietnam.",
    "scene": {
     "type": "doc",
@@ -850,18 +896,18 @@
      "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/vn_baosuckhoe_a.mp4",
-      "from": 8.29,
-      "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
+      "file": "footage/abc_takedown_a.mp4",
+      "from": 2.67,
+      "label": "ILLUSTRATIVE · ABC News: DOJ health care fraud takedown (other cases) · posted Jun 24, 2026"
      }
     },
     {
      "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/vn_baosuckhoe_b.mp4",
-      "from": 4.5,
-      "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
+      "file": "footage/newsnation_a.mp4",
+      "from": 6.16,
+      "label": "ILLUSTRATIVE · NewsNation: DOJ and Ohio announce a fraud crackdown (other cases) · posted Jun 5, 2026"
      }
     }
    ]
@@ -869,21 +915,24 @@
   {
    "say": "Chapter four. The escape.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "Chapter four. The escape.",
    "scene": {
-    "type": "chapter",
-    "n": "IV",
-    "title": "The Escape"
+    "type": "clip",
+    "file": "footage/foxclips_auditor_a.mp4",
+    "from": 6.16,
+    "label": "ILLUSTRATIVE · Fox News: Ohio Medicaid fraud hearing coverage (other cases) · posted Jun 4, 2026"
    }
   },
   {
    "say": "Then, in December twenty twenty-two, the F-B-I says, Tie's location monitor was removed on December eighth, and attempts to contact and locate her were unsuccessful. Houston station ABC-Thirteen reported that her last known location was the airport in Las Vegas. On December ninth, a federal arrest warrant was issued.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "Then, in December 2022, the FBI says, Thai's location monitor was removed on December 8, and attempts to contact and locate her were unsuccessful. Houston station ABC13 reported that her last known location was the airport in Las Vegas. On December 9, a federal arrest warrant was issued.",
    "scene": {
     "type": "clip",
     "file": "footage/khou_jun25_a.mp4",
-    "from": 40.44,
+    "from": 14.51,
     "label": "Source: KHOU 11 Houston · video posted Jun 25, 2026"
    },
    "cuts": [
@@ -900,9 +949,9 @@
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/khou_jun23.mp4",
-      "from": 10.32,
-      "label": "Source: KHOU 11 Houston · video posted Jun 23, 2026"
+      "file": "footage/kvue_reward_a.mp4",
+      "from": 11.91,
+      "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
      }
     }
    ]
@@ -910,6 +959,7 @@
   {
    "say": "The F-B-I says investigators determined that Tie fled the country on a private airplane to Vee-et-nahm, using a false identity. The Justice Department alleges she cut off her ankle monitor.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "The FBI says investigators determined that Thai fled the country on a private airplane to Vietnam, using a false identity. The Justice Department alleges she cut off her ankle monitor.",
    "scene": {
     "type": "doc",
@@ -933,18 +983,18 @@
      "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/khou_jun24_reward.mp4",
-      "from": 10.73,
-      "label": "Source: KHOU 11 Houston · video posted Jun 24, 2026"
+      "file": "footage/foxnews_manhunt_a.mp4",
+      "from": 6.16,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     },
     {
      "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/kvue_reward_b.mp4",
-      "from": 20.62,
-      "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
+      "file": "footage/news5_ohio_a.mp4",
+      "from": 6.16,
+      "label": "ILLUSTRATIVE · News 5 Cleveland: federal Medicaid fraud claims in Ohio (other cases) · posted Jun 5, 2026"
      }
     }
    ]
@@ -952,6 +1002,7 @@
   {
    "say": "Prosecutors then added a charge. In July twenty twenty-three, a second federal arrest warrant was issued for destruction and alteration of records. By the time she was returned, nearly four years had passed since the December twenty twenty-two warrant.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "Prosecutors then added a charge. In July 2023, a second federal arrest warrant was issued for destruction and alteration of records. By the time she was returned, nearly four years had passed since the December 2022 warrant.",
    "scene": {
     "type": "timeline",
@@ -994,18 +1045,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/vn_baosuckhoe_c.mp4",
-      "from": 0.0,
-      "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
+      "file": "footage/fbi_8billion.mp4",
+      "from": 6.38,
+      "label": "ILLUSTRATIVE · FBI video: scam-center crackdown (other cases) · posted Jun 4, 2026"
      }
     },
     {
      "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/vn_baosuckhoe_d.mp4",
-      "from": 0.0,
-      "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
+      "file": "footage/wham_ohio.mp4",
+      "from": 6.38,
+      "label": "ILLUSTRATIVE · 13WHAM (ABC): fraud crackdown expands to Ohio (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -1013,21 +1064,24 @@
   {
    "say": "Chapter five. Most wanted.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "Chapter five. Most wanted.",
    "scene": {
-    "type": "chapter",
-    "n": "V",
-    "title": "Most Wanted"
+    "type": "clip",
+    "file": "footage/foxnews_manhunt_b.mp4",
+    "from": 5.57,
+    "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
    }
   },
   {
    "say": "In June twenty twenty-six, F-B-I Director Kash Patel launched a new list, the Most Wanted Fraudsters. The point, the Justice Department says, was to locate and arrest fugitives accused of defrauding American taxpayers and victims.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "In June 2026, FBI Director Kash Patel launched a new list, the Most Wanted Fraudsters. The point, the Justice Department says, was to locate and arrest fugitives accused of defrauding American taxpayers and victims.",
    "scene": {
     "type": "clip",
     "file": "footage/fbi_launch.mp4",
-    "from": 6.28,
+    "from": 0.0,
     "label": "ILLUSTRATIVE · FBI video: Director Patel launches the Most Wanted Fraudsters list · posted Jun 4, 2026"
    },
    "cuts": [
@@ -1036,7 +1090,7 @@
      "scene": {
       "type": "clip",
       "file": "footage/foxbiz_fraud_watch_a.mp4",
-      "from": 0.0,
+      "from": 6.45,
       "label": "ILLUSTRATIVE · Fox Business: the list debuts · posted Jun 5, 2026"
      }
     }
@@ -1045,6 +1099,7 @@
   {
    "say": "F-B-I Houston announced on June twenty-third that Em-uh-lee Tie had been added. The F-B-I offered a reward of up to one hundred fifty thousand dollars for information leading to her arrest and conviction.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "FBI Houston announced on June 23 that Emylee Thai had been added. The FBI offered a reward of up to $150,000 for information leading to her arrest and conviction.",
    "scene": {
     "type": "doc",
@@ -1068,18 +1123,27 @@
      "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/khou_jun24_reward.mp4",
-      "from": 15.47,
-      "label": "Source: KHOU 11 Houston · video posted Jun 24, 2026"
+      "file": "footage/newsnation_b.mp4",
+      "from": 5.57,
+      "label": "ILLUSTRATIVE · NewsNation: DOJ and Ohio announce a fraud crackdown (other cases) · posted Jun 5, 2026"
      }
     },
     {
-     "at": 0.69,
+     "at": 0.587,
      "scene": {
       "type": "clip",
-      "file": "footage/kvue_reward_a.mp4",
-      "from": 17.88,
-      "label": "Source: KVUE Austin · video posted Jun 26-27, 2026"
+      "file": "footage/abc_takedown_b.mp4",
+      "from": 7.69,
+      "label": "ILLUSTRATIVE · ABC News: DOJ health care fraud takedown (other cases) · posted Jun 24, 2026"
+     }
+    },
+    {
+     "at": 0.793,
+     "scene": {
+      "type": "clip",
+      "file": "footage/foxclips_auditor_b.mp4",
+      "from": 7.69,
+      "label": "ILLUSTRATIVE · Fox News: Ohio Medicaid fraud hearing coverage (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -1087,6 +1151,7 @@
   {
    "say": "On September fourteenth, Director Patel posted that Tie had been arrested in Vee-et-nahm. He wrote that she was believed to be hiding there since at least twenty twenty-three. Patel said six Most Wanted Fraudsters had been captured in three months.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "On September 14, Director Patel posted that Thai had been arrested in Vietnam. He wrote that she was believed to be hiding there since at least 2023. Patel said six Most Wanted Fraudsters had been captured in three months.",
    "scene": {
     "type": "clip",
@@ -1109,27 +1174,31 @@
   {
    "say": "In September, Senator Eric Shmit questioned Director Patel about the program. Here is part of that exchange.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "In September, Senator Eric Schmitt questioned Director Patel about the program. Here is part of that exchange.",
    "scene": {
     "type": "clip",
     "file": "footage/senate_schmitt_a.mp4",
-    "from": 5.22,
+    "from": 0.0,
     "label": "ILLUSTRATIVE · Congress Clips: Sen. Schmitt questions Director Patel · posted Sep 21, 2026"
    }
   },
   {
    "say": "Chapter six. Home.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "Chapter six. Home.",
    "scene": {
-    "type": "chapter",
-    "n": "VI",
-    "title": "Home"
+    "type": "clip",
+    "file": "footage/fbi_scamcenters.mp4",
+    "from": 2.67,
+    "label": "ILLUSTRATIVE · FBI video: Director Patel on overseas scam centers (other cases) · posted Jun 6, 2026"
    }
   },
   {
    "say": "It took until December for Tie to be returned. On December fourth, the Justice Department says, she arrived in Houston after being removed from Vee-et-nahm, and was making her initial appearance before Magistrate Judge Jason Lib-ee. As of the release, she remained detained.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "It took until December for Thai to be returned. On December 4, the Justice Department says, she arrived in Houston after being removed from Vietnam, and was making her initial appearance before Magistrate Judge Jason Libby. As of the release, she remained detained.",
    "scene": {
     "type": "clip",
@@ -1143,7 +1212,7 @@
      "scene": {
       "type": "clip",
       "file": "footage/vn_baosuckhoe_a.mp4",
-      "from": 15.95,
+      "from": 8.29,
       "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
      }
     }
@@ -1152,6 +1221,7 @@
   {
    "say": "The Justice Department lists her charges. Conspiracy to commit health care fraud. Two counts of conspiracy to defraud the United States and pay and receive health care kickbacks. Four counts of payment of kickbacks. And destruction and alteration of records.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "The Justice Department lists her charges. Conspiracy to commit health care fraud. Two counts of conspiracy to defraud the United States and pay and receive health care kickbacks. Four counts of payment of kickbacks. And destruction and alteration of records.",
    "scene": {
     "type": "doc",
@@ -1175,18 +1245,18 @@
      "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/vn_baosuckhoe_d.mp4",
-      "from": 5.69,
-      "label": "ILLUSTRATIVE · Báo Sức khỏe & Đời sống (Vietnam) · video posted Dec 5, 2026"
+      "file": "footage/news5_ohio_b.mp4",
+      "from": 7.91,
+      "label": "ILLUSTRATIVE · News 5 Cleveland: federal Medicaid fraud claims in Ohio (other cases) · posted Jun 5, 2026"
      }
     },
     {
      "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/vn_tapnews.mp4",
-      "from": 0.0,
-      "label": "ILLUSTRATIVE · TAP News (Vietnam) · video posted Sep 16, 2026"
+      "file": "footage/foxnews_manhunt_c.mp4",
+      "from": 7.91,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     }
    ]
@@ -1194,6 +1264,7 @@
   {
    "say": "If convicted, she faces up to twenty years for the records count, ten years on each health care fraud conspiracy and kickback count, and five years on each kickback conspiracy count, the release says. A judge will decide any sentence.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "If convicted, she faces up to 20 years for the records count, 10 years on each health care fraud conspiracy and kickback count, and 5 years on each kickback conspiracy count, the release says. A judge will decide any sentence.",
    "scene": {
     "type": "doc",
@@ -1217,18 +1288,18 @@
      "at": 0.38,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_four_captured.mp4",
-      "from": 14.02,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel on four captured fugitives (other cases) · posted Aug 18, 2026"
+      "file": "footage/newsnation_c.mp4",
+      "from": 6.28,
+      "label": "ILLUSTRATIVE · NewsNation: DOJ and Ohio announce a fraud crackdown (other cases) · posted Jun 5, 2026"
      }
     },
     {
      "at": 0.69,
      "scene": {
       "type": "clip",
-      "file": "footage/kmbc_patel_a.mp4",
-      "from": 0.0,
-      "label": "ILLUSTRATIVE · KMBC 9: FBI Director Patel on the list · posted Sep 14, 2026"
+      "file": "footage/foxclips_auditor_c.mp4",
+      "from": 6.28,
+      "label": "ILLUSTRATIVE · Fox News: Ohio Medicaid fraud hearing coverage (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -1236,6 +1307,7 @@
   {
    "say": "Assistant Attorney General Colin Mick-Donald said, in the department's release, that the Department of Justice will find those who commit fraud and then flee, no matter how far they run or how many false identities they use.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "Assistant Attorney General Colin McDonald said, in the department's release, that the Department of Justice will find those who commit fraud and then flee, no matter how far they run or how many false identities they use.",
    "scene": {
     "type": "quote",
@@ -1250,18 +1322,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/abc_takedown_a.mp4",
-      "from": 6.16,
-      "label": "ILLUSTRATIVE · ABC News: DOJ health care fraud takedown (other cases) · posted Jun 24, 2026"
+      "file": "footage/foxnews_manhunt_d.mp4",
+      "from": 5.96,
+      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
      }
     },
     {
      "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/foxnews_manhunt_a.mp4",
-      "from": 6.16,
-      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
+      "file": "footage/cnn18_ohio_a.mp4",
+      "from": 5.96,
+      "label": "ILLUSTRATIVE · CNN-News18: Ohio Medicaid fraud crackdown, with FBI Director Patel (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -1269,6 +1341,7 @@
   {
    "say": "The department's release adds a second line from Mick-Donald. Em-uh-lee Tie is charged with orchestrating a scheme to bilk Medicare, he said, and rather than face a jury, she allegedly cut off her ankle monitor and fled the country.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "The department's release adds a second line from McDonald. Emylee Thai is charged with orchestrating a scheme to bilk Medicare, he said, and rather than face a jury, she allegedly cut off her ankle monitor and fled the country.",
    "scene": {
     "type": "quote",
@@ -1283,18 +1356,18 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/foxnews_manhunt_b.mp4",
-      "from": 13.96,
-      "label": "ILLUSTRATIVE · Fox News: Director Patel on the FBI's fugitive manhunt (other cases) · posted Jul 22, 2026"
+      "file": "footage/livenow_takedown_a.mp4",
+      "from": 9.97,
+      "label": "ILLUSTRATIVE · LiveNOW from FOX: DOJ health care fraud press conference (other cases) · posted Jun 23, 2026"
      }
     },
     {
      "at": 0.7,
      "scene": {
       "type": "clip",
-      "file": "footage/fbi_launch.mp4",
-      "from": 14.24,
-      "label": "ILLUSTRATIVE · FBI video: Director Patel launches the Most Wanted Fraudsters list · posted Jun 4, 2026"
+      "file": "footage/cnn18_ohio_b.mp4",
+      "from": 9.97,
+      "label": "ILLUSTRATIVE · CNN-News18: Ohio Medicaid fraud crackdown, with FBI Director Patel (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -1302,6 +1375,7 @@
   {
    "say": "F-B-I Director Patel, in the same release, put the program in numbers. Six subjects captured, he said, allegedly responsible for a combined over two billion dollars in fraud, who were on the run for over four thousand days collectively.",
    "tone": "hype",
+   "pause": 0.5,
    "show": "FBI Director Patel, in the same release, put the program in numbers. Six subjects captured, he said, allegedly responsible for a combined over $2 billion in fraud, who were on the run for over 4,000 days collectively.",
    "scene": {
     "type": "stat",
@@ -1315,18 +1389,9 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/senate_schmitt_a.mp4",
-      "from": 12.98,
-      "label": "ILLUSTRATIVE · Congress Clips: Sen. Schmitt questions Director Patel · posted Sep 21, 2026"
-     }
-    },
-    {
-     "at": 0.7,
-     "scene": {
-      "type": "clip",
-      "file": "footage/senate_schmitt_b.mp4",
-      "from": 5.22,
-      "label": "ILLUSTRATIVE · Congress Clips: Sen. Schmitt questions Director Patel · posted Sep 21, 2026"
+      "file": "footage/cnn18_ohio_c.mp4",
+      "from": 11.55,
+      "label": "ILLUSTRATIVE · CNN-News18: Ohio Medicaid fraud crackdown, with FBI Director Patel (other cases) · posted Jun 4, 2026"
      }
     }
    ]
@@ -1334,6 +1399,7 @@
   {
    "say": "None of this has been tested at trial. Tie has not been convicted. No plea was reported in the release. The affidavit and the indictments are the government's account, and the release includes no response from Tie or her lawyers.",
    "tone": "calm",
+   "pause": 0.5,
    "show": "None of this has been tested at trial. Thai has not been convicted. No plea was reported in the release. The affidavit and the indictments are the government's account, and the release includes no response from Thai or her lawyers.",
    "scene": {
     "type": "verdict",
@@ -1347,12 +1413,13 @@
   {
    "say": "So here is where it stands. Prosecutors allege about one hundred forty-two million dollars in claims, with about ninety-five million paid, and the F-B-I says she was a fugitive for almost four years. The case now proceeds in federal court in Houston.",
    "tone": "calm",
+   "pause": 0.5,
    "show": "So here is where it stands. Prosecutors allege about $142 million in claims, with about $95 million paid, and the FBI says she was a fugitive for almost four years. The case now proceeds in federal court in Houston.",
    "scene": {
     "type": "clip",
-    "file": "footage/khou_dec4.mp4",
-    "from": 22.32,
-    "label": "Source: KHOU 11 Houston · video posted Dec 4, 2026"
+    "file": "footage/fbi_sixth_a.mp4",
+    "from": 8.94,
+    "label": "Source: FBI (official video) · Director announces capture of Emylee Thai in Vietnam · posted Sep 14, 2026"
    },
    "cuts": [
     {
@@ -1369,6 +1436,7 @@
   {
    "say": "A defendant on pretrial release is alleged to have cut off a location monitor and left the country. Should the rules for people charged with large-scale fraud be different? Tell us in the comments.",
    "tone": "normal",
+   "pause": 0.5,
    "show": "A defendant on pretrial release is alleged to have cut off a location monitor and left the country. Should the rules for people charged with large-scale fraud be different? Tell us in the comments.",
    "scene": {
     "type": "end"
