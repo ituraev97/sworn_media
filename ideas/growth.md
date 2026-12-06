@@ -235,12 +235,11 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - Audio: the relay now repairs small level problems itself (music up to ~4 dB too loud, loudness, peaks) and releases the video; `autofix` in done_<RUN>.json lists what it changed. Anything else (voice, picture, repeats, Shorts layout) is still rejected - fix and re-request.
 - `ideas/growth.md` may start with "FIX FIRST": those lines come from the dashboard health check and go before any new work.
 
-## Last video — measured automatically (2026-11-29)
-"Huawei Convicted: $100M Through U.S. Banks, a Robot Arm in a Backpack, 10 of 12 Counts": FIX in the next episode:
-- repeated pictures 19% (limit 15%)
-- flat sound: loudness range 1.5 LU (need 4+)
-- frame 0 is black
-- served at 1080p max (1827 kbit/s) — upload the 1440p master (deliver.py)
+## Last video — measured automatically (2026-12-06)
+"DOJ Says Georgia Inmates Ran Fake Jury Duty Scams, 800+ Targeted": FIX in the next episode:
+- repeated pictures 17% (limit 15%)
+- flat sound: loudness range 2.0 LU (need 4+)
+- served at 1080p max (1515 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
 - VOICE CHANGED 2026-11-29 (owner: sounded female). Five videos are on hold as private on YouTube (GW4ezbE90Tg, 5H2dkkzRCW8, 5yNyM1XlJ48, 6RucJVze1E4, DIuPg32LB00): re-voice them with --voice sworn, re-render, pass voicecheck (≤ 150 Hz) and upload through the upload relay as NEW videos; the lead deletes the held ones.
