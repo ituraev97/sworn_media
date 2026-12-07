@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-06
+# Ideas for today — 2026-12-07
 
-Written automatically by the analytics dashboard. Verdict: 37Ddyr3rCjs «15 Years, and the Defendant Wasn't There» набрал 465 (score 8.94) и GfiIzQ9Pgn0 — 134 (2.58) при медиане 52; лонг за неделю один — 5H2dkkzRCW8 с 10 просмотрами.
+Written automatically by the analytics dashboard. Verdict: За 7 дней 7 шортов дали 1 250 просмотров, лонгов нет: i4Uhneso1Qw '37 Months: Jackson's Ex-Mayor' — 1 151 (score 21.31), 7Vm78i8kUDE '262 Months Asked, 144 Given' — 314 (5.81) за 12 ч с 35 в час, а шорты 'Feds Say' про Backward Hat — 2–9 просмотров.
+
+## 20261207-sworn-1 · P1 · long
+**Brent Kovar: Prosecutors Asked for 262 Months. The Judge Gave 144**
+
+Why: Свой прорыв: 7Vm78i8kUDE — 317 просмотров за 11 ч, vph_now 34.7, hot 5.87; формула 'asked vs given' работает.
+Evidence: https://youtu.be/7Vm78i8kUDE, https://youtu.be/37Ddyr3rCjs
 
 ## 20261205-sworn-2 · P1 · short
 **Union President, $272K in Fraud, 18 Months in Prison #shorts**
 
-Why: edhat (~6 ч) и NBC Los Angeles (~26 ч): экс-президент профсоюза AFSCME Local 2620 получил 18 месяцев по делу о wire fraud на $272K.
+Why: edhat (30 ч): экс-президент AFSCME Local 2620 приговорён к 18 месяцам по делу о wire fraud; формула срок + сумма + должность (i4Uhneso1Qw 21.31).
 Evidence: https://youtu.be/i4Uhneso1Qw, https://youtu.be/37Ddyr3rCjs
-
-## 20261205-sworn-4 · P1 · short
-**$2.2 Million in Hospice Billing. The Nurse Got 15 Months #shorts**
-
-Why: edhat (~24 ч) и Orange County Register (~54 ч): медсестра из Анахайма приговорена за мошенничество с Medicare в хосписе на $2.2M.
-Evidence: https://youtu.be/37Ddyr3rCjs, https://youtu.be/i4Uhneso1Qw
-
-## 20261204-sworn-1 · P2 · short
-**10 Years for a 67-Year-Old: Inside a $4 Million Fraud Case #shorts**
-
-Why: WKRG (~52 ч): житель Пенсаколы получил 10 лет федеральной тюрьмы по мошеннической схеме на $4 млн; формула «срок + поворот» дала 8.94.
-Evidence: https://youtu.be/37Ddyr3rCjs
 
 ## 20261206-sworn-4 · P2 · short
 **$2.4 Million in COVID Unemployment Money. Then the Sentence #shorts**
 
-Why: ClickOnDetroit (~52 ч) и CBS News (~58 ч): житель Детройта приговорён за мошенничество с COVID-пособиями на $2.4 млн.
+Why: DOJ (59 ч) и Belleville News-Democrat (55 ч): житель Детройта приговорён к 7 годам за COVID-мошенничество на $2.4M.
 Evidence: https://youtu.be/i1Ic8kLPTfI, https://youtu.be/i4Uhneso1Qw
+
+## 20261207-sworn-4 · P2 · short
+**Jackson's Ex-Mayor and the FBI Sting: 3 Details From the Sentencing #shorts**
+
+Why: 'chokwe antar lumumba' — 8 показов в поиске; i4Uhneso1Qw 1 151 (21.31) и лонг wyKrcCmqwY8 111 (5.84).
+Evidence: https://youtu.be/i4Uhneso1Qw, https://youtu.be/wyKrcCmqwY8
 
 ## 20261128-sworn-1 · P3 · long
 **Elizabeth Holmes: 4 Counts, 135 Months — What the Theranos Jury Saw**
 
-Why: Elizabeth Holmes в топе Wikipedia (543 518 просмотров за 7 дней), в поиске канала есть «sunny balwani interview», фильм о ней разбирают Coffee and Cults (SW6AugdgvgA).
-Evidence: https://youtu.be/SW6AugdgvgA, https://youtu.be/efaTkaexg0U, https://youtu.be/TwKwSIpXuT8
+Why: Сильные конкуренты по теме: Times Radio 108 141 (efaTkaexg0U) и Real Stories о FTX 107 620 (YNfw6MwjrHc); 'sunny balwani interview' ищут (5).
+Evidence: https://youtu.be/efaTkaexg0U, https://youtu.be/YNfw6MwjrHc, https://youtu.be/TwKwSIpXuT8
 
 ## What works on this channel now
-- i4Uhneso1Qw «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting» — 1 151 (22.13), удержание 77%: срок + должность.
-- 37Ddyr3rCjs — 465 (8.94): срок и парадокс.
-- TwKwSIpXuT8 (лонг Backward Hat) — 257 (12.24): дело, которое ищут по имени.
+- i4Uhneso1Qw '37 Months: Jackson's Ex-Mayor and the $50K FBI Sting' — 1 151 (21.31), удержание 77%: срок + должность + сумма.
+- 37Ddyr3rCjs '15 Years, and the Defendant Wasn't There' — 464 (8.59) и 7Vm78i8kUDE — 314 (5.81): парадокс срока.
+- TwKwSIpXuT8 'Backward Hat Capital: 2 Founders of $600M Forex Fund CHARGED' — 268 (14.11): лонг по делу, которое ищут по имени.
 
 ## What does not work
-- 5H2dkkzRCW8 (10, 0.48) и hU3u31p0AjM (18, 0.35): схема без героя.
-- BV3ZdK56r6A (62, 1.19) и S0a1HfFs_8c (68, 1.31): должность без приговора и цитата без имени дают лишь медиану.
+- jekrry8wKb4 (2), ohya5jdPX_A (6), _z6_a7AgXg4 (8), Kk-s8xmMBCg (8), vKA9rknNj0U (9): шорты 'Feds Say' по делам без приговора.
+- hU3u31p0AjM (20, 0.37) и 5H2dkkzRCW8 (17, 0.89): схема без героя.
 
 ## Fix
-Не брать темы без героя и приговора; в каждом шорте — человек, сумма и срок.
+Проверить, какое видео отвечает на запрос 'devin johnson' (32 показа) и выпустить по нему шорт со сроком в заголовке.
