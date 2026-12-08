@@ -1,0 +1,49 @@
+{
+ "title": "Clase's Counts Carry Up to 65 Years #shorts",
+ "template": "number math · trailer",
+ "lines": [
+  {
+   "say": "Sixty-five years. That is what the statutory maximums add up to for Eh-man-yoo-el Clah-seh after his conviction.",
+   "tone": "hype",
+   "show": "65 years. That is what the statutory maximums add up to for Emmanuel Clase after his conviction.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_max.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "CLASE · STATUTORY MAXIMUMS",
+    "number": "65 YEARS",
+    "label": "NOT A SENTENCE|A JUDGE DECIDES"
+   }
+  },
+  {
+   "say": "Twenty years for each fraud conspiracy count, five for bribery, twenty for money laundering.",
+   "tone": "normal",
+   "show": "20 years for each fraud conspiracy count, 5 for bribery, 20 for money laundering.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_02.mp4",
+    "from": 6.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   }
+  },
+  {
+   "say": "No sentencing date has been reported. Both pitchers were free on bond.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/cbs_verdict_02.mp4",
+    "from": 3.0,
+    "label": "Source: CBS News · verdict-day video posted Dec 7, 2026"
+   }
+  },
+  {
+   "say": "Full story on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

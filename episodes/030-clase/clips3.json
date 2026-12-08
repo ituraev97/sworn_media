@@ -1,0 +1,110 @@
+[
+ {
+  "name": "wlwt_indict_01",
+  "src": "-uscvWjM1lE",
+  "start": "0:00",
+  "end": "0:35"
+ },
+ {
+  "name": "wlwt_indict_02",
+  "src": "-uscvWjM1lE",
+  "start": "0:35",
+  "end": "1:04"
+ },
+ {
+  "name": "wins_trialdate_01",
+  "src": "0zCjC5LmRj0",
+  "start": "0:00",
+  "end": "0:38"
+ },
+ {
+  "name": "news5_verdict_01",
+  "src": "zLZUs5f4rX8",
+  "start": "0:00",
+  "end": "0:30"
+ },
+ {
+  "name": "ap_spring_01",
+  "src": "tpILmgd1lOo",
+  "start": "0:00",
+  "end": "0:55"
+ },
+ {
+  "name": "ap_spring_02",
+  "src": "tpILmgd1lOo",
+  "start": "0:55",
+  "end": "1:49"
+ },
+ {
+  "name": "espn_indict_x_01",
+  "src": "wQSM4fYzlDw",
+  "start": "5:15",
+  "end": "6:00"
+ },
+ {
+  "name": "espn_indict_x_02",
+  "src": "wQSM4fYzlDw",
+  "start": "6:00",
+  "end": "6:34"
+ },
+ {
+  "name": "fox_verdict_x_01",
+  "src": "sfS6KdZaHDk",
+  "start": "4:10",
+  "end": "5:00"
+ },
+ {
+  "name": "fox_verdict_x_02",
+  "src": "sfS6KdZaHDk",
+  "start": "5:00",
+  "end": "5:50"
+ },
+ {
+  "name": "fox_verdict_x_03",
+  "src": "sfS6KdZaHDk",
+  "start": "5:50",
+  "end": "6:40"
+ },
+ {
+  "name": "fox_verdict_x_04",
+  "src": "sfS6KdZaHDk",
+  "start": "6:40",
+  "end": "7:30"
+ },
+ {
+  "name": "fox_verdict_x_05",
+  "src": "sfS6KdZaHDk",
+  "start": "7:30",
+  "end": "8:20"
+ },
+ {
+  "name": "fox_verdict_x_06",
+  "src": "sfS6KdZaHDk",
+  "start": "8:20",
+  "end": "9:10"
+ },
+ {
+  "name": "fox_indict_x_01",
+  "src": "YHC1sbdbKyQ",
+  "start": "2:30",
+  "end": "3:20"
+ },
+ {
+  "name": "fox_indict_x_02",
+  "src": "YHC1sbdbKyQ",
+  "start": "3:20",
+  "end": "4:10"
+ },
+ {
+  "name": "fox_indict_x_03",
+  "src": "YHC1sbdbKyQ",
+  "start": "4:10",
+  "end": "5:00"
+ },
+ {
+  "name": "fox_indict_x_04",
+  "src": "YHC1sbdbKyQ",
+  "start": "5:00",
+  "end": "5:50"
+ }
+]

@@ -1,0 +1,1489 @@
+{
+ "label": "SWORN 030 · EMMANUEL CLASE, PITCHES IN THE DIRT",
+ "lines": [
+  {
+   "say": "December seventh, twenty twenty-six. A federal jury in Brooklyn finds Cleveland Guardians pitcher Eh-man-yoo-el Clah-seh guilty on all four counts. Wire fraud conspiracy. Honest services wire fraud conspiracy. Conspiracy to influence sporting contests by bribery. And money laundering conspiracy.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "December seventh, 2026. A federal jury in Brooklyn finds Cleveland Guardians pitcher Emmanuel Clase guilty on all four counts. Wire fraud conspiracy. Honest services wire fraud conspiracy. Conspiracy to influence sporting contests by bribery. And money laundering conspiracy.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/nbc_verdict_01.mp4",
+    "from": 0.0,
+    "label": "Source: NBC News · verdict-day video posted Dec 7, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbc_verdict_02.mp4",
+      "from": 0.0,
+      "label": "Source: NBC News · verdict-day video posted Dec 7, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbc_verdict_03.mp4",
+      "from": 0.0,
+      "label": "Source: NBC News · verdict-day video posted Dec 7, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "His teammate, Luis Or-teez, is found guilty on one count, money laundering conspiracy. The jury finds him not guilty on the other three. Prosecutors said Clah-seh threw pitches into the dirt on purpose, so bettors won at least four hundred thousand dollars.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "His teammate, Luis Ortiz, is found guilty on one count, money laundering conspiracy. The jury finds him not guilty on the other three. Prosecutors said Clase threw pitches into the dirt on purpose, so bettors won at least $400,000.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/abc_verdict_01.mp4",
+    "from": 0.0,
+    "label": "Source: ABC News · verdict-day video posted Dec 7, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wkyc_verdict_01.mp4",
+      "from": 0.0,
+      "label": "Source: WKYC Channel 3 · video posted Dec 7, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbcla_verdict_01.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Los Angeles · video posted Dec 7, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Here is how the grand jury's indictment opens. It says the two pitchers \"conspired with bettors to rig pitches in professional baseball games.\" The jury convicted Clah-seh on every count. It acquitted Or-teez on three of four.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Here is how the grand jury's indictment opens. It says the two pitchers \"conspired with bettors to rig pitches in professional baseball games.\" The jury convicted Clase on every count. It acquitted Ortiz on three of four.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p01.jpg",
+    "pan": [
+     0.431,
+     0.491
+    ],
+    "hl": [
+     0.0,
+     0.5017,
+     1.0,
+     0.2989
+    ],
+    "kicker": "INDICTMENT · UNSEALED NOV 9, 2025",
+    "title": "“…conspired with bettors to rig pitches…”",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_03.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_04.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "How do you rig a pitch? Who paid? And what did the jury hear? This is the case, from the court record.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "How do you rig a pitch? Who paid? And what did the jury hear? This is the case, from the court record.",
+   "scene": {
+    "type": "title",
+    "kicker": "SWORN · CASE 030 · VERDICT",
+    "title": "Pitches in the Dirt|Clase and Ortiz",
+    "sub": "United States v. Clase de la Cruz and Ortiz Ribera · Eastern District of New York"
+   },
+   "cuts": [
+    {
+     "at": 0.4,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_x_01.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    },
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_x_02.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter one. The closer.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter one. The closer.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_x_05.mp4",
+    "from": 0.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   }
+  },
+  {
+   "say": "Eh-man-yoo-el Clah-seh was one of the best relief pitchers in baseball. ESPN describes him as a three-time All-Star and a two-time winner of the Mariano Ree-veh-rah Award, given to the top reliever in each league. A closer is the pitcher who comes in at the end to finish a close game.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Emmanuel Clase was one of the best relief pitchers in baseball. ESPN describes him as a three-time All-Star and a two-time winner of the Mariano Rivera Award, given to the top reliever in each league. A closer is the pitcher who comes in at the end to finish a close game.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/espn_indict_01.mp4",
+    "from": 0.0,
+    "label": "Source: ESPN · video posted Nov 10, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_02.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_03.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_04.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "He was a star, and he was paid like one. ESPN reported that he had earned more than thirteen million dollars in a seven-year career. Then, in July twenty twenty-five, Major League Baseball put him on leave.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "He was a star, and he was paid like one. ESPN reported that he had earned more than thirteen million dollars in a seven-year career. Then, in July 2025, Major League Baseball put him on leave.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/espn_indict_05.mp4",
+    "from": 0.0,
+    "label": "Source: ESPN · video posted Nov 10, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_06.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_07.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On November ninth, twenty twenty-five, the U.S. Attorney's Office in Brooklyn announced an indictment. Clah-seh and Or-teez were charged with wire fraud conspiracy, honest services wire fraud conspiracy, conspiracy to influence sporting contests by bribery, and money laundering conspiracy.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On November ninth, 2025, the U.S. Attorney's Office in Brooklyn announced an indictment. Clase and Ortiz were charged with wire fraud conspiracy, honest services wire fraud conspiracy, conspiracy to influence sporting contests by bribery, and money laundering conspiracy.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_a.jpg",
+    "pan": [
+     0.02,
+     0.08
+    ],
+    "hl": [
+     0.0,
+     0.0743,
+     1.0,
+     0.3316
+    ],
+    "kicker": "U.S. ATTORNEY · EASTERN DISTRICT OF NEW YORK · NOV 9, 2025",
+    "title": "Two MLB players charged",
+    "src": "U.S. Attorney's Office, E.D.N.Y. release, Nov. 9, 2025 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbc_indict_02.mp4",
+      "from": 0.0,
+      "label": "Source: NBC News · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbc_indict_03.mp4",
+      "from": 0.0,
+      "label": "Source: NBC News · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Or-teez was arrested that day in Boston. The release said Clah-seh was not in U.S. custody. Both men went to trial. Both were free on bond when the jury came back.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Ortiz was arrested that day in Boston. The release said Clase was not in U.S. custody. Both men went to trial. Both were free on bond when the jury came back.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/espnmlb_plea_01.mp4",
+    "from": 0.0,
+    "label": "Source: ESPN MLB · video posted Nov 12, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espnmlb_plea_02.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN MLB · video posted Nov 12, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espnmlb_plea_03.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN MLB · video posted Nov 12, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter two. The pitches.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter two. The pitches.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_x_04.mp4",
+    "from": 0.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   }
+  },
+  {
+   "say": "How can anyone bet on one pitch? Sportsbooks offer proposition bets, called prop bets, on single moments inside a game. The indictment says the betting platforms offered wagers on whether a pitch would be a ball, and on whether it would be faster or slower than a set speed, such as ninety-four point nine five miles an hour.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "How can anyone bet on one pitch? Sportsbooks offer proposition bets, called prop bets, on single moments inside a game. The indictment says the betting platforms offered wagers on whether a pitch would be a ball, and on whether it would be faster or slower than a set speed, such as 94.95 miles an hour.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p05.jpg",
+    "pan": [
+     0.417,
+     0.477
+    ],
+    "hl": [
+     0.0,
+     0.5405,
+     1.0,
+     0.192
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 15",
+    "title": "“…faster than 94.95 mph”",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.45,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espnmlb_indict_01.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN MLB · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.633,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espnmlb_indict_02.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN MLB · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.817,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espnmlb_indict_03.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN MLB · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says that, beginning in or around May twenty twenty-three, Clah-seh agreed in advance with a bettor on specific pitches. Usually, it says, they agreed he would throw balls instead of strikes, and slower sliders instead of faster cutters. Often, the first pitch of an at-bat.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment says that, beginning in or around May 2023, Clase agreed in advance with a bettor on specific pitches. Usually, it says, they agreed he would throw balls instead of strikes, and slower sliders instead of faster cutters. Often, the first pitch of an at-bat.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p05.jpg",
+    "pan": [
+     0.182,
+     0.242
+    ],
+    "hl": [
+     0.0,
+     0.2724,
+     1.0,
+     0.2592
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 14",
+    "title": "Balls, not strikes. Sliders, not cutters.",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.45,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_indict_01.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+     }
+    },
+    {
+     "at": 0.633,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_indict_02.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+     }
+    },
+    {
+     "at": 0.817,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_indict_03.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Here is one example the indictment gives. June third, twenty twenty-three, against the Minnesota Twins. After advance information from Clah-seh, it says, bettors won about thirty-eight thousand dollars. The indictment includes a video screenshot of the pitch, with the ball in a red box. It says Clah-seh threw it slower than ninety-four point nine five and into the dirt, well before home plate.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Here is one example the indictment gives. June third, 2023, against the Minnesota Twins. After advance information from Clase, it says, bettors won about $38,000. The indictment includes a video screenshot of the pitch, with the ball in a red box. It says Clase threw it slower than 94.95 and into the dirt, well before home plate.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p06.jpg",
+    "pan": [
+     0.17,
+     0.23
+    ],
+    "hl": [
+     0.0,
+     0.2,
+     1.0,
+     0.38
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 16",
+    "title": "Twins game, June 3, 2023: about $38,000 won",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/news5_indict_01.mp4",
+      "from": 0.0,
+      "label": "Source: News 5 Cleveland · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/news5_indict_02.mp4",
+      "from": 0.0,
+      "label": "Source: News 5 Cleveland · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Four days later, June seventh, against the Boston Red Sox: about fifty-eight thousand dollars. Again a pitch low in the dirt, again a screenshot with the ball boxed in red.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Four days later, June seventh, against the Boston Red Sox: about $58,000. Again a pitch low in the dirt, again a screenshot with the ball boxed in red.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p07.jpg",
+    "pan": [
+     0.045,
+     0.105
+    ],
+    "hl": [
+     0.0,
+     0.09,
+     1.0,
+     0.35
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 17",
+    "title": "Red Sox game, June 7, 2023: about $58,000 won",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wlwt_indict_01.mp4",
+      "from": 0.0,
+      "label": "Source: WLWT · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wlwt_indict_02.mp4",
+      "from": 0.0,
+      "label": "Source: WLWT · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says that, with Clah-seh's knowledge and approval, bettors placed over a hundred pitch bets and parlays on his pitches, at online sportsbooks.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment says that, with Clase's knowledge and approval, bettors placed over a hundred pitch bets and parlays on his pitches, at online sportsbooks.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/tmz_arrest_01.mp4",
+    "from": 0.0,
+    "label": "Source: TMZ · video posted Nov 14, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_x_01.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment also describes parlays, bets that combine several wagers into one. It says one bettor placed about sixteen parlay bets in which one leg was that eight specific Clah-seh pitches would be a ball. About seven of the eight pitches came in. The eighth failed only because the batter swung.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment also describes parlays, bets that combine several wagers into one. It says one bettor placed about sixteen parlay bets in which one leg was that eight specific Clase pitches would be a ball. About seven of the eight pitches came in. The eighth failed only because the batter swung.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p12.jpg",
+    "pan": [
+     0.538,
+     0.598
+    ],
+    "hl": [
+     0.0,
+     0.6616,
+     1.0,
+     0.1928
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 26",
+    "title": "Eight pitches, about seven came in",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_indict_x_02.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_indict_x_03.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says some of the contact happened during games, which MLB rules forbid. It says that on May seventeenth, twenty twenty-five, at about eight twenty-four in the evening, Clah-seh texted a bettor asking if he was ready. The bettor answered, \"But of course.\" About ten minutes later, it says, bettors won about ten thousand dollars on a pitch Clah-seh threw low into the dirt.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment says some of the contact happened during games, which MLB rules forbid. It says that on May seventeenth, 2025, at about eight twenty-four in the evening, Clase texted a bettor asking if he was ready. The bettor answered, \"But of course.\" About ten minutes later, it says, bettors won about ten thousand dollars on a pitch Clase threw low into the dirt.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_indict_x_04.mp4",
+    "from": 0.0,
+    "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_01.mp4",
+      "from": 6.1,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_02.mp4",
+      "from": 6.1,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On May nineteenth, twenty twenty-three, in New York against the Mets, the indictment says Clah-seh gave a bettor advance word on one pitch. Bettors wagered it would be faster than ninety-four point nine five, and won about twenty-seven thousand dollars.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On May nineteenth, 2023, in New York against the Mets, the indictment says Clase gave a bettor advance word on one pitch. Bettors wagered it would be faster than 94.95, and won about twenty-seven thousand dollars.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/abc_trial_01.mp4",
+    "from": 0.0,
+    "label": "Source: ABC News · video posted Nov 5, 2026 (trial underway)"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/abc_trial_02.mp4",
+      "from": 0.0,
+      "label": "Source: ABC News · video posted Nov 5, 2026 (trial underway)"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ap_trial_01.mp4",
+      "from": 0.0,
+      "label": "Source: AP Archive · video posted Nov 7, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter three. The money.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter three. The money.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_x_01.mp4",
+    "from": 3.69,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   }
+  },
+  {
+   "say": "In April twenty twenty-five, the indictment says, Clah-seh began asking for bribes and kickbacks. On April twelfth, it says, bettors won about fifteen thousand dollars. The next day, Clah-seh asked a bettor by text whether he had been able to wager anything, and told him to send some of it to the Dominican Republic.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In April 2025, the indictment says, Clase began asking for bribes and kickbacks. On April twelfth, it says, bettors won about fifteen thousand dollars. The next day, Clase asked a bettor by text whether he had been able to wager anything, and told him to send some of it to the Dominican Republic.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p08.jpg",
+    "pan": [
+     0.0,
+     0.06
+    ],
+    "hl": [
+     0.0,
+     0.04,
+     1.0,
+     0.36
+    ],
+    "kicker": "INDICTMENT · PARAGRAPHS 18–19",
+    "title": "April 12, 2025: about $15,000 won",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_03.mp4",
+      "from": 6.1,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_04.mp4",
+      "from": 6.1,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment quotes Clah-seh's instruction, translated from Spanish. \"Send it as if it were someone else.\" And it says he told the bettor the money was \"for repairs at the country house.\"",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "The indictment quotes Clase's instruction, translated from Spanish. \"Send it as if it were someone else.\" And it says he told the bettor the money was \"for repairs at the country house.\"",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p08.jpg",
+    "pan": [
+     0.337,
+     0.397
+    ],
+    "hl": [
+     0.0,
+     0.444,
+     1.0,
+     0.2254
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 19 · TRANSLATED FROM SPANISH",
+    "title": "“…as if it were someone else.”",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_05.mp4",
+      "from": 5.94,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_06.mp4",
+      "from": 5.94,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In total, the Justice Department said, the pitches Clah-seh rigged let his co-conspirator bettors win at least four hundred thousand dollars in fraudulent wagers. The bettors defrauded the sportsbooks, prosecutors said. Prosecutors named the sportsbooks, the league and the team as the victims.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In total, the Justice Department said, the pitches Clase rigged let his co-conspirator bettors win at least $400,000 in fraudulent wagers. The bettors defrauded the sportsbooks, prosecutors said. Prosecutors named the sportsbooks, the league and the team as the victims.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_b.jpg",
+    "pan": [
+     0.262,
+     0.322
+    ],
+    "hl": [
+     0.0,
+     0.4155,
+     1.0,
+     0.1331
+    ],
+    "kicker": "U.S. ATTORNEY · NOV 9, 2025",
+    "title": "“…at least $400,000 in fraudulent wagers.”",
+    "src": "U.S. Attorney's Office, E.D.N.Y. release, Nov. 9, 2025 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_07.mp4",
+      "from": 5.94,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbc_indict_01.mp4",
+      "from": 0.0,
+      "label": "Source: NBC News · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter four. The second pitcher.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter four. The second pitcher.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_x_05.mp4",
+    "from": 2.67,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   }
+  },
+  {
+   "say": "In June twenty twenty-five, the indictment says, Luis Or-teez, a starting pitcher, joined in. Prosecutors said he agreed with Clah-seh to throw a ball on a first pitch in exchange for about five thousand dollars, and that Clah-seh was to get another five thousand dollars for arranging it.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In June 2025, the indictment says, Luis Ortiz, a starting pitcher, joined in. Prosecutors said he agreed with Clase to throw a ball on a first pitch in exchange for about five thousand dollars, and that Clase was to get another five thousand dollars for arranging it.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ap_trial_02.mp4",
+    "from": 0.0,
+    "label": "Source: AP Archive · video posted Nov 7, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ap_spring_01.mp4",
+      "from": 0.0,
+      "label": "Source: AP Archive · video posted Feb 23, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ap_spring_02.mp4",
+      "from": 0.0,
+      "label": "Source: AP Archive · video posted Feb 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says that on June fifteenth, against the Seattle Mariners, that pitch was a ball. Bettors wagered about thirteen thousand dollars and were paid about twenty-six thousand.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment says that on June fifteenth, against the Seattle Mariners, that pitch was a ball. Bettors wagered about thirteen thousand dollars and were paid about twenty-six thousand.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p14.jpg",
+    "pan": [
+     0.048,
+     0.108
+    ],
+    "hl": [
+     0.0,
+     0.2062,
+     1.0,
+     0.1246
+    ],
+    "kicker": "INDICTMENT · PARAGRAPHS 31–33",
+    "title": "June 15, 2025: Ortiz's first pitch of the second inning",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/abc_trial_01.mp4",
+      "from": 6.33,
+      "label": "Source: ABC News · video posted Nov 5, 2026 (trial underway)"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/abc_trial_02.mp4",
+      "from": 6.33,
+      "label": "Source: ABC News · video posted Nov 5, 2026 (trial underway)"
+     }
+    }
+   ]
+  },
+  {
+   "say": "A few days later, the indictment says, Clah-seh sent Or-teez an audio message about how to explain the money. It quotes him, translated from Spanish. \"Tell him that this is payment for a horse. Payment for a horse. You got that?\" It says Or-teez answered, \"Okay, perfect.\"",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "A few days later, the indictment says, Clase sent Ortiz an audio message about how to explain the money. It quotes him, translated from Spanish. \"Tell him that this is payment for a horse. Payment for a horse. You got that?\" It says Ortiz answered, \"Okay, perfect.\"",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p16.jpg",
+    "pan": [
+     0.249,
+     0.309
+    ],
+    "hl": [
+     0.0,
+     0.3731,
+     1.0,
+     0.1926
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 36 · TRANSLATED FROM SPANISH",
+    "title": "“Payment for a horse.”",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbc_indict_02.mp4",
+      "from": 4.92,
+      "label": "Source: NBC News · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbc_indict_03.mp4",
+      "from": 4.92,
+      "label": "Source: NBC News · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says that on June twenty-seventh, bank security cameras captured Clah-seh withdrawing about fifty thousand dollars in cash. It says he gave about fifteen thousand to a bettor, who deposited it back at the same branch about an hour later. That day, against the St. Louis Cardinals, the indictment says, Or-teez threw a ball in the dirt.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment says that on June twenty-seventh, bank security cameras captured Clase withdrawing about $50,000 in cash. It says he gave about fifteen thousand to a bettor, who deposited it back at the same branch about an hour later. That day, against the St. Louis Cardinals, the indictment says, Ortiz threw a ball in the dirt.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p17.jpg",
+    "pan": [
+     0.0,
+     0.006
+    ],
+    "hl": [
+     0.0,
+     0.1375,
+     1.0,
+     0.0573
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 38",
+    "title": "Bank cameras, June 27, 2025: $50,000 in cash",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ap_trial_01.mp4",
+      "from": 6.33,
+      "label": "Source: AP Archive · video posted Nov 7, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espnmlb_indict_01.mp4",
+      "from": 5.27,
+      "label": "Source: ESPN MLB · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.833,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espnmlb_indict_02.mp4",
+      "from": 5.27,
+      "label": "Source: ESPN MLB · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says bettors wagered about eighteen thousand dollars that the pitch would be a ball, and were paid about thirty-seven thousand. It shows a screenshot of the pitch in the ground. In all, prosecutors said, the bettors won at least sixty thousand dollars on Or-teez's two pitches. The jury later acquitted Or-teez on three of the four counts.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment says bettors wagered about eighteen thousand dollars that the pitch would be a ball, and were paid about thirty-seven thousand. It shows a screenshot of the pitch in the ground. In all, prosecutors said, the bettors won at least $60,000 on Ortiz's two pitches. The jury later acquitted Ortiz on three of the four counts.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p17.jpg",
+    "pan": [
+     0.46,
+     0.52
+    ],
+    "hl": [
+     0.0,
+     0.57,
+     1.0,
+     0.22
+    ],
+    "kicker": "INDICTMENT · PARAGRAPHS 39–40",
+    "title": "June 27, 2025: the pitch in the dirt",
+    "src": "Indictment, U.S. v. Clase de la Cruz and Ortiz Ribera, No. 1:25-cr-00346 (E.D.N.Y.), Dkt. 1, filed Nov. 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espnmlb_indict_03.mp4",
+      "from": 5.27,
+      "label": "Source: ESPN MLB · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_indict_01.mp4",
+      "from": 4.48,
+      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Why would a pitcher with a multimillion-dollar contract take that risk? Prosecutor Eric Silver-burg told the jury that Clah-seh began asking for kickbacks about two years into the scheme, and cited his finances in April twenty twenty-five. \"He was cash-strapped,\" Silver-burg said. The defense did not accept that picture.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Why would a pitcher with a multimillion-dollar contract take that risk? Prosecutor Eric Silverberg told the jury that Clase began asking for kickbacks about two years into the scheme, and cited his finances in April 2025. \"He was cash-strapped,\" Silverberg said. The defense did not accept that picture.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_indict_02.mp4",
+    "from": 4.48,
+    "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_indict_03.mp4",
+      "from": 4.48,
+      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/news5_indict_01.mp4",
+      "from": 6.66,
+      "label": "Source: News 5 Cleveland · video posted Nov 10, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter five. The trial.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter five. The trial.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_x_06.mp4",
+    "from": 0.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   }
+  },
+  {
+   "say": "The trial began in Brooklyn on November fourth. Prosecutors argued the pitches were rigged for money. The defense argued they were not. It lasted about a month.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The trial began in Brooklyn on November fourth. Prosecutors argued the pitches were rigged for money. The defense argued they were not. It lasted about a month.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ap_trial_02.mp4",
+    "from": 7.37,
+    "label": "Source: AP Archive · video posted Nov 7, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ap_spring_01.mp4",
+      "from": 7.37,
+      "label": "Source: AP Archive · video posted Feb 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutors showed jurors text messages, betting records, video of pitches, and bank photos. Witnesses who had bet on the pitches testified. One, according to reporting from the trial, said he won nearly every time he bet on the tips. A Draft Kings investigator testified about activity on accounts used at Clah-seh's home, though the data did not show who placed the bets.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Prosecutors showed jurors text messages, betting records, video of pitches, and bank photos. Witnesses who had bet on the pitches testified. One, according to reporting from the trial, said he won nearly every time he bet on the tips. A DraftKings investigator testified about activity on accounts used at Clase's home, though the data did not show who placed the bets.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/news5_indict_02.mp4",
+    "from": 6.66,
+    "label": "Source: News 5 Cleveland · video posted Nov 10, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wlwt_indict_01.mp4",
+      "from": 3.75,
+      "label": "Source: WLWT · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wlwt_indict_02.mp4",
+      "from": 3.75,
+      "label": "Source: WLWT · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/tmz_arrest_01.mp4",
+      "from": 5.81,
+      "label": "Source: TMZ · video posted Nov 14, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The defense said the story was wrong. Clah-seh's lawyer, Michael Feh-rah-rah, told the jury that the government's claims were \"ridiculous.\" He said an associate of Clah-seh, Eh-nock Pay-nyah, had cooked up the betting for himself, and he called it \"all Eh-nock Pay-nyah's scheme to take advantage of his relationship to Eh-man-yoo-el.\"",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The defense said the story was wrong. Clase's lawyer, Michael Ferrara, told the jury that the government's claims were \"ridiculous.\" He said an associate of Clase, Enoc Pena, had cooked up the betting for himself, and he called it \"all Enoc Pena's scheme to take advantage of his relationship to Emmanuel.\"",
+   "scene": {
+    "type": "clip",
+    "file": "footage/espn_indict_x_01.mp4",
+    "from": 5.81,
+    "label": "Source: ESPN · video posted Nov 10, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/espn_indict_x_02.mp4",
+      "from": 0.0,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_indict_x_01.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_indict_x_02.mp4",
+      "from": 6.1,
+      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The defense also said the code words in the texts, like rooster and chicken, were about cockfighting, which is legal in the Dominican Republic. Prosecutors said the words were code for the pitches to bet on. The jury had to choose.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The defense also said the code words in the texts, like rooster and chicken, were about cockfighting, which is legal in the Dominican Republic. Prosecutors said the words were code for the pitches to bet on. The jury had to choose.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_x_03.mp4",
+    "from": 0.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_x_04.mp4",
+      "from": 2.67,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_x_05.mp4",
+      "from": 5.73,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "For Or-teez, prosecutors pointed to one text. His wife wrote, \"delete the evidence,\" hours after the June twenty-seventh game, according to what was said in court. The government has not alleged that Or-teez deleted his texts. His lawyer, Liz Geh-deez, said two pitches in the dirt \"are not proof of a conspiracy.\"",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "For Ortiz, prosecutors pointed to one text. His wife wrote, \"delete the evidence,\" hours after the June twenty-seventh game, according to what was said in court. The government has not alleged that Ortiz deleted his texts. His lawyer, Liz Geddes, said two pitches in the dirt \"are not proof of a conspiracy.\"",
+   "scene": {
+    "type": "clip",
+    "file": "footage/abc_trial_02.mp4",
+    "from": 10.17,
+    "label": "Source: ABC News · video posted Nov 5, 2026 (trial underway)"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ap_trial_01.mp4",
+      "from": 11.22,
+      "label": "Source: AP Archive · video posted Nov 7, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ap_trial_02.mp4",
+      "from": 13.77,
+      "label": "Source: AP Archive · video posted Nov 7, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ap_spring_01.mp4",
+      "from": 13.77,
+      "label": "Source: AP Archive · video posted Feb 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutor Sean Sherman spent four hours on his summation. He called Clah-seh the heart of the scheme. \"He is the lynchpin,\" Sherman said. And he told the jury that the two pitchers, quote, \"cheated their team, the league and the fans that wanted a fair game.\"",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Prosecutor Sean Sherman spent four hours on his summation. He called Clase the heart of the scheme. \"He is the lynchpin,\" Sherman said. And he told the jury that the two pitchers, quote, \"cheated their team, the league and the fans that wanted a fair game.\"",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ap_spring_02.mp4",
+    "from": 7.37,
+    "label": "Source: AP Archive · video posted Feb 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/abc_trial_01.mp4",
+      "from": 10.17,
+      "label": "Source: ABC News · video posted Nov 5, 2026 (trial underway)"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/abc_trial_02.mp4",
+      "from": 16.37,
+      "label": "Source: ABC News · video posted Nov 5, 2026 (trial underway)"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The defense had a different picture. Feh-rah-rah compared Clah-seh to Shohei Oh-tah-nee, whose former interpreter, ESPN reported, stole millions from him. Clah-seh, Feh-rah-rah said, was a target, and Pay-nyah had built a friendship to use him. It was the story the jury had to weigh against the pitches, the texts, and the money.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The defense had a different picture. Ferrara compared Clase to Shohei Ohtani, whose former interpreter, ESPN reported, stole millions from him. Clase, Ferrara said, was a target, and Pena had built a friendship to use him. It was the story the jury had to weigh against the pitches, the texts, and the money.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_x_01.mp4",
+    "from": 6.36,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_x_02.mp4",
+      "from": 3.69,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_x_03.mp4",
+      "from": 6.46,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter six. The verdict.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter six. The verdict.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_x_02.mp4",
+    "from": 11.72,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   }
+  },
+  {
+   "say": "The jury deliberated for just over two days. On Monday, December seventh, Judge Kiyo Mat-soo-moh-toh read the verdict. Clah-seh: guilty on all four counts. Or-teez: guilty of money laundering conspiracy, not guilty on the other three. And a third man, Robinson Vahs-kez, was found guilty of wire fraud conspiracy.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "The jury deliberated for just over two days. On Monday, December seventh, Judge Kiyo Matsumoto read the verdict. Clase: guilty on all four counts. Ortiz: guilty of money laundering conspiracy, not guilty on the other three. And a third man, Robinson Vasquez, was found guilty of wire fraud conspiracy.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_05.mp4",
+    "from": 0.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbc_verdict_01.mp4",
+      "from": 6.2,
+      "label": "Source: NBC News · verdict-day video posted Dec 7, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbc_verdict_02.mp4",
+      "from": 6.2,
+      "label": "Source: NBC News · verdict-day video posted Dec 7, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbc_verdict_03.mp4",
+      "from": 6.2,
+      "label": "Source: NBC News · verdict-day video posted Dec 7, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "What can Clah-seh face? The statutory maximums in the release are twenty years for each of the two fraud conspiracy counts, five years for the bribery count, and twenty years for money laundering. Added up, sixty-five years. A judge decides the actual sentence, and no sentencing date has been reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "What can Clase face? The statutory maximums in the release are twenty years for each of the two fraud conspiracy counts, five years for the bribery count, and twenty years for money laundering. Added up, 65 years. A judge decides the actual sentence, and no sentencing date has been reported.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_d.jpg",
+    "pan": [
+     0.247,
+     0.307
+    ],
+    "hl": [
+     0.0,
+     0.1414,
+     1.0,
+     0.6514
+    ],
+    "kicker": "U.S. ATTORNEY · NOV 9, 2025 · MAXIMUM PENALTIES",
+    "title": "Statutory maximums, not a sentence",
+    "src": "U.S. Attorney's Office, E.D.N.Y. release, Nov. 9, 2025 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/cbs_verdict_02.mp4",
+      "from": 0.0,
+      "label": "Source: CBS News · verdict-day video posted Dec 7, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/abc_verdict_01.mp4",
+      "from": 6.59,
+      "label": "Source: ABC News · verdict-day video posted Dec 7, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "U.S. Attorney Joseph No-chel-uh said the men \"betrayed our great national pastime.\" Or-teez's lawyer said the jury \"completely rejected the government's allegations that Luis Or-teez ever threw a rigged pitch,\" and that he will fight the money laundering conviction.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "U.S. Attorney Joseph Nocella said the men \"betrayed our great national pastime.\" Ortiz's lawyer said the jury \"completely rejected the government's allegations that Luis Ortiz ever threw a rigged pitch,\" and that he will fight the money laundering conviction.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wkyc_verdict_01.mp4",
+    "from": 6.59,
+    "label": "Source: WKYC Channel 3 · video posted Dec 7, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nbcla_verdict_01.mp4",
+      "from": 6.59,
+      "label": "Source: NBC Los Angeles · video posted Dec 7, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/news5_verdict_01.mp4",
+      "from": 0.0,
+      "label": "Source: News 5 Cleveland · video posted Dec 7, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Major League Baseball said it will monitor the sentencing process and continue its efforts to protect the integrity of the game. Both pitchers have been on leave since July twenty twenty-five, MLB.com reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Major League Baseball said it will monitor the sentencing process and continue its efforts to protect the integrity of the game. Both pitchers have been on leave since July 2025, MLB.com reported.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_02.mp4",
+    "from": 0.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_03.mp4",
+      "from": 4.36,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_04.mp4",
+      "from": 4.36,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So here is where it stands. Prosecutors cited at least eighteen pitches. A jury convicted Clah-seh on all four counts and Or-teez on one, and a federal judge in Brooklyn will decide what comes next.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "So here is where it stands. Prosecutors cited at least eighteen pitches. A jury convicted Clase on all four counts and Ortiz on one, and a federal judge in Brooklyn will decide what comes next.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_x_04.mp4",
+    "from": 9.13,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_x_05.mp4",
+      "from": 12.19,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fox_verdict_x_06.mp4",
+      "from": 2.67,
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "A pitch is one of the smallest events in sports. Is a sentence of years the right answer when it is rigged for money? Tell us what you think in the comments.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "A pitch is one of the smallest events in sports. Is a sentence of years the right answer when it is rigged for money? Tell us what you think in the comments.",
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}

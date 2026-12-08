@@ -1,0 +1,61 @@
+{
+ "title": "\"Payment for a Horse\": Indictment Quotes Clase Audio #shorts",
+ "template": "document-led · indictment quote",
+ "lines": [
+  {
+   "say": "Payment for a horse. That is what the indictment says Eh-man-yoo-el Clah-seh told teammate Luis Or-teez to say about the money.",
+   "tone": "hype",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_horse.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · TRANSLATED FROM SPANISH",
+    "number": "“A HORSE”",
+    "label": "WHAT THE MONEY WAS FOR"
+   },
+   "show": "Payment for a horse. That is what the indictment says Emmanuel Clase told teammate Luis Ortiz to say about the money."
+  },
+  {
+   "say": "The indictment says bettors agreed to pay Or-teez about five thousand dollars to throw one ball.",
+   "tone": "normal",
+   "show": "The indictment says bettors agreed to pay Ortiz about $5,000 to throw one ball.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/espnmlb_plea_01.mp4",
+    "from": 5.0,
+    "label": "Source: ESPN MLB · video posted Nov 12, 2025"
+   }
+  },
+  {
+   "say": "It says Clah-seh told him, if asked, say it was payment for a horse.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/espn_indict_02.mp4",
+    "from": 6.0,
+    "label": "Source: ESPN · video posted Nov 10, 2025"
+   },
+   "show": "It says Clase told him, if asked, say it was payment for a horse."
+  },
+  {
+   "say": "A jury found Or-teez guilty of money laundering conspiracy. It acquitted him of the other three counts.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/news5_verdict_01.mp4",
+    "from": 2.0,
+    "label": "Source: News 5 Cleveland · video posted Dec 7, 2026"
+   },
+   "show": "A jury found Ortiz guilty of money laundering conspiracy. It acquitted him of the other three counts."
+  },
+  {
+   "say": "Would you believe the horse?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

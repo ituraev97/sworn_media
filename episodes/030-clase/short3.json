@@ -1,0 +1,60 @@
+{
+ "title": "$58,000 on One Pitch: Clase Indictment, Then a Guilty Verdict #shorts",
+ "template": "number-first · indictment screenshot",
+ "lines": [
+  {
+   "say": "Fifty-eight thousand dollars on one pitch. That is what the indictment says bettors won on a Clah-seh pitch in June twenty twenty-three.",
+   "tone": "hype",
+   "show": "$58,000 on one pitch. That is what the indictment says bettors won on a Clase pitch in June 2023.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_redsox.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "BOSTON RED SOX · JUNE 7, 2023",
+    "number": "$58,000",
+    "label": "ONE PITCH|CLASE INDICTMENT"
+   }
+  },
+  {
+   "say": "The indictment includes a video screenshot, the ball boxed in red, low in the dirt.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/espn_indict_03.mp4",
+    "from": 8.0,
+    "label": "Source: ESPN · video posted Nov 10, 2025"
+   }
+  },
+  {
+   "say": "It says bettors wagered the pitch would be a ball and slower than ninety-four point nine five.",
+   "tone": "normal",
+   "show": "It says bettors wagered the pitch would be a ball and slower than 94.95 mph.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/nbc_indict_01.mp4",
+    "from": 4.0,
+    "label": "Source: NBC News · video posted Nov 10, 2025"
+   }
+  },
+  {
+   "say": "On December seventh, a jury convicted Clah-seh on all four counts.",
+   "tone": "hype",
+   "show": "On December 7, a jury convicted Clase on all four counts.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/wkyc_verdict_01.mp4",
+    "from": 3.0,
+    "label": "Source: WKYC Channel 3 · video posted Dec 7, 2026"
+   }
+  },
+  {
+   "say": "Is one pitch ever just a pitch?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

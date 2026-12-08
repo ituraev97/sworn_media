@@ -1,0 +1,71 @@
+{
+ "title": "Emmanuel Clase Guilty on All 4 Counts: The Pitch Verdict #shorts",
+ "template": "number reveal (verdict, footage-led)",
+ "lines": [
+  {
+   "say": "A Brooklyn jury just convicted Guardians closer Eh-man-yoo-el Clah-seh on all four counts.",
+   "tone": "hype",
+   "show": "A Brooklyn jury just convicted Guardians closer Emmanuel Clase on all 4 counts.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_redsox.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "BROOKLYN JURY · DEC 7, 2026",
+    "number": "4 COUNTS",
+    "label": "CLASE: GUILTY|ORTIZ: GUILTY ON ONE"
+   }
+  },
+  {
+   "say": "Wire fraud conspiracy, bribery, money laundering.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/nbc_verdict_01.mp4",
+    "from": 4.0,
+    "label": "Source: NBC News · verdict-day video posted Dec 7, 2026"
+   }
+  },
+  {
+   "say": "Prosecutors said he threw pitches into the dirt so bettors won at least four hundred thousand dollars.",
+   "tone": "normal",
+   "show": "Prosecutors said he threw pitches into the dirt so bettors won at least $400,000.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/cbs_verdict_01.mp4",
+    "from": 5.0,
+    "label": "Source: CBS News · verdict-day video posted Dec 7, 2026"
+   }
+  },
+  {
+   "say": "His teammate Luis Or-teez was convicted on one count and acquitted on three.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/abc_verdict_01.mp4",
+    "from": 3.0,
+    "label": "Source: ABC News · verdict-day video posted Dec 7, 2026"
+   },
+   "show": "His teammate Luis Ortiz was convicted on one count and acquitted on three."
+  },
+  {
+   "say": "Clah-seh's statutory maximums add up to sixty-five years. A judge will set the sentence.",
+   "tone": "hype",
+   "show": "Clase's statutory maximums add up to 65 years. A judge will set the sentence.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fox_verdict_01.mp4",
+    "from": 8.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
+   }
+  },
+  {
+   "say": "Should a rigged pitch mean years in prison?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}
