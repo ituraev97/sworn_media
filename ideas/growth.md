@@ -1,6 +1,5 @@
-# FIX FIRST — automatic health check of this channel (2026-12-07)
+# FIX FIRST — automatic health check of this channel (2026-12-09)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
-- Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
 
 # DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
@@ -259,18 +258,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 4,980,007 | 32 min | Cam Stories TV (76,900 subs, 15 mo) | Scammers Return to Dealership After Buying 2 $150K Luxury Cars With Stolen Credit Cards & Fake ID | 3T1b9oEdYNU
-- 4,056,437 | 16 min | Rameshth Neekhra  (65,800 subs, 16 mo) | Finally Karma Caught Up to Bageshwar Baba? 😨 | 01cahdNSDB0
-- 1,801,715 | 9 min | Federal Desk (8,210 subs, 1 mo) | $53M Gone From A Small Illinois Town For 22 Years As 21 Audits Found Nothing | yVzpV_7nVZo
-- 405,474 | 24 min | Bodycam Rico (11,100 subs, 2 mo) | 3 Scammers Cashing $30,000 Fake Check Snitch on Each other After Getting Caught Red Handed | BsR9DdSAW_E
-- 350,008 | 20 min | Bodycam Rico (11,100 subs, 2 mo) | Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce | QJEONo4G17I
-- 327,378 | 28 min | Maroon Originals (19,400 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
-- 231,584 | 22 min | Bright Nova (2,330 subs, 1 mo) | FBI TAKES DOWN California Fraud Ring - 11 ARRESTED in MASSIVE $17.4M ‘Hard Money’ Senior Scam! | ftfsNarJxIY
-- 224,147 | 8 min | Scam Interceptors (1,690 subs, 12 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
-- 204,015 | 68 min | Twistbound Stories (6,930 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
-- 191,123 | 12 min | The Dark Side OF Casino (462 subs, 2 mo) | He Could See Everyone's Cards — The Biggest Poker Cheating Scandal | Ltg0EPD8ngc
-- 161,186 | 13 min | Latens (551 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
-- 158,040 | 24 min | Forgotten Nigeria (1,760 subs, 2 mo) | Invictus Obi: The $11 Million FBI Case, and What Happened Next | 1RQuaQkm0P0
-- 148,734 | 234 min | Nagorik Multimedia Group (12,200 subs, 5 mo) | ABC 20/20 New 2026 🍀🍀🍀 The Perfect Couple’s Perfect Scam 🍀🍀🍀ABC 20/20 Season 2026 Full Episode | 9DumWCahWfs
-- 144,483 | 37 min | Lightbox Documentaries (7,270 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
-- 123,153 | 9 min | Express Report (28,500 subs, 6 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
+- 5,042,793 | 32 min | Cam Stories TV (77,200 subs, 15 mo) | Scammers Return to Dealership After Buying 2 $150K Luxury Cars With Stolen Credit Cards & Fake ID | 3T1b9oEdYNU
+- 4,123,125 | 16 min | Rameshth Neekhra  (66,900 subs, 16 mo) | Finally Karma Caught Up to Bageshwar Baba? 😨 | 01cahdNSDB0
+- 759,496 | 26 min | Alpha Bodycam (4,350 subs, 8 mo) | She Thought She Was Walking Out of a Pawn Shop With $24K — Ends in TOTAL DISASTER | Legal Analysis | y288l0IHAjM
+- 394,336 | 11 min | Fish Tales Channel (1,210 subs, 4 mo) | Paul Tormanen – He Tied Six Bass To Stumps. Bassmaster Banned Him For Life | Documentary | 6D0at8FSZrc
+- 351,027 | 20 min | Bodycam Rico (11,600 subs, 2 mo) | Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce | QJEONo4G17I
+- 339,563 | 28 min | Maroon Originals (19,700 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
+- 232,751 | 22 min | Bright Nova (2,380 subs, 1 mo) | FBI TAKES DOWN California Fraud Ring - 11 ARRESTED in MASSIVE $17.4M ‘Hard Money’ Senior Scam! | ftfsNarJxIY
+- 231,334 | 23 min | Bodycam Rico (11,600 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
+- 209,706 | 68 min | Twistbound Stories (7,020 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
+- 194,157 | 12 min | The Dark Side OF Casino (595 subs, 2 mo) | He Could See Everyone's Cards — The Biggest Poker Cheating Scandal | Ltg0EPD8ngc
+- 144,867 | 37 min | Lightbox Documentaries (7,470 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
+- 123,401 | 9 min | Express Report (28,700 subs, 6 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
+- 121,322 | 17 min | Shashi Core  (7,760 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
+- 110,532 | 130 min | All Documentaries  (27,000 subs, 10 mo) | Tenant Won't Leave After Court Order | Nightmare Tenants, Slum Landlords | mcgxG6u6iHw
+- 106,068 | 34 min | Further Study (12,700 subs, 16 mo) | why elizabeth holmes got out early | qQmBH03bHLY
