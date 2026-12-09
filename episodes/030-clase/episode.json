@@ -58,9 +58,9 @@
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/nbcla_verdict_01.mp4",
+      "file": "footage/news5_verdict_01.mp4",
       "from": 0.0,
-      "label": "Source: NBC Los Angeles · video posted Dec 7, 2026"
+      "label": "Source: News 5 Cleveland · video posted Dec 7, 2026"
      }
     }
    ]
@@ -162,36 +162,7 @@
     "file": "footage/espn_indict_01.mp4",
     "from": 0.0,
     "label": "Source: ESPN · video posted Nov 10, 2025"
-   },
-   "cuts": [
-    {
-     "at": 0.25,
-     "scene": {
-      "type": "clip",
-      "file": "footage/espn_indict_02.mp4",
-      "from": 0.0,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
-     }
-    },
-    {
-     "at": 0.5,
-     "scene": {
-      "type": "clip",
-      "file": "footage/espn_indict_03.mp4",
-      "from": 0.0,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
-     }
-    },
-    {
-     "at": 0.75,
-     "scene": {
-      "type": "clip",
-      "file": "footage/espn_indict_04.mp4",
-      "from": 0.0,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
-     }
-    }
-   ]
+   }
   },
   {
    "say": "He was a star, and he was paid like one. ESPN reported that he had earned more than thirteen million dollars in a seven-year career. Then, in July twenty twenty-five, Major League Baseball put him on leave.",
@@ -200,30 +171,10 @@
    "show": "He was a star, and he was paid like one. ESPN reported that he had earned more than thirteen million dollars in a seven-year career. Then, in July 2025, Major League Baseball put him on leave.",
    "scene": {
     "type": "clip",
-    "file": "footage/espn_indict_05.mp4",
+    "file": "footage/nbc_indict_01.mp4",
     "from": 0.0,
-    "label": "Source: ESPN · video posted Nov 10, 2025"
-   },
-   "cuts": [
-    {
-     "at": 0.333,
-     "scene": {
-      "type": "clip",
-      "file": "footage/espn_indict_06.mp4",
-      "from": 0.0,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
-     }
-    },
-    {
-     "at": 0.667,
-     "scene": {
-      "type": "clip",
-      "file": "footage/espn_indict_07.mp4",
-      "from": 0.0,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
-     }
-    }
-   ]
+    "label": "Source: NBC News · video posted Nov 10, 2025"
+   }
   },
   {
    "say": "On November ninth, twenty twenty-five, the U.S. Attorney's Office in Brooklyn announced an indictment. Clah-seh and Or-teez were charged with wire fraud conspiracy, honest services wire fraud conspiracy, conspiracy to influence sporting contests by bribery, and money laundering conspiracy.",
@@ -252,8 +203,8 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/nbc_indict_02.mp4",
-      "from": 0.0,
+      "file": "footage/nbc_indict_01.mp4",
+      "from": 21.0,
       "label": "Source: NBC News · video posted Nov 10, 2025"
      }
     },
@@ -261,9 +212,9 @@
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/nbc_indict_03.mp4",
-      "from": 0.0,
-      "label": "Source: NBC News · video posted Nov 10, 2025"
+      "file": "footage/espn_indict_01.mp4",
+      "from": 24.0,
+      "label": "Source: ESPN · video posted Nov 10, 2025"
      }
     }
    ]
@@ -447,15 +398,6 @@
       "from": 0.0,
       "label": "Source: News 5 Cleveland · video posted Nov 10, 2025"
      }
-    },
-    {
-     "at": 0.775,
-     "scene": {
-      "type": "clip",
-      "file": "footage/news5_indict_02.mp4",
-      "from": 0.0,
-      "label": "Source: News 5 Cleveland · video posted Nov 10, 2025"
-     }
     }
    ]
   },
@@ -490,15 +432,6 @@
       "from": 0.0,
       "label": "Source: WLWT · video posted Nov 10, 2025"
      }
-    },
-    {
-     "at": 0.775,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wlwt_indict_02.mp4",
-      "from": 0.0,
-      "label": "Source: WLWT · video posted Nov 10, 2025"
-     }
     }
    ]
   },
@@ -518,9 +451,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/espn_indict_x_01.mp4",
+      "file": "footage/fox_indict_x_01.mp4",
       "from": 0.0,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
+      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
      }
     }
    ]
@@ -581,20 +514,11 @@
    },
    "cuts": [
     {
-     "at": 0.333,
+     "at": 0.5,
      "scene": {
       "type": "clip",
       "file": "footage/espn_indict_01.mp4",
-      "from": 6.1,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
-     }
-    },
-    {
-     "at": 0.667,
-     "scene": {
-      "type": "clip",
-      "file": "footage/espn_indict_02.mp4",
-      "from": 6.1,
+      "from": 21.1,
       "label": "Source: ESPN · video posted Nov 10, 2025"
      }
     }
@@ -671,18 +595,18 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/espn_indict_03.mp4",
-      "from": 6.1,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
+      "file": "footage/ap_trialdate_01.mp4",
+      "from": 0.0,
+      "label": "Source: AP Archive · video posted Dec 7, 2025"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/espn_indict_04.mp4",
-      "from": 6.1,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
+      "file": "footage/nn_trialdate_01.mp4",
+      "from": 0.0,
+      "label": "Source: NewsNation · video posted Dec 2, 2025"
      }
     }
    ]
@@ -714,18 +638,18 @@
      "at": 0.55,
      "scene": {
       "type": "clip",
-      "file": "footage/espn_indict_05.mp4",
-      "from": 5.94,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
+      "file": "footage/wins_trialdate_01.mp4",
+      "from": 0.0,
+      "label": "Source: 1010 WINS · video posted Dec 2, 2025"
      }
     },
     {
      "at": 0.775,
      "scene": {
       "type": "clip",
-      "file": "footage/espn_indict_06.mp4",
-      "from": 5.94,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
+      "file": "footage/ap_arrive_01.mp4",
+      "from": 0.0,
+      "label": "Source: AP Archive · hearing arrival, video posted Dec 7, 2025"
      }
     }
    ]
@@ -757,17 +681,8 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/espn_indict_07.mp4",
-      "from": 5.94,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
-     }
-    },
-    {
-     "at": 0.75,
-     "scene": {
-      "type": "clip",
       "file": "footage/nbc_indict_01.mp4",
-      "from": 0.0,
+      "from": 15.61,
       "label": "Source: NBC News · video posted Nov 10, 2025"
      }
     }
@@ -798,19 +713,10 @@
    },
    "cuts": [
     {
-     "at": 0.333,
+     "at": 0.5,
      "scene": {
       "type": "clip",
       "file": "footage/ap_spring_01.mp4",
-      "from": 0.0,
-      "label": "Source: AP Archive · video posted Feb 23, 2026"
-     }
-    },
-    {
-     "at": 0.667,
-     "scene": {
-      "type": "clip",
-      "file": "footage/ap_spring_02.mp4",
       "from": 0.0,
       "label": "Source: AP Archive · video posted Feb 23, 2026"
      }
@@ -887,18 +793,18 @@
      "at": 0.55,
      "scene": {
       "type": "clip",
-      "file": "footage/nbc_indict_02.mp4",
-      "from": 4.92,
-      "label": "Source: NBC News · video posted Nov 10, 2025"
+      "file": "footage/tmz_arrest_01.mp4",
+      "from": 0.0,
+      "label": "Source: TMZ · video posted Nov 14, 2025"
      }
     },
     {
      "at": 0.775,
      "scene": {
       "type": "clip",
-      "file": "footage/nbc_indict_03.mp4",
-      "from": 4.92,
-      "label": "Source: NBC News · video posted Nov 10, 2025"
+      "file": "footage/cbs_verdict_01.mp4",
+      "from": 6.0,
+      "label": "Source: CBS News · verdict-day video posted Dec 7, 2026"
      }
     }
    ]
@@ -1024,7 +930,7 @@
      "scene": {
       "type": "clip",
       "file": "footage/news5_indict_01.mp4",
-      "from": 6.66,
+      "from": 12.22,
       "label": "Source: News 5 Cleveland · video posted Nov 10, 2025"
      }
     }
@@ -1050,7 +956,7 @@
    "scene": {
     "type": "clip",
     "file": "footage/ap_trial_02.mp4",
-    "from": 7.37,
+    "from": 10.51,
     "label": "Source: AP Archive · video posted Nov 7, 2026"
    },
    "cuts": [
@@ -1059,7 +965,7 @@
      "scene": {
       "type": "clip",
       "file": "footage/ap_spring_01.mp4",
-      "from": 7.37,
+      "from": 10.51,
       "label": "Source: AP Archive · video posted Feb 23, 2026"
      }
     }
@@ -1072,31 +978,13 @@
    "show": "Prosecutors showed jurors text messages, betting records, video of pitches, and bank photos. Witnesses who had bet on the pitches testified. One, according to reporting from the trial, said he won nearly every time he bet on the tips. A DraftKings investigator testified about activity on accounts used at Clase's home, though the data did not show who placed the bets.",
    "scene": {
     "type": "clip",
-    "file": "footage/news5_indict_02.mp4",
-    "from": 6.66,
-    "label": "Source: News 5 Cleveland · video posted Nov 10, 2025"
+    "file": "footage/wlwt_indict_01.mp4",
+    "from": 6.39,
+    "label": "Source: WLWT · video posted Nov 10, 2025"
    },
    "cuts": [
     {
-     "at": 0.25,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wlwt_indict_01.mp4",
-      "from": 3.75,
-      "label": "Source: WLWT · video posted Nov 10, 2025"
-     }
-    },
-    {
      "at": 0.5,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wlwt_indict_02.mp4",
-      "from": 3.75,
-      "label": "Source: WLWT · video posted Nov 10, 2025"
-     }
-    },
-    {
-     "at": 0.75,
      "scene": {
       "type": "clip",
       "file": "footage/tmz_arrest_01.mp4",
@@ -1113,31 +1001,13 @@
    "show": "The defense said the story was wrong. Clase's lawyer, Michael Ferrara, told the jury that the government's claims were \"ridiculous.\" He said an associate of Clase, Enoc Pena, had cooked up the betting for himself, and he called it \"all Enoc Pena's scheme to take advantage of his relationship to Emmanuel.\"",
    "scene": {
     "type": "clip",
-    "file": "footage/espn_indict_x_01.mp4",
+    "file": "footage/fox_indict_x_01.mp4",
     "from": 5.81,
-    "label": "Source: ESPN · video posted Nov 10, 2025"
+    "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
    },
    "cuts": [
     {
-     "at": 0.25,
-     "scene": {
-      "type": "clip",
-      "file": "footage/espn_indict_x_02.mp4",
-      "from": 0.0,
-      "label": "Source: ESPN · video posted Nov 10, 2025"
-     }
-    },
-    {
      "at": 0.5,
-     "scene": {
-      "type": "clip",
-      "file": "footage/fox_indict_x_01.mp4",
-      "from": 0.0,
-      "label": "Source: LiveNOW from FOX · video posted Nov 11, 2025"
-     }
-    },
-    {
-     "at": 0.75,
      "scene": {
       "type": "clip",
       "file": "footage/fox_indict_x_02.mp4",
@@ -1205,7 +1075,7 @@
      "scene": {
       "type": "clip",
       "file": "footage/ap_trial_02.mp4",
-      "from": 13.77,
+      "from": 16.91,
       "label": "Source: AP Archive · video posted Nov 7, 2026"
      }
     },
@@ -1214,7 +1084,7 @@
      "scene": {
       "type": "clip",
       "file": "footage/ap_spring_01.mp4",
-      "from": 13.77,
+      "from": 16.91,
       "label": "Source: AP Archive · video posted Feb 23, 2026"
      }
     }
@@ -1227,22 +1097,13 @@
    "show": "Prosecutor Sean Sherman spent four hours on his summation. He called Clase the heart of the scheme. \"He is the lynchpin,\" Sherman said. And he told the jury that the two pitchers, quote, \"cheated their team, the league and the fans that wanted a fair game.\"",
    "scene": {
     "type": "clip",
-    "file": "footage/ap_spring_02.mp4",
-    "from": 7.37,
-    "label": "Source: AP Archive · video posted Feb 23, 2026"
+    "file": "footage/abc_trial_01.mp4",
+    "from": 10.17,
+    "label": "Source: ABC News · video posted Nov 5, 2026 (trial underway)"
    },
    "cuts": [
     {
-     "at": 0.333,
-     "scene": {
-      "type": "clip",
-      "file": "footage/abc_trial_01.mp4",
-      "from": 10.17,
-      "label": "Source: ABC News · video posted Nov 5, 2026 (trial underway)"
-     }
-    },
-    {
-     "at": 0.667,
+     "at": 0.5,
      "scene": {
       "type": "clip",
       "file": "footage/abc_trial_02.mp4",
@@ -1396,18 +1257,18 @@
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/nbcla_verdict_01.mp4",
+      "file": "footage/news5_verdict_01.mp4",
       "from": 6.59,
-      "label": "Source: NBC Los Angeles · video posted Dec 7, 2026"
+      "label": "Source: News 5 Cleveland · video posted Dec 7, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/news5_verdict_01.mp4",
+      "file": "footage/fox_verdict_01.mp4",
       "from": 0.0,
-      "label": "Source: News 5 Cleveland · video posted Dec 7, 2026"
+      "label": "Source: LiveNOW from FOX · video posted Dec 8, 2026"
      }
     }
    ]

@@ -1,8 +1,69 @@
 {
- "A": {"left": {"img": "img/t_pitch.jpg", "cover": true, "pos": "40% 55%", "vignette": false, "chip": "INDICTMENT SCREENSHOT"},
-       "right": {"q": ["CLASE:", "GUILTY", "4 COUNTS"]}, "split": 0.55, "tag": "BROOKLYN JURY · DEC 7"},
- "B": {"left": {"q": ["BETTORS", "WON", "$400K+"]},
-       "right": {"img": "img/t_pitch.jpg", "cover": true, "pos": "40% 55%", "vignette": false, "chip": "INDICTMENT SCREENSHOT"}, "split": 0.45, "tag": "PROSECUTORS SAID"},
- "C": {"left": {"img": "img/t_doc.jpg", "cover": true, "pos": "50% 50%", "vignette": false, "chip": "INDICTMENT QUOTE"},
-       "right": {"q": ["PITCHES", "IN THE", "DIRT"]}, "split": 0.5, "tag": "CLASE · GUILTY"}
+ "A": {
+  "left": {
+   "img": "img/plate_A.png",
+   "cover": true,
+   "pos": "35% 50%",
+   "vignette": false,
+   "chip": "ILLUSTRATION"
+  },
+  "right": {
+   "q": [
+    "CLASE:",
+    "GUILTY",
+    "4 COUNTS"
+   ]
+  },
+  "split": 0.58,
+  "tag": "BROOKLYN JURY \u00b7 DEC 7"
+ },
+ "B": {
+  "left": {
+   "q": [
+    "18 PITCHES",
+    "ON TRIAL"
+   ]
+  },
+  "right": {
+   "img": "img/t_pitch2.jpg",
+   "cover": true,
+   "pos": "60% 60%",
+   "vignette": false,
+   "chip": "INDICTMENT SCREENSHOT"
+  },
+  "split": 0.44,
+  "tag": "PROSECUTORS' COUNT"
+ },
+ "C": {
+  "left": {
+   "img": "img/t_doc.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false,
+   "chip": "INDICTMENT QUOTE"
+  },
+  "right": {
+   "q": [
+    "PITCHES",
+    "IN THE",
+    "DIRT"
+   ]
+  },
+  "split": 0.5,
+  "tag": "CLASE \u00b7 GUILTY"
+ },
+ "D": {
+  "left": {
+   "img": "img/plate_B.png",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false,
+   "chip": "ILLUSTRATION"
+  },
+  "split": 1,
+  "tag": "CLASE \u00b7 GUILTY",
+  "line1": "THROWN INTO",
+  "line2": "THE DIRT",
+  "line2color": "yellow"
+ }
 }
