@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-09
+# Ideas for today — 2026-12-10
 
-Written automatically by the analytics dashboard. Verdict: Shorts с точными цифрами приговора дают лучшие результаты (i4Uhneso1Qw «37 Months» — 1 151, score 19.3; 7Vm78i8kUDE «262 Months Asked, 144 Given» — 844, 14.2), лонг TwKwSIpXuT8 — 282 (11.5); вопросные и цитатные Shorts проваливаются.
-
-## 20261209-sworn-1 · P1 · short
-**78 Months for a Kansas Ministry Head: The Wire Fraud Sentence #shorts**
-
-Why: Новость 6.5 ч: «Episcopal priest sentenced to 78 months in prison for wire fraud while heading Kansas-based ministry» — приговор вынесен, слово «fraud» допустимо.
-Evidence: https://youtu.be/i4Uhneso1Qw, https://youtu.be/7Vm78i8kUDE
-
-## 20261209-sworn-2 · P1 · short
-**$778K, a Fake Veteran Story, and a Honolulu Sentence #shorts**
-
-Why: Новость 7 ч: KITV «Fake veteran, real fraud: Honolulu man sentenced for $778K scheme».
-Evidence: https://youtu.be/i4Uhneso1Qw
+Written automatically by the analytics dashboard. Verdict: 7 483 просм. при 4 подписчиках; лучшие — шорты про приговор с контрастом чисел (i4Uhneso1Qw 1 151 просм., score 20.2; 7Vm78i8kUDE 843, 14.8), лонги — 16–286 просм.
 
 ## 20261207-sworn-1 · P1 · long
 **Brent Kovar: Prosecutors Asked for 262 Months. The Judge Gave 144**
 
-Why: Short 7Vm78i8kUDE — 844 (score 14.18), лонг-разбор того же дела логичен; лонг TwKwSIpXuT8 — 282 (11.5).
+Why: Шорт по той же теме 7Vm78i8kUDE набрал 843 просм. (score 14.79), лонга про Kovar ещё нет; лонги с «имя + крупные суммы + Charged» (TwKwSIpXuT8) имеют score 10.6.
 Evidence: https://youtu.be/7Vm78i8kUDE, https://youtu.be/TwKwSIpXuT8
 
-## 20261207-sworn-4 · P2 · short
-**Jackson's Ex-Mayor and the FBI Sting: 3 Details From the Sentencing #shorts**
+## 20261210-sworn-2 · P1 · short
+**$700K From the Feeding Our Future Case: A Twin Cities Man Gets a Prison Sentence #shorts**
 
-Why: i4Uhneso1Qw — 1 151 (score 19.34), поиск «chokwe antar lumumba» (8); сиквел с деталями.
+Why: Новость ≤72 ч: «Twin Cities Man Accused of Obtaining Over $700K Through Feeding Our Future Fraud Receives Prison Sentence» (KROC, 4.1 ч назад); «Fraud» только после приговора — приговор уже есть.
+Evidence: https://youtu.be/i4Uhneso1Qw, https://youtu.be/37Ddyr3rCjs
+
+## 20261210-sworn-3 · P1 · short
+**A Border Patrol Agent Billed for Hours He Didn't Work While Running a Side Bail Business. The Sentence #shorts**
+
+Why: Новость ≤72 ч: «Former Texas Border Patrol agent sentenced to prison for timecard fraud, running side bail business» (FOX 7 Austin, 3.8 ч назад).
 Evidence: https://youtu.be/i4Uhneso1Qw
 
-## 20261209-sworn-5 · P3 · short
-**Baltimore Postal Clerk: 3 Years for a Fraud Scheme, and How It Was Caught #shorts**
+## 20261209-sworn-1 · P2 · short
+**78 Months for a Kansas Ministry Head: The Wire Fraud Sentence #shorts**
 
-Why: Новость 28 ч: WBAL-TV «Baltimore postal clerk sentenced to 3 years in fraud scheme».
-Evidence: https://youtu.be/U0RY_jRiHPs
+Why: Формат «срок + деталь дела» с контрастом чисел даёт score 8–20 (7Vm78i8kUDE, 37Ddyr3rCjs).
+Evidence: https://youtu.be/7Vm78i8kUDE, https://youtu.be/37Ddyr3rCjs
+
+## 20261210-sworn-5 · P2 · long
+**Backward Hat Capital: Where Prosecutors Say the $600 Million Went — Count by Count (Charged)**
+
+Why: Тема уже лучший лонг (TwKwSIpXuT8, score 10.59), а YouTube ставит наш канал рядом с видео про Backward Hat (neighbours: Pete the Planner Z3ukfOT40_s, Paper Trail Deceit uRS4mh62YPQ).
+Evidence: https://youtu.be/TwKwSIpXuT8, https://youtu.be/Z3ukfOT40_s, https://youtu.be/uRS4mh62YPQ
 
 ## What works on this channel now
-- i4Uhneso1Qw «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting» — 1 151, score 19.34; поиск «chokwe antar lumumba» (8).
-- 7Vm78i8kUDE «262 Months Asked, 144 Given: Brent Kovar's Sentence» — 844 (14.18); U0RY_jRiHPs «$12.8M of $110M» — 538 (9.04).
-- Паттерн: «число запрошено → число дано» (A, then B) и название дела.
+- «Asked X, Given Y»: 7Vm78i8kUDE «262 Months Asked, 144 Given: Brent Kovar's Sentence» 843 просм. (14.79); i4Uhneso1Qw «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting» 1 151 (20.19, удержание 76.8%).
+- Лонг про крупную схему с «Charged»: TwKwSIpXuT8 «Backward Hat Capital: 2 Founders of $600M Forex Fund CHARGED» 286 просм. (10.59, средний просмотр 295 с); aJHMXNa4Jp4 «Emylee Thai: $142M Medicare Case» 183 (6.78).
+- 37Ddyr3rCjs «15 Years, and the Defendant Wasn't There» 466 (8.18), i1Ic8kLPTfI «Earl Thomas Both Plead Guilty» 436 (7.65, удержание 81%).
 
 ## What does not work
-- jekrry8wKb4 «Acquitted on All Counts, Then Guilty of Bribing a Juror» — 2 (0.03), ohya5jdPX_A «'Let's Do 9.91'» — 6, _z6_a7AgXg4 «Why Did Investors Call Their Money a 'Donation'?» — 8.
-- Вопросные и цитатные заголовки без числа и имени; vhWHpE9E-5Q «Affidavit Quotes Emylee Thai Text» — 39.
+- Серия про вердикт Huawei: 22X9IYwehFo, GnVwy6bk8Nk, 62RlBRiUslE, ENfRp2ufljE — 48–66 просм. каждый (score 0.84–1.16); длинный лонг 0qhF6QSVQ88 — 16 просм.
+- Свежие шорты про вердикты и детали без контраста чисел: P3tqGhQisLs (Clase, 12 просм. за 8 ч), jekrry8wKb4 (2), _z6_a7AgXg4 (8).
 
 ## Fix
-Не публиковать вопросные/цитатные Shorts без числа (jekrry8wKb4, _z6_a7AgXg4 — 2 и 8 просмотров).
+Остановить многосерийные шорты по одному вердикту без контраста чисел (Huawei: 4 шорта по ~55 просм.); один шорт на дело, остальное — лонг.
