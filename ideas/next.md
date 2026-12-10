@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-10
+# Ideas for today — 2026-12-11
 
 Written automatically by the analytics dashboard. Verdict: 7 483 просм. при 4 подписчиках; лучшие — шорты про приговор с контрастом чисел (i4Uhneso1Qw 1 151 просм., score 20.2; 7Vm78i8kUDE 843, 14.8), лонги — 16–286 просм.
 
