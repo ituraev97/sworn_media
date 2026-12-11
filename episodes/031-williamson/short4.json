@@ -1,0 +1,60 @@
+{
+ "title": "A Chanel Handbag, a Private Jet: The Williamson Tax Counts #shorts",
+ "template": "trailer · document list",
+ "lines": [
+  {
+   "say": "The indictment lists a Chanel handbag and ring. A private jet charter. A luxury hotel stay.",
+   "tone": "hype",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_chanel.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · COUNT 20",
+    "number": "$160,201",
+    "label": "ALLEGED PERSONAL SPENDING, DEDUCTED AS BUSINESS"
+   }
+  },
+  {
+   "say": "The indictment says Dana Williamson's company deducted them as business expenses in twenty twenty-one.",
+   "tone": "normal",
+   "show": "The indictment says Dana Williamson's company deducted them as business expenses in 2021.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/m0p6QyCu3Ik_1.mp4",
+    "from": 12.0,
+    "label": "Source: ABC10 · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "Over three tax years, the Justice Department says, the false deductions added up to about one point seven million dollars.",
+   "tone": "normal",
+   "show": "Over 3 tax years, the Justice Department says, the false deductions added up to about $1.7 million.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Oy7duJIO4bw_1.mp4",
+    "from": 4.0,
+    "label": "Source: ABC10 · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "She pleaded guilty to a false tax return for twenty twenty-three, and was sentenced to twenty-four months.",
+   "tone": "normal",
+   "show": "She pleaded guilty to a false tax return for 2023, and was sentenced to 24 months.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/CrNmMqOTQl4_1.mp4",
+    "from": 10.0,
+    "label": "Source: KCRA 3 · video posted Dec 11, 2026"
+   }
+  },
+  {
+   "say": "Full story on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "title": "37 Months Asked, 24 Given: Newsom's Ex-Chief of Staff #shorts",
+ "template": "number reveal (sentence, footage-led)",
+ "lines": [
+  {
+   "say": "Dana Williamson, a former chief of staff to Governor New-sum, just got twenty-four months in federal prison.",
+   "tone": "hype",
+   "show": "Dana Williamson, a former chief of staff to Governor Newsom, just got 24 months in federal prison.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_sent.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "SENTENCED · DEC 10, 2026",
+    "number": "24 MONTHS",
+    "label": "PROSECUTORS ASKED FOR 37"
+   }
+  },
+  {
+   "say": "Prosecutors had asked for thirty-seven months, Cal-Matters reported.",
+   "tone": "normal",
+   "show": "Prosecutors had asked for 37 months, CalMatters reported.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/u5BEGd0e3Zk_1.mp4",
+    "from": 4.0,
+    "label": "Source: CBS News Sacramento · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "She pleaded guilty to conspiring to take two hundred twenty-five thousand dollars from a dormant campaign account.",
+   "tone": "normal",
+   "show": "She pleaded guilty to conspiring to take $225,000 from a dormant campaign account.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/lfjkMYtx8xA_1.mp4",
+    "from": 5.0,
+    "label": "Source: ABC10 · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "Plus a false tax return, and lying to the F-B-I.",
+   "tone": "normal",
+   "show": "Plus a false tax return, and lying to the FBI.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/iqyqOg7SHjo_1.mp4",
+    "from": 3.0,
+    "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "The judge also ordered seven hundred twenty-nine thousand, five hundred twenty-three dollars in restitution.",
+   "tone": "normal",
+   "show": "The judge also ordered $729,523 in restitution.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ufzBm7xxI9c_1.mp4",
+    "from": 6.0,
+    "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "Thirty-seven months asked. Twenty-four given. Was it enough?",
+   "tone": "normal",
+   "show": "37 months asked. 24 given. Was it enough?",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

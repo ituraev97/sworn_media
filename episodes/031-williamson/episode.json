@@ -1,0 +1,1724 @@
+{
+ "label": "SWORN 031 · DANA WILLIAMSON, THE CONDUIT SCHEME",
+ "lines": [
+  {
+   "say": "Thursday, December tenth, twenty twenty-six. A federal courtroom in Sacramento. Judge Troy Nun-lee sentences Dana Williamson, a former chief of staff to California Governor Gavin New-sum, to two years in prison.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Thursday, December 10, 2026. A federal courtroom in Sacramento. Judge Troy Nunley sentences Dana Williamson, a former chief of staff to California Governor Gavin Newsom, to two years in prison.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/u5BEGd0e3Zk_1.mp4",
+    "from": 0.0,
+    "label": "Source: CBS News Sacramento · video posted Dec 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ufzBm7xxI9c_1.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/iqyqOg7SHjo_1.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutors had asked for thirty-seven months, Cal-Matters reported. The defense had asked for one year of house arrest and five years of probation. The judge gave her twenty-four months in prison.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Prosecutors had asked for 37 months, CalMatters reported. The defense had asked for one year of house arrest and five years of probation. The judge gave her 24 months in prison.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/lfjkMYtx8xA_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted Dec 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/vzyf4rWGV3Q_1.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/DbVvA8KQOog_1.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The Justice Department says she must also pay seven hundred twenty-nine thousand, five hundred twenty-three dollars in restitution, for conspiring to commit bank fraud and wire fraud, filing a false tax return, and lying to a federal agent.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The Justice Department says she must also pay $729,523 in restitution, for conspiring to commit bank fraud and wire fraud, filing a false tax return, and lying to a federal agent.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_a.jpg",
+    "pan": [
+     0.476,
+     0.536
+    ],
+    "hl": [
+     0.0,
+     0.5,
+     1.0,
+     0.3921
+    ],
+    "kicker": "U.S. ATTORNEY · DEC 10, 2026",
+    "title": "24 months · $729,523 restitution",
+    "src": "U.S. Attorney's Office, E.D. Cal., release, Dec. 10, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/m0p6QyCu3Ik_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/S6bAKhjOdxo_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Dec 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "At the center of the case is two hundred twenty-five thousand dollars, taken from a dormant campaign account and disguised as pay for a job that, prosecutors say, was never done.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "At the center of the case is $225,000, taken from a dormant campaign account and disguised as pay for a job that, prosecutors say, was never done.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Oy7duJIO4bw_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted Dec 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/JeKJSc9Szu0_1.mp4",
+      "from": 0.0,
+      "label": "Source: California Post · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ySSyiHmsrdo_1.mp4",
+      "from": 0.0,
+      "label": "Source: California Post · video posted Dec 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "How does a political insider who once ran a governor's staff end up here? And was twenty-four months the right number? This is the case, from the court record and the reporting.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "How does a political insider who once ran a governor's staff end up here? And was 24 months the right number? This is the case, from the court record and the reporting.",
+   "scene": {
+    "type": "title",
+    "kicker": "SWORN · CASE 031 · SENTENCED",
+    "title": "The Conduit Scheme|Dana Williamson",
+    "sub": "United States v. Williamson · Eastern District of California · 2:25-cr-00258"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Jtmd0pwncbc_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX40 News · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lyeabShutGY_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX40 News · video posted Dec 11, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter one. The Insider.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter I. The Insider",
+   "scene": {
+    "type": "clip",
+    "file": "footage/jlR8yeFg7Aw_1.mp4",
+    "from": 0.0,
+    "label": "CHAPTER I · THE INSIDER · KTLA 5 · video posted Nov 12, 2025"
+   }
+  },
+  {
+   "say": "Dana Williamson was a political consultant and lobbyist from Car-my-kul, near Sacramento. She was fifty-three when she was charged. In December twenty twenty-two, the Justice Department says, she became chief of staff to another California elected official. News reports identified that official as Governor Gavin New-sum.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Dana Williamson was a political consultant and lobbyist from Carmichael, near Sacramento. She was 53 when she was charged. In December 2022, the Justice Department says, she became chief of staff to another California elected official. News reports identified that official as Governor Gavin Newsom.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/3j1YBA82Bp8_1.mp4",
+    "from": 0.0,
+    "label": "Source: KCRA 3 · video posted Nov 12, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/0AcAMlWgMbE_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 · video posted Nov 13, 2025"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nwilulqo9zQ_1.mp4",
+      "from": 0.0,
+      "label": "Source: Sacramento Bee · video posted Nov 13, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lLArbUloqmw_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Nov 13, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "New-sum was not charged. The people charged alongside her were Sean Muh-Kluss-key, who had been chief of staff to a different public official, and Greg Campbell, a lobbyist. Both pleaded guilty.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/0B3WkBBH2qQ_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted Dec 5, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/kwoduL99Djs_1.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 11, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/bkm6YvOUll0_1.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 12, 2025"
+     }
+    }
+   ],
+   "show": "Newsom was not charged. The people charged alongside her were Sean McCluskie, who had been chief of staff to a different public official, and Greg Campbell, a lobbyist. Both pleaded guilty."
+  },
+  {
+   "say": "According to Cal-Matters, Williamson had earlier run the office of Governor Jerry Brown. Prosecutors say those who abuse positions of public trust for personal gain will be held accountable.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/WNCWjTdZEbI_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted Nov 14, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Yh2FDMHydo8_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX40 News · video posted Nov 14, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/uPE9okA9H7I_1.mp4",
+      "from": 0.0,
+      "label": "Source: CBS News Sacramento · video posted Nov 14, 2025"
+     }
+    }
+   ],
+   "show": "According to CalMatters, Williamson had earlier run the office of Governor Jerry Brown. Prosecutors say those who abuse positions of public trust for personal gain will be held accountable."
+  },
+  {
+   "say": "Between February twenty twenty-two and September twenty twenty-four, the indictment says, the three of them ran what prosecutors call the Conduit Scheme.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Between February 2022 and September 2024, the indictment says, the three of them ran what prosecutors call the Conduit Scheme.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/DoqxpUmnLdE_1.mp4",
+    "from": 0.0,
+    "label": "Source: CBS 8 San Diego · video posted Nov 15, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/5C9gQMU3wFk_1.mp4",
+      "from": 0.0,
+      "label": "Source: AP Archive · video posted Nov 18, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter two. The Conduit.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter II. The Conduit",
+   "scene": {
+    "type": "clip",
+    "file": "footage/jlR8yeFg7Aw_2.mp4",
+    "from": 0.0,
+    "label": "CHAPTER II · THE CONDUIT · KTLA 5 · video posted Nov 12, 2025"
+   }
+  },
+  {
+   "say": "It begins in February twenty twenty-two. The indictment says Williamson, then working in public affairs and lobbying, met Muh-Kluss-key. He wanted more money while continuing to work as chief of staff to a public official.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "It begins in February 2022. The indictment says Williamson, then working in public affairs and lobbying, met McCluskie. He wanted more money while continuing to work as chief of staff to a public official.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p05.jpg",
+    "pan": [
+     0.077,
+     0.137
+    ],
+    "hl": [
+     0.0,
+     0.2519,
+     1.0,
+     0.0902
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 15",
+    "title": "“…more money while continuing to work as Chief of Staff…”",
+    "src": "Indictment, U.S. v. Williamson, No. 2:25-cr-00258-TLN (E.D. Cal.), Dkt. 1, filed Nov. 7, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lLArbUloqmw_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Nov 13, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/WNCWjTdZEbI_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Nov 14, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Why did Muh-Kluss-key want the money? The Justice Department says he wanted more income to support his bicoastal residences and expenses. At the time, the indictment says, he was a federal employee, chief of staff to a public official who had moved into a federal job.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/Yh2FDMHydo8_2.mp4",
+    "from": 0.0,
+    "label": "Source: FOX40 News · video posted Nov 14, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/uPE9okA9H7I_2.mp4",
+      "from": 0.0,
+      "label": "Source: CBS News Sacramento · video posted Nov 14, 2025"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/DoqxpUmnLdE_2.mp4",
+      "from": 0.0,
+      "label": "Source: CBS 8 San Diego · video posted Nov 15, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/i0Ixa8sAonk_2.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Nov 20, 2025"
+     }
+    }
+   ],
+   "show": "Why did McCluskie want the money? The Justice Department says he wanted more income to support his bicoastal residences and expenses. At the time, the indictment says, he was a federal employee, chief of staff to a public official who had moved into a federal job."
+  },
+  {
+   "say": "That official, the indictment says, had left state office for a federal appointment. Federal ethics rules barred him from campaigning, so his state campaign account went dormant. Its money was to be used only for basic account maintenance.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p03.jpg",
+    "pan": [
+     0.046,
+     0.106
+    ],
+    "hl": [
+     0.0,
+     0.1896,
+     1.0,
+     0.1519
+    ],
+    "kicker": "INDICTMENT · PARAGRAPHS 7–8",
+    "title": "A dormant campaign account",
+    "src": "Indictment, U.S. v. Williamson, No. 2:25-cr-00258-TLN (E.D. Cal.), Dkt. 1, filed Nov. 7, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/2dDG9S6A95s_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX40 News · video posted Nov 20, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lLArbUloqmw_3.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Nov 13, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "News reports identified the official as Xavier Beh-sair-ah, then the U.S. Health Secretary. Beh-sair-ah was not charged. According to Cal-Matters, prosecutors considered him a victim.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/WNCWjTdZEbI_3.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted Nov 14, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Yh2FDMHydo8_3.mp4",
+      "from": 0.0,
+      "label": "Source: FOX40 News · video posted Nov 14, 2025"
+     }
+    }
+   ],
+   "show": "News reports identified the official as Xavier Becerra, then the U.S. Health Secretary. Becerra was not charged. According to CalMatters, prosecutors considered him a victim."
+  },
+  {
+   "say": "Muh-Kluss-key and Williamson agreed, the indictment says, that Williamson would bill the dormant account seven thousand five hundred dollars a month for consulting. That money would help fund ten thousand dollar monthly payments to benefit Muh-Kluss-key.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "McCluskie and Williamson agreed, the indictment says, that Williamson would bill the dormant account $7,500 a month for consulting. That money would help fund $10,000 monthly payments to benefit McCluskie.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p05.jpg",
+    "pan": [
+     0.185,
+     0.245
+    ],
+    "hl": [
+     0.0,
+     0.3449,
+     1.0,
+     0.1197
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 16",
+    "title": "$7,500 billed · $10,000 paid out, every month",
+    "src": "Indictment, U.S. v. Williamson, No. 2:25-cr-00258-TLN (E.D. Cal.), Dkt. 1, filed Nov. 7, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/uPE9okA9H7I_3.mp4",
+      "from": 0.0,
+      "label": "Source: CBS News Sacramento · video posted Nov 14, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/DoqxpUmnLdE_3.mp4",
+      "from": 0.0,
+      "label": "Source: CBS 8 San Diego · video posted Nov 15, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says Williamson paid ten thousand dollars a month to a company controlled by Campbell. A payroll provider then paid it into Muh-Kluss-key's bank account, disguised as income to his wife for work she supposedly did. The indictment says she did none.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment says Williamson paid $10,000 a month to a company controlled by Campbell. A payroll provider then paid it into McCluskie's bank account, disguised as income to his wife for work she supposedly did. The indictment says she did none.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p05.jpg",
+    "pan": [
+     0.355,
+     0.415
+    ],
+    "hl": [
+     0.0,
+     0.4988,
+     1.0,
+     0.1518
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 17",
+    "title": "“…did not do any work…”",
+    "src": "Indictment, U.S. v. Williamson, No. 2:25-cr-00258-TLN (E.D. Cal.), Dkt. 1, filed Nov. 7, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/jlR8yeFg7Aw_1.mp4",
+      "from": 4.1,
+      "label": "Source: KTLA 5 · video posted Nov 12, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/3j1YBA82Bp8_1.mp4",
+      "from": 5.61,
+      "label": "Source: KCRA 3 · video posted Nov 12, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Here is the chart from the indictment. Money leaves the dormant campaign accounts. It passes through Williamson's company, or a second consultant's company, then Campbell's company, then a payroll provider. It ends in Muh-Kluss-key's account.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p06.jpg",
+    "pan": [
+     0.275,
+     0.335
+    ],
+    "hl": [
+     0.0,
+     0.405,
+     1.0,
+     0.18
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 19",
+    "title": "The flow of the money, as the grand jury drew it",
+    "src": "Indictment, U.S. v. Williamson, No. 2:25-cr-00258-TLN (E.D. Cal.), Dkt. 1, filed Nov. 7, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/kwoduL99Djs_2.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 11, 2025"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/bkm6YvOUll0_2.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 12, 2025"
+     }
+    }
+   ],
+   "show": "Here is the chart from the indictment. Money leaves the dormant campaign accounts. It passes through Williamson's company, or a second consultant's company, then Campbell's company, then a payroll provider. It ends in McCluskie's account."
+  },
+  {
+   "say": "In late twenty twenty-two, as Williamson prepared to return to state government, the indictment says she arranged for another conspirator to take over her role. The Justice Department says she stayed involved in the operation and the concealment through twenty twenty-four.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In late 2022, as Williamson prepared to return to state government, the indictment says she arranged for another conspirator to take over her role. The Justice Department says she stayed involved in the operation and the concealment through 2024.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/0AcAMlWgMbE_1.mp4",
+    "from": 5.61,
+    "label": "Source: ABC7 · video posted Nov 13, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/nwilulqo9zQ_1.mp4",
+      "from": 5.61,
+      "label": "Source: Sacramento Bee · video posted Nov 13, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lLArbUloqmw_1.mp4",
+      "from": 5.61,
+      "label": "Source: ABC10 · video posted Nov 13, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On paper, the payments were billed as consulting. The indictment says the invoices were false, and so were the campaign disclosures filed with the state. It says Muh-Kluss-key even told his federal ethics office that his wife would be a communications consultant, wording Williamson supplied.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/kwoduL99Djs_3.mp4",
+    "from": 0.0,
+    "label": "Source: KCRA 3 · video posted Dec 11, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/bkm6YvOUll0_3.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 12, 2025"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/0B3WkBBH2qQ_1.mp4",
+      "from": 5.15,
+      "label": "Source: ABC10 · video posted Dec 5, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/kwoduL99Djs_1.mp4",
+      "from": 5.15,
+      "label": "Source: KCRA 3 · video posted Dec 11, 2025"
+     }
+    }
+   ],
+   "show": "On paper, the payments were billed as consulting. The indictment says the invoices were false, and so were the campaign disclosures filed with the state. It says McCluskie even told his federal ethics office that his wife would be a communications consultant, wording Williamson supplied."
+  },
+  {
+   "say": "In all, about two hundred twenty-five thousand dollars. From February twenty twenty-two to September twenty twenty-four.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In all, about $225,000. From February 2022 to September 2024.",
+   "scene": {
+    "type": "stat",
+    "kicker": "THE CONDUIT SCHEME",
+    "value": "$225,000",
+    "label": "diverted from a dormant campaign account",
+    "src": "U.S. Attorney's Office, E.D. Cal., Nov. 12, 2025 and May 14, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.45,
+     "scene": {
+      "type": "clip",
+      "file": "footage/WNCWjTdZEbI_1.mp4",
+      "from": 4.89,
+      "label": "Source: ABC10 · video posted Nov 14, 2025"
+     }
+    },
+    {
+     "at": 0.725,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Yh2FDMHydo8_1.mp4",
+      "from": 4.89,
+      "label": "Source: FOX40 News · video posted Nov 14, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter three. The Cover-Up.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter III. The Cover-Up",
+   "scene": {
+    "type": "clip",
+    "file": "footage/uPE9okA9H7I_1.mp4",
+    "from": 4.89,
+    "label": "CHAPTER III · THE COVER-UP · CBS News Sacramento · video posted Nov 14, 2025"
+   }
+  },
+  {
+   "say": "In January twenty twenty-four, the U.S. Attorney's Office served a civil subpoena on Williamson's business, about Paycheck Protection Program loans. Those were the pandemic relief loans for small businesses.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In January 2024, the U.S. Attorney's Office served a civil subpoena on Williamson's business, about Paycheck Protection Program loans. Those were the pandemic relief loans for small businesses.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/DoqxpUmnLdE_1.mp4",
+    "from": 5.41,
+    "label": "Source: CBS 8 San Diego · video posted Nov 15, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/5C9gQMU3wFk_1.mp4",
+      "from": 5.41,
+      "label": "Source: AP Archive · video posted Nov 18, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/jlR8yeFg7Aw_2.mp4",
+      "from": 4.1,
+      "label": "Source: KTLA 5 · video posted Nov 12, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On July thirtieth, twenty twenty-four, the indictment says, Williamson texted Campbell. Quote, \"On the contracts, I need 3, 2019, 2020, 2021, of the same.\" Campbell answered, \"On it.\"",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On July 30, 2024, the indictment says, Williamson texted Campbell: \"On the contracts, I need 3 (2019, 2020, 2021) of the same.\" Campbell answered, \"On it.\"",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p22.jpg",
+    "pan": [
+     0.077,
+     0.137
+    ],
+    "hl": [
+     0.0,
+     0.262,
+     1.0,
+     0.07
+    ],
+    "kicker": "INDICTMENT · COUNT 19, PARAGRAPH 14",
+    "title": "“…I need 3 (2019, 2020, 2021) of the same…”",
+    "src": "Indictment, U.S. v. Williamson, No. 2:25-cr-00258-TLN (E.D. Cal.), Dkt. 1, filed Nov. 7, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/bkm6YvOUll0_1.mp4",
+      "from": 5.15,
+      "label": "Source: KCRA 3 · video posted Dec 12, 2025"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/kwoduL99Djs_2.mp4",
+      "from": 4.19,
+      "label": "Source: KCRA 3 · video posted Dec 11, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The contracts were created that day, the indictment says, and backdated to look as if they were signed in twenty nineteen, twenty twenty and twenty twenty-one. The next day, Williamson picked them up.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The contracts were created that day, the indictment says, and backdated to look as if they were signed in 2019, 2020 and 2021. The next day, Williamson picked them up.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p22.jpg",
+    "pan": [
+     0.199,
+     0.259
+    ],
+    "hl": [
+     0.0,
+     0.3744,
+     1.0,
+     0.089
+    ],
+    "kicker": "INDICTMENT · COUNT 19, PARAGRAPHS 15, 17",
+    "title": "Contracts backdated to 2019, 2020, 2021",
+    "src": "Indictment, U.S. v. Williamson, No. 2:25-cr-00258-TLN (E.D. Cal.), Dkt. 1, filed Nov. 7, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lLArbUloqmw_2.mp4",
+      "from": 4.53,
+      "label": "Source: ABC10 · video posted Nov 13, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/WNCWjTdZEbI_2.mp4",
+      "from": 4.53,
+      "label": "Source: ABC10 · video posted Nov 14, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Here is how the Justice Department's release describes that month. In July twenty twenty-four, Williamson met co-conspirators near the State Capitol to discuss winding down the operation. The F-B-I recorded the meeting.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Here is how the Justice Department's release describes that month. In July 2024, Williamson met co-conspirators near the State Capitol to discuss winding down the operation. The FBI recorded the meeting.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_b.jpg",
+    "pan": [
+     0.496,
+     0.556
+    ],
+    "hl": [
+     0.0,
+     0.5683,
+     1.0,
+     0.295
+    ],
+    "kicker": "U.S. ATTORNEY · DEC 10, 2026",
+    "title": "“The FBI recorded the meeting.”",
+    "src": "U.S. Attorney's Office, E.D. Cal., release, Dec. 10, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/bkm6YvOUll0_2.mp4",
+      "from": 4.19,
+      "label": "Source: KCRA 3 · video posted Dec 12, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/kwoduL99Djs_3.mp4",
+      "from": 5.51,
+      "label": "Source: KCRA 3 · video posted Dec 11, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutors say that at that meeting she asked Campbell to create falsely backdated contracts, to support her eligibility for the loans and loan forgiveness.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/bkm6YvOUll0_3.mp4",
+    "from": 5.51,
+    "label": "Source: KCRA 3 · video posted Dec 12, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/0B3WkBBH2qQ_1.mp4",
+      "from": 10.66,
+      "label": "Source: ABC10 · video posted Dec 5, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On November fourteenth, twenty twenty-four, F-B-I agents interviewed Williamson in Sacramento. She was told the interview was voluntary, and that lying to federal agents is a crime. Prosecutors say she lied anyway, about the payments, about the contracts, and about sharing state government information with former business associates.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On November 14, 2024, FBI agents interviewed Williamson in Sacramento. She was told the interview was voluntary, and that lying to federal agents is a crime. Prosecutors say she lied anyway, about the payments, about the contracts, and about sharing state government information with former business associates.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/53rHAeU37DE_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted May 14, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/10Nw3VmyKHU_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted May 15, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/QuDUvoyG1D4_1.mp4",
+      "from": 0.0,
+      "label": "Source: California Post · video posted May 14, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EVKr7h9dPAA_1.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted May 14, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "There is more. The Justice Department says Williamson gave confidential state government information to a former business associate on multiple occasions, and was recorded discussing strategies to avoid responding to a Public Records Act request, related to litigation involving a former client. The release says her lies were meant to hide those efforts to give former clients and associates an advantage in litigation against the state.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/zUZcf0JiwdE_1.mp4",
+    "from": 0.0,
+    "label": "Source: FOX40 News · video posted May 14, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.2,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EQ8jOjPlsMg_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted May 15, 2026"
+     }
+    },
+    {
+     "at": 0.4,
+     "scene": {
+      "type": "clip",
+      "file": "footage/uWqWZuSFe8Q_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted May 15, 2026"
+     }
+    },
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/XuFRiHMYlWU_1.mp4",
+      "from": 0.0,
+      "label": "Source: KGET News · video posted May 15, 2026"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lkWYwOH2KVo_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Apr 28, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter four. The Tax Returns.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter IV. The Tax Returns",
+   "scene": {
+    "type": "clip",
+    "file": "footage/53rHAeU37DE_2.mp4",
+    "from": 0.0,
+    "label": "CHAPTER IV · THE TAX RETURNS · ABC10 · video posted May 14, 2026"
+   }
+  },
+  {
+   "say": "Then the taxes. For twenty twenty-one, the indictment says, her company deducted about one hundred sixty thousand dollars as business expenses that were really personal. It lists a Chanel handbag and ring, a Fendi handbag and wallet, a private jet charter, and a luxury hotel stay. That is Count 20, one of the counts later dropped.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Then the taxes. For 2021, the indictment says, her company deducted about $160,000 as business expenses that were really personal. It lists a Chanel handbag and ring, a Fendi handbag and wallet, a private jet charter, and a luxury hotel stay. That is Count 20, one of the counts later dropped.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_p23.jpg",
+    "pan": [
+     0.658,
+     0.718
+    ],
+    "hl": [
+     0.0,
+     0.803,
+     1.0,
+     0.1508
+    ],
+    "kicker": "INDICTMENT · COUNT 20, PARAGRAPH 3",
+    "title": "Personal spending, deducted as business",
+    "src": "Indictment, U.S. v. Williamson, No. 2:25-cr-00258-TLN (E.D. Cal.), Dkt. 1, filed Nov. 7, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/10Nw3VmyKHU_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted May 15, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EVKr7h9dPAA_2.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted May 14, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Over three tax years, twenty twenty-one to twenty twenty-three, the Justice Department says she claimed about one point seven million dollars in business deductions for personal spending. Food delivery. Vacations in Mexico and Santa Barbara. Private jets. Home goods. Even veterinary services.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Over three tax years, 2021 to 2023, the Justice Department says she claimed about $1.7 million in business deductions for personal spending. Food delivery. Vacations in Mexico and Santa Barbara. Private jets. Home goods. Even veterinary services.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_c.jpg",
+    "pan": [
+     0.253,
+     0.313
+    ],
+    "hl": [
+     0.0,
+     0.1175,
+     1.0,
+     0.7104
+    ],
+    "kicker": "U.S. ATTORNEY · DEC 10, 2026",
+    "title": "About $1.7 million in false deductions",
+    "src": "U.S. Attorney's Office, E.D. Cal., release, Dec. 10, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/zUZcf0JiwdE_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX40 News · video posted May 14, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EQ8jOjPlsMg_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted May 15, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The tax loss was five hundred four thousand, five hundred twenty-three dollars. In her plea agreement, she agreed to pay all of it back.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The tax loss was $504,523. In her plea agreement, she agreed to pay all of it back.",
+   "scene": {
+    "type": "stat",
+    "kicker": "FALSE TAX RETURNS · 2021–2023",
+    "value": "$504,523",
+    "label": "tax loss she agreed to repay the IRS",
+    "src": "U.S. Attorney's Office, E.D. Cal., May 14, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.45,
+     "scene": {
+      "type": "clip",
+      "file": "footage/uWqWZuSFe8Q_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted May 15, 2026"
+     }
+    },
+    {
+     "at": 0.725,
+     "scene": {
+      "type": "clip",
+      "file": "footage/XuFRiHMYlWU_2.mp4",
+      "from": 0.0,
+      "label": "Source: KGET News · video posted May 15, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter five. The Plea.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter V. The Plea",
+   "scene": {
+    "type": "clip",
+    "file": "footage/53rHAeU37DE_3.mp4",
+    "from": 0.0,
+    "label": "CHAPTER V · THE PLEA · ABC10 · video posted May 14, 2026"
+   }
+  },
+  {
+   "say": "On November twelfth, twenty twenty-five, Williamson was arrested, and a twenty-three-count indictment was unsealed. The U.S. Attorney said it came from a political corruption investigation that began more than three years earlier.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On November 12, 2025, Williamson was arrested, and a 23-count indictment was unsealed. The U.S. Attorney said it came from a political corruption investigation that began more than 3 years earlier.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_d.jpg",
+    "pan": [
+     0.353,
+     0.413
+    ],
+    "hl": [
+     0.0,
+     0.4113,
+     1.0,
+     0.3225
+    ],
+    "kicker": "U.S. ATTORNEY · NOV 12, 2025",
+    "title": "A 23-count indictment is unsealed",
+    "src": "U.S. Attorney's Office, E.D. Cal., release, Nov. 12, 2025 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.45,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Yh2FDMHydo8_2.mp4",
+      "from": 5.61,
+      "label": "Source: FOX40 News · video posted Nov 14, 2025"
+     }
+    },
+    {
+     "at": 0.633,
+     "scene": {
+      "type": "clip",
+      "file": "footage/uPE9okA9H7I_2.mp4",
+      "from": 5.61,
+      "label": "Source: CBS News Sacramento · video posted Nov 14, 2025"
+     }
+    },
+    {
+     "at": 0.817,
+     "scene": {
+      "type": "clip",
+      "file": "footage/DoqxpUmnLdE_2.mp4",
+      "from": 5.61,
+      "label": "Source: CBS 8 San Diego · video posted Nov 15, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "At that point, the charges were only allegations. Williamson was presumed innocent until proven guilty.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_d.jpg",
+    "pan": [
+     0.617,
+     0.677
+    ],
+    "hl": [
+     0.0,
+     0.7634,
+     1.0,
+     0.1479
+    ],
+    "kicker": "U.S. ATTORNEY · NOV 12, 2025",
+    "title": "“…presumed innocent until and unless proven guilty…”",
+    "src": "U.S. Attorney's Office, E.D. Cal., release, Nov. 12, 2025 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/i0Ixa8sAonk_2.mp4",
+      "from": 5.61,
+      "label": "Source: KCRA 3 · video posted Nov 20, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "If convicted on every count, she faced up to twenty years in prison on each count of bank fraud and wire fraud. Up to five years on each count of conspiracy to obstruct and making false statements. And up to three years on each count of subscribing to a false tax return.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "If convicted on every count, she faced up to twenty years in prison on each count of bank fraud and wire fraud. Up to five years on each count of conspiracy to obstruct and making false statements. And up to 3 years on each count of subscribing to a false tax return.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/2dDG9S6A95s_2.mp4",
+    "from": 4.83,
+    "label": "Source: FOX40 News · video posted Nov 20, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lLArbUloqmw_3.mp4",
+      "from": 4.83,
+      "label": "Source: ABC10 · video posted Nov 13, 2025"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/WNCWjTdZEbI_3.mp4",
+      "from": 6.0,
+      "label": "Source: ABC10 · video posted Nov 14, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Yh2FDMHydo8_3.mp4",
+      "from": 6.0,
+      "label": "Source: FOX40 News · video posted Nov 14, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Her co-defendants moved first. Muh-Kluss-key pleaded guilty on November twentieth, twenty twenty-five. Campbell pleaded guilty on December fourth. Each faces up to five years in prison.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Her co-defendants moved first. McCluskie pleaded guilty on November 20, 2025. Campbell pleaded guilty on December 4. Each faces up to five years in prison.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/kwoduL99Djs_1.mp4",
+    "from": 10.66,
+    "label": "Source: KCRA 3 · video posted Dec 11, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/bkm6YvOUll0_1.mp4",
+      "from": 8.75,
+      "label": "Source: KCRA 3 · video posted Dec 12, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On May fourteenth, twenty twenty-six, in Sacramento, Williamson pleaded guilty to three counts. Conspiracy to commit bank and wire fraud. Filing a false tax return. And making false statements to a federal agent. According to Cal-Matters, prosecutors agreed to drop twenty of the twenty-three charges.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On May 14, 2026, in Sacramento, Williamson pleaded guilty to three counts. Conspiracy to commit bank and wire fraud. Filing a false tax return. And making false statements to a federal agent. According to CalMatters, prosecutors agreed to drop 20 of the 23 charges.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/10Nw3VmyKHU_3.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted May 15, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EVKr7h9dPAA_3.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted May 14, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/zUZcf0JiwdE_3.mp4",
+      "from": 0.0,
+      "label": "Source: FOX40 News · video posted May 14, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EVKr7h9dPAA_4.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted May 14, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The plea carried a possible thirty years in prison on the fraud conspiracy count alone. She also agreed to repay the campaign and the I-R-S.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The plea carried a possible 30 years in prison on the fraud conspiracy count alone. She also agreed to repay the campaign and the IRS.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_e.jpg",
+    "pan": [
+     0.23,
+     0.29
+    ],
+    "hl": [
+     0.0,
+     0.3501,
+     1.0,
+     0.2003
+    ],
+    "kicker": "U.S. ATTORNEY · MAY 14, 2026",
+    "title": "Guilty: bank and wire fraud conspiracy, false return, false statements",
+    "src": "U.S. Attorney's Office, E.D. Cal., release, May 14, 2026 (re-typeset)"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EVKr7h9dPAA_5.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted May 14, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/53rHAeU37DE_1.mp4",
+      "from": 5.81,
+      "label": "Source: ABC10 · video posted May 14, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Her lawyer, McGregor Scott, said Muh-Kluss-key told Williamson he had talked with Beh-sair-ah and that everything was good to go, Cal-Matters reported. Scott said he had no direct knowledge of what the two men discussed. The indictment alleges Muh-Kluss-key and Williamson misled the official.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/10Nw3VmyKHU_1.mp4",
+    "from": 5.81,
+    "label": "Source: ABC10 · video posted May 15, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/QuDUvoyG1D4_1.mp4",
+      "from": 5.81,
+      "label": "Source: California Post · video posted May 14, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EVKr7h9dPAA_1.mp4",
+      "from": 5.81,
+      "label": "Source: KCRA 3 · video posted May 14, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/zUZcf0JiwdE_1.mp4",
+      "from": 6.28,
+      "label": "Source: FOX40 News · video posted May 14, 2026"
+     }
+    }
+   ],
+   "show": "Her lawyer, McGregor Scott, said McCluskie told Williamson he had talked with Becerra and that everything was good to go, CalMatters reported. Scott said he had no direct knowledge of what the two men discussed. The indictment alleges McCluskie and Williamson misled the official."
+  },
+  {
+   "say": "Chapter six. The Sentence.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter VI. The Sentence",
+   "scene": {
+    "type": "clip",
+    "file": "footage/CrNmMqOTQl4_1.mp4",
+    "from": 0.0,
+    "label": "CHAPTER VI · THE SENTENCE · KCRA 3 · video posted Dec 11, 2026"
+   }
+  },
+  {
+   "say": "U.S. Attorney Eric Grant said, quote, \"For years, Dana Williamson leveraged the access, influence, and authority entrusted to her for her own personal gain.\" The IRS Criminal Investigation said she abused positions of trust to commit fraud, conceal income and expenses through false tax filings, and then try to mislead investigators.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/CMyhEbIDDz0_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 News Bay Area · video posted Dec 11, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/SZvoKyzw1HM_1.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/u5BEGd0e3Zk_2.mp4",
+      "from": 0.0,
+      "label": "Source: CBS News Sacramento · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ufzBm7xxI9c_2.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Back to the courtroom on Thursday. Prosecutor Michael Anderson, according to K-M-P-H, told the judge, \"She believed she was above the law — untouchable.\" The government asked for thirty-seven months.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Back to the courtroom on Thursday. Prosecutor Michael Anderson, according to KMPH, told the judge, \"She believed she was above the law — untouchable.\" The government asked for 37 months.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/lfjkMYtx8xA_2.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted Dec 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/m0p6QyCu3Ik_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/S6bAKhjOdxo_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Dec 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Her lawyer, McGregor Scott, said, according to K-M-P-H, \"My client's desire was genuinely driven by an attempt to help a friend.\" The defense asked for one year of house arrest and five years of probation, Cal-Matters reported. Former Governor Jerry Brown wrote a letter for her. K-M-P-H quotes it, \"I strongly believe that she has much more to contribute to her community.\"",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/Oy7duJIO4bw_2.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted Dec 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.2,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Jtmd0pwncbc_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX40 News · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.4,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lyeabShutGY_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX40 News · video posted Dec 11, 2026"
+     }
+    },
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/CrNmMqOTQl4_2.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 11, 2026"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/SZvoKyzw1HM_2.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+     }
+    }
+   ],
+   "show": "Her lawyer, McGregor Scott, said, according to KMPH, \"My client's desire was genuinely driven by an attempt to help a friend.\" The defense asked for one year of house arrest and five years of probation, CalMatters reported. Former Governor Jerry Brown wrote a letter for her. KMPH quotes it, \"I strongly believe that she has much more to contribute to her community.\""
+  },
+  {
+   "say": "Williamson told the judge, K-M-P-H reported, \"I take full and complete responsibility.\" And, according to Cal-Matters, she called it \"the biggest mistake of my life.\"",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/u5BEGd0e3Zk_3.mp4",
+    "from": 0.0,
+    "label": "Source: CBS News Sacramento · video posted Dec 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lfjkMYtx8xA_3.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Dec 10, 2026"
+     }
+    }
+   ],
+   "show": "Williamson told the judge, KMPH reported, \"I take full and complete responsibility.\" And, according to CalMatters, she called it \"the biggest mistake of my life.\""
+  },
+  {
+   "say": "Judge Nun-lee said, according to K-M-P-H, \"Those acts do erode public confidence in government.\" And, as Cal-Matters reported, \"Sometimes people fly too close to the sun.\" He added, \"I think you believed you could fix any problem anybody had, by any means necessary.\"",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/m0p6QyCu3Ik_3.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted Dec 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/S6bAKhjOdxo_3.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Oy7duJIO4bw_3.mp4",
+      "from": 0.0,
+      "label": "Source: ABC10 · video posted Dec 10, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/lyeabShutGY_3.mp4",
+      "from": 0.0,
+      "label": "Source: FOX40 News · video posted Dec 11, 2026"
+     }
+    }
+   ],
+   "show": "Judge Nunley said, according to KMPH, \"Those acts do erode public confidence in government.\" And, as CalMatters reported, \"Sometimes people fly too close to the sun.\" He added, \"I think you believed you could fix any problem anybody had, by any means necessary.\""
+  },
+  {
+   "say": "The sentence. Twenty-four months in federal prison. Three years of supervised release. And seven hundred twenty-nine thousand, five hundred twenty-three dollars in restitution.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The sentence. 24 months in federal prison. 3 years of supervised release. And $729,523 in restitution.",
+   "scene": {
+    "type": "verdict",
+    "kicker": "UNITED STATES v. WILLIAMSON",
+    "stamp": "SENTENCED",
+    "big": "24 MONTHS",
+    "sub": "3 years supervised release · $729,523 restitution",
+    "neutral": false
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/CrNmMqOTQl4_3.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 11, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/SZvoKyzw1HM_3.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "She is to surrender on January twenty-first. She asked to serve her sentence at the federal medical center in Fort Worth, Texas, citing her medical needs.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "She is to surrender on January 21. She asked to serve her sentence at the federal medical center in Fort Worth, Texas, citing her medical needs.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/m0p6QyCu3Ik_4.mp4",
+    "from": 0.0,
+    "label": "Source: ABC10 · video posted Dec 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/CrNmMqOTQl4_4.mp4",
+      "from": 0.0,
+      "label": "Source: KCRA 3 · video posted Dec 11, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Sean Muh-Kluss-key is due to be sentenced on April twenty-second, twenty twenty-seven. Greg Campbell has a status hearing on sentencing on December seventeenth. Beh-sair-ah was not charged.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Sean McCluskie is due to be sentenced on April 22, 2027. Greg Campbell has a status hearing on sentencing on December 17. Becerra was not charged.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/SZvoKyzw1HM_4.mp4",
+    "from": 0.0,
+    "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/u5BEGd0e3Zk_1.mp4",
+      "from": 5.15,
+      "label": "Source: CBS News Sacramento · video posted Dec 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So here are the numbers. Two hundred twenty-five thousand dollars diverted. About one point seven million in false deductions. Thirty-seven months requested. Twenty-four months given.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "So here are the numbers. $225,000 diverted. About $1.7 million in false deductions. 37 months requested. 24 months given.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ufzBm7xxI9c_1.mp4",
+    "from": 5.15,
+    "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/iqyqOg7SHjo_1.mp4",
+      "from": 5.15,
+      "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutors asked for thirty-seven months, according to Cal-Matters. The defense asked for house arrest and probation. The judge landed in between. Where would you have landed? Tell us in the comments.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Prosecutors asked for 37 months, according to CalMatters. The defense asked for house arrest and probation. The judge landed in between. Where would you have landed? Tell us in the comments.",
+   "scene": {
+    "type": "end"
+   }
+  }
+ ]
+}

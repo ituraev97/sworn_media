@@ -1,0 +1,70 @@
+{
+ "title": "$225,000 Out of a Dormant Campaign Account: The Chart #shorts",
+ "template": "document-led · indictment chart",
+ "lines": [
+  {
+   "say": "This indictment chart shows how two hundred twenty-five thousand dollars left a dormant campaign account.",
+   "tone": "hype",
+   "show": "This chart from a federal indictment shows how $225,000 left a dormant campaign account.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_flow.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · PARAGRAPH 19",
+    "number": "$225,000",
+    "label": "THE FLOW OF THE MONEY"
+   }
+  },
+  {
+   "say": "Per the indictment, it went through Williamson's company, then Greg Campbell's, then a payroll provider.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/jlR8yeFg7Aw_1.mp4",
+    "from": 4.0,
+    "label": "Source: KTLA 5 · video posted Nov 12, 2025"
+   }
+  },
+  {
+   "say": "It ended in Sean Muh-Kluss-key's bank account.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/3j1YBA82Bp8_1.mp4",
+    "from": 3.0,
+    "label": "Source: KCRA 3 · video posted Nov 12, 2025"
+   },
+   "show": "It ended in Sean McCluskie's bank account."
+  },
+  {
+   "say": "Disguised as pay to his wife, for work prosecutors say she never did.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/0AcAMlWgMbE_1.mp4",
+    "from": 3.0,
+    "label": "Source: ABC7 · video posted Nov 13, 2025"
+   }
+  },
+  {
+   "say": "All three pleaded guilty. Williamson was sentenced to twenty-four months.",
+   "tone": "normal",
+   "show": "All three pleaded guilty. Williamson was sentenced to 24 months.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/vzyf4rWGV3Q_1.mp4",
+    "from": 3.0,
+    "label": "Source: KCRA 3 · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "Would you have caught it?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}
