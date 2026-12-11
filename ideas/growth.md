@@ -276,18 +276,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 4,147,161 | 16 min | Rameshth Neekhra  (67,300 subs, 16 mo) | Finally Karma Caught Up to Bageshwar Baba? 😨 | 01cahdNSDB0
-- 797,249 | 26 min | Alpha Bodycam (4,590 subs, 8 mo) | She Thought She Was Walking Out of a Pawn Shop With $24K — Ends in TOTAL DISASTER | Legal Analysis | y288l0IHAjM
-- 406,413 | 24 min | Bodycam Rico (11,900 subs, 2 mo) | 3 Scammers Cashing $30,000 Fake Check Snitch on Each other After Getting Caught Red Handed | BsR9DdSAW_E
-- 401,918 | 11 min | Fish Tales Channel (1,220 subs, 4 mo) | Paul Tormanen – He Tied Six Bass To Stumps. Bassmaster Banned Him For Life | Documentary | 6D0at8FSZrc
-- 351,455 | 20 min | Bodycam Rico (11,900 subs, 2 mo) | Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce | QJEONo4G17I
-- 346,519 | 28 min | Maroon Originals (19,800 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
-- 235,879 | 23 min | Bodycam Rico (11,900 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
-- 233,226 | 22 min | Bright Nova (2,410 subs, 1 mo) | FBI TAKES DOWN California Fraud Ring - 11 ARRESTED in MASSIVE $17.4M ‘Hard Money’ Senior Scam! | ftfsNarJxIY
-- 229,850 | 8 min | Scam Interceptors (1,800 subs, 12 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
-- 211,923 | 68 min | Twistbound Stories (7,070 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
-- 145,034 | 37 min | Lightbox Documentaries (7,540 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
-- 126,568 | 17 min | Shashi Core  (7,770 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
-- 123,484 | 9 min | Express Report (28,800 subs, 6 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
-- 112,572 | 130 min | All Documentaries  (27,100 subs, 10 mo) | Tenant Won't Leave After Court Order | Nightmare Tenants, Slum Landlords | mcgxG6u6iHw
-- 106,847 | 34 min | Further Study (12,800 subs, 16 mo) | why elizabeth holmes got out early | qQmBH03bHLY
+- 4,157,970 | 16 min | Rameshth Neekhra  (67,700 subs, 16 mo) | Finally Karma Caught Up to Bageshwar Baba? 😨 | 01cahdNSDB0
+- 834,992 | 26 min | Alpha Bodycam (4,770 subs, 8 mo) | She Thought She Was Walking Out of a Pawn Shop With $24K — Ends in TOTAL DISASTER | Legal Analysis | y288l0IHAjM
+- 351,908 | 20 min | Bodycam Rico (12,300 subs, 2 mo) | Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce | QJEONo4G17I
+- 351,014 | 28 min | Maroon Originals (19,900 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
+- 262,672 | 30 min | Alpha Bodycam (4,770 subs, 8 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
+- 240,970 | 23 min | Bodycam Rico (12,300 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
+- 233,777 | 22 min | Bright Nova (2,420 subs, 1 mo) | FBI TAKES DOWN California Fraud Ring - 11 ARRESTED in MASSIVE $17.4M ‘Hard Money’ Senior Scam! | ftfsNarJxIY
+- 230,966 | 8 min | Scam Interceptors (1,880 subs, 12 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
+- 214,302 | 68 min | Twistbound Stories (7,120 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
+- 155,288 | 234 min | Nagorik Multimedia Group (12,600 subs, 5 mo) | ABC 20/20 New 2026 🍀🍀🍀 The Perfect Couple’s Perfect Scam 🍀🍀🍀ABC 20/20 Season 2026 Full Episode | 9DumWCahWfs
+- 145,178 | 37 min | Lightbox Documentaries (7,620 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
+- 130,187 | 17 min | Shashi Core  (7,790 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
+- 123,550 | 9 min | Express Report (28,800 subs, 6 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
+- 107,471 | 34 min | Further Study (12,800 subs, 16 mo) | why elizabeth holmes got out early | qQmBH03bHLY
+- 99,734 | 12 min | All 50 report (2,020 subs, 1 mo) | $906M Medicare Fraud Allegations Against Filipino Nurse As US Authorities Seize $35M In Assets | LBogU7T_qK0
