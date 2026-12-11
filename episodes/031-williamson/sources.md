@@ -1,0 +1,54 @@
+# Sources — episode 031 Dana Williamson (claim → URL); verified items with page references are in factcheck.md
+
+- Press release, U.S. Attorney's Office E.D. Cal.: Sentenced to 2 Years in Prison (Dec. 10, 2026): https://www.justice.gov/usao-edca/pr/california-political-consultant-and-former-public-official-sentenced-2-years-prison
+- Press release, U.S. Attorney's Office E.D. Cal.: Pleads Guilty (May 14, 2026): https://www.justice.gov/usao-edca/pr/california-political-consultant-and-former-public-official-pleads-guilty-conspiracy
+- Press release, U.S. Attorney's Office E.D. Cal.: Charged (Nov. 12, 2025): https://www.justice.gov/usao-edca/pr/california-political-consultant-and-former-public-official-charged-conspiracy-commit
+- Indictment, United States v. Williamson, No. 2:25-cr-00258-TLN (E.D. Cal.), Dkt. 1: https://www.justice.gov/usao-edca/media/1417121/dl?inline
+- Plea agreement, United States v. Williamson: https://www.justice.gov/usao-edca/media/1440761/dl?inline
+- CalMatters, Dec. 2026: Former Becerra aide sentenced to 2 years (source of the 37-month request and the defense request): https://calmatters.org/politics/2026/12/becerra-consultant-williamson-sentencing/
+- CalMatters, May 2026: Newsom's former chief of staff plea deal: https://calmatters.org/politics/2026/05/california-newsom-chief-plea-deal/
+- KMPH, Dec. 10, 2026: sentenced to 2 years (courtroom quotes): https://kmph.com/news/local/former-california-political-aide-sentenced-to-2-years-in-prison-for-campaign-fund-theft-scheme
+- CBS Sacramento, Dec. 10, 2026: https://www.cbsnews.com/sacramento/news/dana-williamson-newsom-becerra-aide-prison-sentence/
+- Footage: CBS News Sacramento, "Dana Williamson sentenced to 2 years in federal prison" (posted 2026-12-10): https://youtu.be/u5BEGd0e3Zk
+- Footage: KCRA 3, "Dana Williamson to be sentenced for fraud scheme" (posted 2026-12-10): https://youtu.be/ufzBm7-xI9c
+- Footage: KCRA 3, "Dana Williamson is sentenced to 2 years in prison" (posted 2026-12-10): https://youtu.be/iq_qOg7SHjo
+- Footage: ABC10, "Dana Williamson was sentenced to 24 months in federal prison" (posted 2026-12-10): https://youtu.be/lfjkMYtx8xA
+- Footage: KCRA 3, "RAW | Dana Williamson, former top aide to Gov. Newsom, arrives at court for sentencing" (posted 2026-12-10): https://youtu.be/vz_f4rWGV3Q
+- Footage: KCRA 3, "Dana Williamson arrives to court for fraud scheme sentencing" (posted 2026-12-10): https://youtu.be/DbVvA8KQOog
+- Footage: ABC10, "Watch | Dana Williamson Sentencing Press Conference" (posted 2026-12-10): https://youtu.be/m0p6QyCu3Ik
+- Footage: ABC10, "Dana Williamson’s attorney discusses the 2-year prison sentence she received" (posted 2026-12-10): https://youtu.be/S6bAKhjOdxo
+- Footage: ABC10, "Former aide to Governor Newsom sentenced to 2 years in federal prison" (posted 2026-12-10): https://youtu.be/O_7duJIO4bw
+- Footage: California Post, "Gavin Newsom’s ex-chief of staff Dana Williamson sentenced to 2 years in prison" (posted 2026-12-10): https://youtu.be/JeKJSc9Szu0
+- Footage: California Post, "Gavin Newsom’s ex-chief of staff Dana Williamson arrives at court for sentencing in fraud " (posted 2026-12-10): https://youtu.be/_SS_iHmsrdo
+- Footage: FOX40 News, "Former Newsom aide to be sentenced in federal corruption case" (posted 2026-12-10): https://youtu.be/Jtmd0pwncbc
+- Footage: FOX40 News, "'Biggest mistake of my life': Dana Williamson sentenced to 2 years in federal prison" (posted 2026-12-11): https://youtu.be/lyeabShutGY
+- Footage: KCRA 3, "Dana Williamson's attorney speaks after her sentencing" (posted 2026-12-11): https://youtu.be/CrNmMqOTQl4
+- Footage: ABC7 News Bay Area, "Gov. Newsom's former chief of staff sentenced in corruption case" (posted 2026-12-11): https://youtu.be/CM_hEbIDDz0
+- Footage: KCRA 3, "LIVE | Reaction to Dana Williamson sentencing" (posted 2026-12-10): https://youtu.be/SZvoK_zw1HM
+- Footage: KTLA 5, "Gov. Gavin Newsom’s former chief of staff indicted on public corruption charges" (posted 2025-11-12): https://youtu.be/jlR8_eFg7Aw
+- Footage: KCRA 3, "Former Gov. Newsom chief of staff accused of funneling dormant campaign funds" (posted 2025-11-12): https://youtu.be/3j1YBA82Bp8
+- Footage: ABC7, "Ex-aide to Newsom indicted for alleged theft of campaign funds" (posted 2025-11-13): https://youtu.be/0AcAMlWgMbE
+- Footage: Sacramento Bee, "Gov. Gavin Newsom’s former chief of staff arrested in FBI public corruption probe" (posted 2025-11-13): https://youtu.be/nwilulqo9zQ
+- Footage: ABC10, "Former Newsom chief of staff Dana Williamson faces corruption charges alongside three othe" (posted 2025-11-13): https://youtu.be/lLArbUloqmw
+- Footage: ABC10, "Former Newsom chief of staff faces 23 charges in federal fraud indictment" (posted 2025-11-14): https://youtu.be/WNCWjTdZEbI
+- Footage: FOX40 News, "New details emerge in case against former chief of staff to Newsom" (posted 2025-11-14): https://youtu.be/Yh2FDMH_do8
+- Footage: CBS News Sacramento, "What those close to Dana Williamson are saying about her indictment" (posted 2025-11-14): https://youtu.be/uPE9okA9H7I
+- Footage: CBS 8 San Diego, "Ex-Newsom aide Dana Williamson faces 23 fraud charges amid scandal" (posted 2025-11-15): https://youtu.be/Doq-pUmnLdE
+- Footage: AP Archive, "Ex-aide to California governor indicted for alleged theft of campaign funds from ex-health" (posted 2025-11-18): https://youtu.be/5C9gQMU3wFk
+- Footage: KCRA 3, "Gov. Newsom reacts to federal charges against former chief of staff" (posted 2025-11-20): https://youtu.be/i0Ixa8sAonk
+- Footage: FOX40 News, "Governor Newsom issues new statement on the indictment of his former Chief of Staff" (posted 2025-11-20): https://youtu.be/2dDG9S6A95s
+- Footage: ABC10, "Dana Williamson pleads guilty in $225K fraud scheme involving Xavier Becerra's campaign fu" (posted 2026-05-14): https://youtu.be/53rHAeU37DE
+- Footage: ABC10, "Former Newsom chief of staff pleads guilty in federal fraud case" (posted 2026-05-15): https://youtu.be/10Nw3Vm_KHU
+- Footage: California Post, "Ex-Newsom aide Dana Williamson pleads guilty in massive corruption case" (posted 2026-05-14): https://youtu.be/QuDUvoyG1D4
+- Footage: KCRA 3, "LIVE | Former Newsom aide Dana Williamson accepts plea deal" (posted 2026-05-14): https://youtu.be/EVKr7h9dPAA
+- Footage: FOX40 News, "Dana Williamson pleads guilty to 3 of 23 counts in corruption trial" (posted 2026-05-14): https://youtu.be/zUZcf0JiwdE
+- Footage: ABC10, "Dana Williamson pleads guilty to three felonies in California political case" (posted 2026-05-15): https://youtu.be/EQ8jOjPlsMg
+- Footage: ABC10, "Dana Williamson pleads guilty to three felonies" (posted 2026-05-15): https://youtu.be/uWqWZuSFe8Q
+- Footage: KGET News, "Dana Williamson pleads guilty on 3 counts" (posted 2026-05-15): https://youtu.be/XuFRiHMYlWU
+- Footage: ABC10, "Two California political aides plead guilty in $200K campaign fund scheme" (posted 2025-12-05): https://youtu.be/0B3WkBBH2qQ
+- Footage: KCRA 3, "Attorney for ex-Newsom chief of staff responds to defendant's absence" (posted 2025-12-11): https://youtu.be/kwoduL99Djs
+- Footage: KCRA 3, "Gov. Newsom's ex-top aide to skip some federal court appearances" (posted 2025-12-12): https://youtu.be/bkm6YvOUll0
+- Footage: ABC10, "Dana Williamson set for court appearance as plea deal talks continue" (posted 2026-04-28): https://youtu.be/lkWYwOH2KVo
+
+Key claims: 24 months / $225,000 / $504,523 / $729,523 / May 14, 2026 plea / July 2024 FBI-recorded meeting / Nov 14, 2024 interview = DOJ release Dec 10, 2026; 23 counts, Jan 2024 subpoena, max penalties = DOJ release Nov 12, 2025; ¶15–19, Count 19 ¶14–17, Count 20 ¶3 = indictment pages 5,6,22,23; 37 months / defense request / 20 of 23 dropped / Jerry Brown office / Becerra victim = CalMatters; Anderson, Scott, Brown, Williamson, Nunley 'erode public confidence' quotes = KMPH; 'fly too close to the sun' = CalMatters.
+Photos: none of persons used (no lawful face found; Wikimedia Commons search empty).

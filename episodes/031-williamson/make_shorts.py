@@ -25,7 +25,7 @@ shorts = [
  {"title": "37 Months Asked, 24 Given: Newsom's Ex-Chief of Staff #shorts", "template": "number reveal (sentence, footage-led)",
   "lines": [
    L("Dana Williamson, a former chief of staff to Governor Newsom, just got twenty-four months in federal prison.", hook("h_sent", tag="SENTENCED · DEC 10, 2026", number="24 MONTHS", label="PROSECUTORS ASKED FOR 37"), show="Dana Williamson, a former chief of staff to Governor Newsom, just got 24 months in federal prison.", tone="hype"),
-   L("Prosecutors had asked for thirty-seven months, CalMatters reported.", clip(S("u5BEGd0e3Zk"), 4.0), show="Prosecutors had asked for 37 months, CalMatters reported."),
+   L("Prosecutors had asked for thirty-seven months, CalMatters reported.", clip(S("lyeabShutGY"), 4.0), show="Prosecutors had asked for 37 months, CalMatters reported."),
    L("She pleaded guilty to conspiring to take two hundred twenty-five thousand dollars from a dormant campaign account.", clip(S("lfjkMYtx8xA"), 5.0), show="She pleaded guilty to conspiring to take $225,000 from a dormant campaign account."),
    L("Plus a false tax return, and lying to the F-B-I.", clip(S("iq_qOg7SHjo"), 3.0), show="Plus a false tax return, and lying to the FBI."),
    L("The judge also ordered seven hundred twenty-nine thousand, five hundred twenty-three dollars in restitution.", clip(S("ufzBm7-xI9c"), 6.0), show="The judge also ordered $729,523 in restitution."),
@@ -34,7 +34,7 @@ shorts = [
  {"title": "$225,000 Out of a Dormant Campaign Account: The Chart #shorts", "template": "document-led · indictment chart",
   "lines": [
    L("This indictment chart shows how two hundred twenty-five thousand dollars left a dormant campaign account.", hook("h_flow", tag="INDICTMENT · PARAGRAPH 19", number="$225,000", label="THE FLOW OF THE MONEY"), show="This chart from a federal indictment shows how $225,000 left a dormant campaign account.", tone="hype"),
-   L("Per the indictment, it went through Williamson's company, then Greg Campbell's, then a payroll provider.", clip(S("jlR8_eFg7Aw"), 4.0)),
+   L("Per the indictment, it went through Williamson's company, then Greg Campbell's, then a payroll provider.", clip(S("nwilulqo9zQ"), 4.0)),
    L("It ended in Sean McCluskie's bank account.", clip(S("3j1YBA82Bp8"), 3.0)),
    L("Disguised as pay to his wife, for work prosecutors say she never did.", clip(S("0AcAMlWgMbE"), 3.0)),
    L("All three pleaded guilty. Williamson was sentenced to twenty-four months.", clip(S("vz_f4rWGV3Q"), 3.0), show="All three pleaded guilty. Williamson was sentenced to 24 months."),

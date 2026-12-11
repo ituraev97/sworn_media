@@ -1,0 +1,55 @@
+{
+ "A": {
+  "left": {
+   "img": "img/plate_A.png",
+   "cover": true,
+   "pos": "35% 50%",
+   "vignette": false,
+   "chip": "ILLUSTRATION"
+  },
+  "right": {
+   "q": [
+    "37 ASKED",
+    "24 GIVEN"
+   ]
+  },
+  "split": 0.56,
+  "tag": "FORMER NEWSOM CHIEF OF STAFF"
+ },
+ "B": {
+  "left": {
+   "q": [
+    "$225K FROM A",
+    "DORMANT",
+    "ACCOUNT"
+   ]
+  },
+  "right": {
+   "img": "img/plate_B.png",
+   "cover": true,
+   "pos": "55% 50%",
+   "vignette": false,
+   "chip": "ILLUSTRATION"
+  },
+  "split": 0.46,
+  "tag": "SENTENCED \u00b7 24 MONTHS"
+ },
+ "C": {
+  "left": {
+   "img": "img/t_doc.jpg",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false,
+   "chip": "RE-TYPESET FROM INDICTMENT"
+  },
+  "right": {
+   "q": [
+    "24",
+    "MONTHS",
+    "NOT 37"
+   ]
+  },
+  "split": 0.5,
+  "tag": "DANA WILLIAMSON"
+ }
+}

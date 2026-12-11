@@ -1,0 +1,90 @@
+{
+ "file": "/home/claude/work/031/out/long.mp4",
+ "type": "long",
+ "duration": 733.74,
+ "size": "1920x1080",
+ "verdict": "WARN",
+ "fails": [],
+ "warns": [
+  "opening: frame 0 is black (it is the hook and the feed/preview frame)"
+ ],
+ "checks": {
+  "format": {
+   "size": "1920x1080",
+   "duration": 733.74,
+   "fps": 30.0,
+   "vcodec": "h264",
+   "status": "PASS"
+  },
+  "audio": {
+   "codec": "aac",
+   "rate": 48000,
+   "channels": 2,
+   "audio_duration": 733.74,
+   "lufs": -14.1,
+   "true_peak": -1.1,
+   "lra": 3.2,
+   "rms_db": {
+    "1": -16.791235,
+    "2": -16.791237,
+    "all": -16.791236
+   },
+   "silences": [],
+   "status": "PASS"
+  },
+  "voice": {
+   "narrator_median_hz": 111.9,
+   "limit_hz": 160,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "mix": {
+   "integrated": -14.1,
+   "speech": -11.7,
+   "pauses": -40.1,
+   "voice_over_background_db": 26.5,
+   "verdict": "PASS",
+   "status": "PASS"
+  },
+  "decode": {
+   "mode": "bidir",
+   "frames": 734,
+   "gop_s": 6.4,
+   "status": "PASS"
+  },
+  "stills": {
+   "black": [],
+   "frozen": [],
+   "packet_threshold": 493,
+   "candidates": 0,
+   "status": "PASS"
+  },
+  "opening": {
+   "frame0_mean": 6.9,
+   "black_frames": 1,
+   "frames": 12,
+   "max_step": 30.53,
+   "change_0_to_3s": 30.87,
+   "status": "WARN"
+  },
+  "variety": {
+   "samples": 734,
+   "sample_step_s": 1.0,
+   "repeat_share": 0.063,
+   "repeat_share_sampled": 0.063,
+   "top_visual": 0.023,
+   "status": "PASS"
+  },
+  "thumbnail": {
+   "present": true,
+   "size": "1280x720",
+   "bytes": 151790,
+   "status": "PASS"
+  }
+ },
+ "sheet": "/home/claude/work/031/out/long.mp4.qa.sheet.jpg",
+ "json": "/home/claude/work/031/out/long.mp4.qa.json",
+ "runtime_s": 82.8,
+ "checked": "2026-12-11T19:24:54+0500",
+ "file_size": 422244502
+}

@@ -24,7 +24,7 @@ for c in POOLJ:
     LABEL[c["name"]] = f"Source: {c['outlet']} · video posted {fmt(c['date'])}"
     PLAN[c["name"]] = _t(c["end"]) - _t(c["start"])
     d = c["date"]
-    g = "SENT" if d >= "2026-12-10" else "PLEA" if d >= "2026-04-01" else "COD" if d.startswith("2025-12") else "IND"
+    g = "SENT" if d >= "2026-12-10" else "PLEA" if d >= "2026-04-01" else "IND"
     GROUP[c["name"]] = g
 def clen(n):
     p = f"{W}/footage/{n}.mp4"
