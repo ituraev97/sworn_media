@@ -1,0 +1,69 @@
+{
+ "title": "Malik Beasley Pleads Guilty: He Fixed His Own NBA Stats #shorts",
+ "template": "number reveal (plea, footage-led)",
+ "lines": [
+  {
+   "say": "Malik Beez-lee, a nine-year N-B-A veteran, pleaded guilty on December ninth to a scheme to fix his own performance in games for bribes.",
+   "tone": "hype",
+   "show": "Malik Beasley, a nine-year NBA veteran, pleaded guilty on December ninth to a scheme to fix his own performance in games for bribes.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_lead.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "PLEADED GUILTY · DEC 9, 2026",
+    "number": "PLEADED GUILTY",
+    "label": "FORMER NBA PLAYER MALIK BEASLEY"
+   }
+  },
+  {
+   "say": "The Justice Department says he told a former teammate in advance whether he would underperform, or overperform, on his betting statistics.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/NVbx0a4Ah70_1.mp4",
+    "from": 6.0,
+    "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+   }
+  },
+  {
+   "say": "The bribes, it says, typically came as gambling debts reduced or paid off.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/kgPQupWuXp8_1.mp4",
+    "from": 2.0,
+    "label": "Source: Reuters · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "Wagers on his fixed performance totaled hundreds of thousands of dollars.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ibapAbxN1rA_1.mp4",
+    "from": 2.0,
+    "label": "Source: Click On Detroit | Local 4 | WDIV · video posted Dec 9, 2026"
+   }
+  },
+  {
+   "say": "The government estimates twenty-four to thirty months in prison, L-A Magazine reported.",
+   "tone": "normal",
+   "show": "The government estimates 24 to 30 months in prison, L.A. Magazine reported.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/GRDyiemxXB0_1.mp4",
+    "from": 2.0,
+    "label": "Source: 9NEWS · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "Is that enough?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

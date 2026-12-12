@@ -1,0 +1,59 @@
+{
+ "title": "Cameos, Then Guilty: Malik Beasley's Plea Day #shorts",
+ "template": "timeline · plea day details",
+ "lines": [
+  {
+   "say": "One forty-four p.m. Malik Beez-lee finishes recording a Kam-ee-oh video. The hearing was set for two thirty.",
+   "tone": "hype",
+   "show": "1:44 p.m. Malik Beasley finishes recording a Cameo video. The hearing was set for two thirty.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_head.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "PLEA DAY · DEC 9, 2026",
+    "number": "1:44 PM",
+    "label": "LAST CAMEO · HEARING AT 2:30"
+   }
+  },
+  {
+   "say": "Front Office Sports reported he had recorded several that day.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/gzcmYiyR2pc_1.mp4",
+    "from": 4.0,
+    "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "In court, L-A Magazine reported, he said he'd had champagne and orange juice at seven thirty that morning.",
+   "tone": "normal",
+   "show": "In court, L.A. Magazine reported, he said he'd had champagne and orange juice at 7:30 that morning.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/TArBTJPO79I_1.mp4",
+    "from": 4.0,
+    "label": "Source: BETNetworks · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "The government and the judge agreed the hearing could go on. He pleaded guilty to wire fraud conspiracy.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fm0JFHpoWvE_1.mp4",
+    "from": 5.0,
+    "label": "Source: Diario AS · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "Full story on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

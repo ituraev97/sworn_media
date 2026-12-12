@@ -1,0 +1,72 @@
+{
+ "plea_head": [
+  "doj_plea",
+  0.207,
+  0.2432
+ ],
+ "plea_lead": [
+  "doj_plea",
+  0.2491,
+  0.3016
+ ],
+ "plea_nocella": [
+  "doj_plea",
+  0.323,
+  0.3755
+ ],
+ "plea_scheme": [
+  "doj_plea",
+  0.3775,
+  0.4651
+ ],
+ "plea_g1": [
+  "doj_plea",
+  0.4865,
+  0.504
+ ],
+ "plea_g2": [
+  "doj_plea",
+  0.5721,
+  0.5896
+ ],
+ "plea_g3": [
+  "doj_plea",
+  0.6577,
+  0.6752
+ ],
+ "plea_total": [
+  "doj_plea",
+  0.7433,
+  0.7725
+ ],
+ "plea_docket": [
+  "doj_plea",
+  0.8795,
+  0.8971
+ ],
+ "ind_head": [
+  "doj_ind",
+  0.153,
+  0.1769
+ ],
+ "ind_lead": [
+  "doj_ind",
+  0.1808,
+  0.2617
+ ],
+ "ind_presume": [
+  "doj_ind",
+  0.6665,
+  0.6935
+ ],
+ "ind_gate": [
+  "doj_ind",
+  0.3709,
+  0.4442
+ ],
+ "ind_nocella": [
+  "doj_ind",
+  0.263,
+  0.3131
+ ]
+}

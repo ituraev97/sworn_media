@@ -1,0 +1,49 @@
+{
+ "title": "The Gatekeeper: Ed Davis Pleaded Guilty a Day Later #shorts",
+ "template": "trailer · document list",
+ "lines": [
+  {
+   "say": "Beez-lee's former teammate Ed Davis was known to the other defendants as his, quote, gatekeeper.",
+   "tone": "hype",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_scheme.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOJ RELEASE · DEC 9, 2026",
+    "number": "GATEKEEPER",
+    "label": "ED DAVIS · BEASLEY'S FORMER TEAMMATE"
+   },
+   "show": "Beasley's former teammate Ed Davis was known to the other defendants as his, quote, gatekeeper."
+  },
+  {
+   "say": "The Justice Department says Davis passed Beez-lee's plans to co-conspirators, who placed wagers on his performance.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/qpaNlOK3GR4_1.mp4",
+    "from": 6.0,
+    "label": "Source: NewsNation · video posted Jun 30, 2026"
+   },
+   "show": "The Justice Department says Davis passed Beasley's plans to co-conspirators, who placed wagers on his performance."
+  },
+  {
+   "say": "The next day, December tenth, Davis pleaded guilty to wire fraud conspiracy too.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/kgPQupWuXp8_1.mp4",
+    "from": 8.0,
+    "label": "Source: Reuters · video posted Dec 10, 2026"
+   }
+  },
+  {
+   "say": "Both are now waiting for sentencing. Full story on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

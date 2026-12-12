@@ -1,0 +1,59 @@
+{
+ "title": "3 Games, 3 Dates: What Beasley Admitted Fixing #shorts",
+ "template": "document-led · plea release games",
+ "lines": [
+  {
+   "say": "January twenty-sixth. February twenty-seventh. March tenth. Three Bucks games, from the Justice Department's release.",
+   "tone": "hype",
+   "show": "January 26. February 27. March 10. Three Bucks games, from the Justice Department's release.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_games.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOJ RELEASE · DEC 9, 2026",
+    "number": "3 GAMES",
+    "label": "BUCKS · 2024"
+   }
+  },
+  {
+   "say": "Cavaliers. Beez-lee told Davis he intended to underperform on rebounding.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/eusGoSXxNxQ_1.mp4",
+    "from": 4.0,
+    "label": "Source: NBC News · video posted Jun 29, 2026"
+   },
+   "show": "Cavaliers. Beasley told Davis he intended to underperform on rebounding."
+  },
+  {
+   "say": "Hornets. Underperform on points, overperform on rebounds.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/BIWDY1y0hYw_1.mp4",
+    "from": 5.0,
+    "label": "Source: ABC News · video posted Jun 29, 2026"
+   }
+  },
+  {
+   "say": "Clippers. Overperform on rebounding. Many of the wagers, the release says, were successful.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/JyZwAjwR8r0_1.mp4",
+    "from": 3.0,
+    "label": "Source: CBS News · video posted Jun 29, 2026"
+   }
+  },
+  {
+   "say": "These are three examples of several, the Justice Department says. Which game surprises you most?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}
