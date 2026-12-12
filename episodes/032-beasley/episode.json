@@ -153,27 +153,27 @@
    "show": "Beasley was a first-round pick in 2016. ESPN reports he played nine seasons for six teams, and earned nearly $60 million. The Justice Department lists him as thirty years old, from Atlanta, Georgia.",
    "scene": {
     "type": "clip",
-    "file": "footage/A3TuYikxAgU_2.mp4",
+    "file": "footage/eusGoSXxNxQ_1.mp4",
     "from": 0.0,
-    "label": "Source: Detroit Pistons · video posted May 20, 2025"
+    "label": "Source: NBC News · video posted Jun 29, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/A3TuYikxAgU_3.mp4",
+      "file": "footage/BIWDY1y0hYw_1.mp4",
       "from": 0.0,
-      "label": "Source: Detroit Pistons · video posted May 20, 2025"
+      "label": "Source: ABC News · video posted Jun 29, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/A3TuYikxAgU_4.mp4",
+      "file": "footage/1TM1ODZYwvM_1.mp4",
       "from": 0.0,
-      "label": "Source: Detroit Pistons · video posted May 20, 2025"
+      "label": "Source: ABC News · video posted Jun 29, 2026"
      }
     }
    ]
@@ -185,27 +185,27 @@
    "show": "By 2024 and 2025 he had emerged as a top three-point shooter with the Detroit Pistons, ESPN says. CBS reports he made 319 threes that season, and averaged 16 points.",
    "scene": {
     "type": "clip",
-    "file": "footage/A3TuYikxAgU_1.mp4",
-    "from": 4.1,
-    "label": "Source: Detroit Pistons · video posted May 20, 2025"
+    "file": "footage/JyZwAjwR8r0_1.mp4",
+    "from": 0.0,
+    "label": "Source: CBS News · video posted Jun 29, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/A3TuYikxAgU_2.mp4",
-      "from": 5.68,
-      "label": "Source: Detroit Pistons · video posted May 20, 2025"
+      "file": "footage/qpaNlOK3GR4_1.mp4",
+      "from": 0.0,
+      "label": "Source: NewsNation · video posted Jun 30, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/A3TuYikxAgU_3.mp4",
-      "from": 5.68,
-      "label": "Source: Detroit Pistons · video posted May 20, 2025"
+      "file": "footage/mMuy8wV8Gy4_1.mp4",
+      "from": 0.0,
+      "label": "Source: CTV News · video posted Jun 29, 2026"
      }
     }
    ]
@@ -217,18 +217,18 @@
    "show": "He has not played in the NBA since. CBS reported in June that he played briefly for a team in Puerto Rico earlier this year.",
    "scene": {
     "type": "clip",
-    "file": "footage/A3TuYikxAgU_4.mp4",
-    "from": 5.68,
-    "label": "Source: Detroit Pistons · video posted May 20, 2025"
+    "file": "footage/Xm5wVsXkzyE_1.mp4",
+    "from": 0.0,
+    "label": "Source: KGW News · video posted Jun 30, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/A3TuYikxAgU_1.mp4",
+      "file": "footage/6FIpTEHZSRo_1.mp4",
       "from": 0.0,
-      "label": "Source: Detroit Pistons · video posted May 20, 2025"
+      "label": "Source: AP Archive · video posted Jul 6, 2026"
      }
     }
    ]
@@ -240,18 +240,18 @@
    "show": "Then, in June 2025, news of a federal investigation broke. ESPN says it came while he was negotiating a three-year, $42 million deal with Detroit.",
    "scene": {
     "type": "clip",
-    "file": "footage/eusGoSXxNxQ_1.mp4",
+    "file": "footage/kvHMJf4Nohs_1.mp4",
     "from": 0.0,
-    "label": "Source: NBC News · video posted Jun 29, 2026"
+    "label": "Source: TMZSports · video posted Jun 29, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/BIWDY1y0hYw_1.mp4",
+      "file": "footage/vucBf6z0Wsc_1.mp4",
       "from": 0.0,
-      "label": "Source: ABC News · video posted Jun 29, 2026"
+      "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
      }
     }
    ]
@@ -263,9 +263,9 @@
    "show": "Chapter II. The Gatekeeper",
    "scene": {
     "type": "clip",
-    "file": "footage/1TM1ODZYwvM_1.mp4",
+    "file": "footage/I0ccyYF6VII_1.mp4",
     "from": 0.0,
-    "label": "CHAPTER II · THE GATEKEEPER · ABC News · video posted Jun 29, 2026"
+    "label": "CHAPTER II · THE GATEKEEPER · WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
    }
   },
   {
@@ -294,9 +294,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/JyZwAjwR8r0_1.mp4",
+      "file": "footage/FWkH2xKgZyY_1.mp4",
       "from": 0.0,
-      "label": "Source: CBS News · video posted Jun 29, 2026"
+      "label": "Source: CBS Detroit · video posted Jun 29, 2026"
      }
     }
    ],
@@ -308,27 +308,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/qpaNlOK3GR4_1.mp4",
+    "file": "footage/uDx0OpSRuxs_1.mp4",
     "from": 0.0,
-    "label": "Source: NewsNation · video posted Jun 30, 2026"
+    "label": "Source: CP24 · video posted Jun 30, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/mMuy8wV8Gy4_1.mp4",
+      "file": "footage/CcxyCNRyHmw_1.mp4",
       "from": 0.0,
-      "label": "Source: CTV News · video posted Jun 29, 2026"
+      "label": "Source: Oxygen True Crime · video posted Jun 30, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/Xm5wVsXkzyE_1.mp4",
+      "file": "footage/alSjxx5FxZY_1.mp4",
       "from": 0.0,
-      "label": "Source: KGW News · video posted Jun 30, 2026"
+      "label": "Source: WMTV | News, Weather & Sports · video posted Jul 1, 2026"
      }
     }
    ]
@@ -363,18 +363,18 @@
    "show": "ABC News reported that prosecutors said he defrauded betting platforms of more than $200,000. The Justice Department says the bets went through multiple betting operators.",
    "scene": {
     "type": "clip",
-    "file": "footage/6FIpTEHZSRo_1.mp4",
+    "file": "footage/buLug8s9eKc_1.mp4",
     "from": 0.0,
-    "label": "Source: AP Archive · video posted Jul 6, 2026"
+    "label": "Source: Newsreel · video posted Jul 2, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/kvHMJf4Nohs_1.mp4",
+      "file": "footage/KuRurx3ACLw_1.mp4",
       "from": 0.0,
-      "label": "Source: TMZSports · video posted Jun 29, 2026"
+      "label": "Source: Fox News · video posted Oct 23, 2025"
      }
     }
    ]
@@ -386,18 +386,18 @@
    "show": "ESPN reports that in December 2023, Davis texted Beasley, quote, Only way you can beat Vegas is sports betting.",
    "scene": {
     "type": "clip",
-    "file": "footage/vucBf6z0Wsc_1.mp4",
+    "file": "footage/cliuvSDDhQU_1.mp4",
     "from": 0.0,
-    "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
+    "label": "Source: PBS NewsHour · video posted Oct 23, 2025"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/I0ccyYF6VII_1.mp4",
+      "file": "footage/Z38yRHkQPrU_1.mp4",
       "from": 0.0,
-      "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
+      "label": "Source: AP Archive · video posted Oct 28, 2025"
      }
     }
    ]
@@ -408,18 +408,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/FWkH2xKgZyY_1.mp4",
+    "file": "footage/EWNktjkGwJw_1.mp4",
     "from": 0.0,
-    "label": "Source: CBS Detroit · video posted Jun 29, 2026"
+    "label": "Source: ESPN · video posted Apr 28, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/uDx0OpSRuxs_1.mp4",
+      "file": "footage/xjFI6YyVIlk_1.mp4",
       "from": 0.0,
-      "label": "Source: CP24 · video posted Jun 30, 2026"
+      "label": "Source: NBA on ESPN · video posted Apr 28, 2026"
      }
     }
    ]
@@ -431,9 +431,9 @@
    "show": "Chapter III. Three Games",
    "scene": {
     "type": "clip",
-    "file": "footage/CcxyCNRyHmw_1.mp4",
+    "file": "footage/DGXPYUflJqA_1.mp4",
     "from": 0.0,
-    "label": "CHAPTER III · THREE GAMES · Oxygen True Crime · video posted Jun 30, 2026"
+    "label": "CHAPTER III · THREE GAMES · Associated Press · video posted Nov 24, 2025"
    }
   },
   {
@@ -463,9 +463,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/alSjxx5FxZY_1.mp4",
+      "file": "footage/06DCcvvsXM8_1.mp4",
       "from": 0.0,
-      "label": "Source: WMTV | News, Weather & Sports · video posted Jul 1, 2026"
+      "label": "Source: ABC News · video posted Apr 18, 2026"
      }
     }
    ]
@@ -496,9 +496,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/buLug8s9eKc_1.mp4",
+      "file": "footage/baeyYlr2Q28_1.mp4",
       "from": 0.0,
-      "label": "Source: Newsreel · video posted Jul 2, 2026"
+      "label": "Source: NewsNation · video posted Apr 28, 2026"
      }
     }
    ]
@@ -529,9 +529,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/eusGoSXxNxQ_2.mp4",
+      "file": "footage/kxpFx5LBHCc_1.mp4",
       "from": 0.0,
-      "label": "Source: NBC News · video posted Jun 29, 2026"
+      "label": "Source: CBS News · video posted Nov 6, 2025"
      }
     }
    ],
@@ -543,18 +543,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/BIWDY1y0hYw_2.mp4",
+    "file": "footage/cDN0OXRdMrM_1.mp4",
     "from": 0.0,
-    "label": "Source: ABC News · video posted Jun 29, 2026"
+    "label": "Source: CNN · video posted Oct 24, 2025"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/JyZwAjwR8r0_2.mp4",
+      "file": "footage/nwLZqyOzTPc_1.mp4",
       "from": 0.0,
-      "label": "Source: CBS News · video posted Jun 29, 2026"
+      "label": "Source: CNBC Television · video posted Oct 24, 2025"
      }
     }
    ]
@@ -576,9 +576,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/NVbx0a4Ah70_2.mp4",
+      "file": "footage/tzXiv4SOyA8_3.mp4",
       "from": 0.0,
-      "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+      "label": "Source: CBS Sports · video posted Oct 23, 2025"
      }
     }
    ]
@@ -590,9 +590,9 @@
    "show": "Chapter IV. The Indictment",
    "scene": {
     "type": "clip",
-    "file": "footage/qpaNlOK3GR4_2.mp4",
-    "from": 0.0,
-    "label": "CHAPTER IV · THE INDICTMENT · NewsNation · video posted Jun 30, 2026"
+    "file": "footage/eusGoSXxNxQ_1.mp4",
+    "from": 5.68,
+    "label": "CHAPTER IV · THE INDICTMENT · NBC News · video posted Jun 29, 2026"
    }
   },
   {
@@ -602,27 +602,27 @@
    "show": "On Monday, June twenty-ninth, 2026, an indictment was unsealed in Brooklyn. Six defendants. Beasley and Davis, plus William Brown, Robert Gorodetsky, Ernesto Plascencia, and a current NBA player agent, Paolo Zamorano.",
    "scene": {
     "type": "clip",
-    "file": "footage/Xm5wVsXkzyE_2.mp4",
-    "from": 0.0,
-    "label": "Source: KGW News · video posted Jun 30, 2026"
+    "file": "footage/BIWDY1y0hYw_1.mp4",
+    "from": 5.68,
+    "label": "Source: ABC News · video posted Jun 29, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/6FIpTEHZSRo_2.mp4",
-      "from": 0.0,
-      "label": "Source: AP Archive · video posted Jul 6, 2026"
+      "file": "footage/1TM1ODZYwvM_1.mp4",
+      "from": 5.68,
+      "label": "Source: ABC News · video posted Jun 29, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/kvHMJf4Nohs_2.mp4",
-      "from": 0.0,
-      "label": "Source: TMZSports · video posted Jun 29, 2026"
+      "file": "footage/JyZwAjwR8r0_1.mp4",
+      "from": 5.54,
+      "label": "Source: CBS News · video posted Jun 29, 2026"
      }
     }
    ]
@@ -653,9 +653,9 @@
      "at": 0.55,
      "scene": {
       "type": "clip",
-      "file": "footage/vucBf6z0Wsc_2.mp4",
-      "from": 0.0,
-      "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
+      "file": "footage/qpaNlOK3GR4_1.mp4",
+      "from": 5.54,
+      "label": "Source: NewsNation · video posted Jun 30, 2026"
      }
     }
    ]
@@ -667,36 +667,36 @@
    "show": "FBI New York Assistant Director in Charge James Barnacle said, quote, As alleged, Malik Beasley allowed himself to be bought and altered his gametime performance to line pockets of Ed Davis and his other co-conspirators. Again, that was the government's allegation at the time.",
    "scene": {
     "type": "clip",
-    "file": "footage/I0ccyYF6VII_2.mp4",
-    "from": 0.0,
-    "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
+    "file": "footage/mMuy8wV8Gy4_1.mp4",
+    "from": 5.54,
+    "label": "Source: CTV News · video posted Jun 29, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/CcxyCNRyHmw_2.mp4",
-      "from": 0.0,
-      "label": "Source: Oxygen True Crime · video posted Jun 30, 2026"
+      "file": "footage/Xm5wVsXkzyE_1.mp4",
+      "from": 6.0,
+      "label": "Source: KGW News · video posted Jun 30, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/buLug8s9eKc_2.mp4",
-      "from": 0.0,
-      "label": "Source: Newsreel · video posted Jul 2, 2026"
+      "file": "footage/6FIpTEHZSRo_1.mp4",
+      "from": 6.0,
+      "label": "Source: AP Archive · video posted Jul 6, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/eusGoSXxNxQ_3.mp4",
-      "from": 0.0,
-      "label": "Source: NBC News · video posted Jun 29, 2026"
+      "file": "footage/kvHMJf4Nohs_1.mp4",
+      "from": 6.39,
+      "label": "Source: TMZSports · video posted Jun 29, 2026"
      }
     }
    ]
@@ -708,27 +708,27 @@
    "show": "Several of the defendants were arrested that day at locations across the country, the release said, and the Justice Department thanked FBI field offices in Charlotte, Los Angeles, Omaha, Chicago and Las Vegas.",
    "scene": {
     "type": "clip",
-    "file": "footage/BIWDY1y0hYw_3.mp4",
-    "from": 0.0,
-    "label": "Source: ABC News · video posted Jun 29, 2026"
+    "file": "footage/vucBf6z0Wsc_1.mp4",
+    "from": 6.39,
+    "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/qpaNlOK3GR4_3.mp4",
-      "from": 0.0,
-      "label": "Source: NewsNation · video posted Jun 30, 2026"
+      "file": "footage/I0ccyYF6VII_1.mp4",
+      "from": 4.1,
+      "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/Xm5wVsXkzyE_3.mp4",
-      "from": 0.0,
-      "label": "Source: KGW News · video posted Jun 30, 2026"
+      "file": "footage/FWkH2xKgZyY_1.mp4",
+      "from": 6.9,
+      "label": "Source: CBS Detroit · video posted Jun 29, 2026"
      }
     }
    ]
@@ -739,27 +739,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/6FIpTEHZSRo_3.mp4",
-    "from": 0.0,
-    "label": "Source: AP Archive · video posted Jul 6, 2026"
+    "file": "footage/uDx0OpSRuxs_1.mp4",
+    "from": 5.15,
+    "label": "Source: CP24 · video posted Jun 30, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/vucBf6z0Wsc_3.mp4",
-      "from": 0.0,
-      "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
+      "file": "footage/CcxyCNRyHmw_1.mp4",
+      "from": 5.15,
+      "label": "Source: Oxygen True Crime · video posted Jun 30, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/CcxyCNRyHmw_3.mp4",
-      "from": 0.0,
-      "label": "Source: Oxygen True Crime · video posted Jun 30, 2026"
+      "file": "footage/alSjxx5FxZY_1.mp4",
+      "from": 5.15,
+      "label": "Source: WMTV | News, Weather & Sports · video posted Jul 1, 2026"
      }
     }
    ],
@@ -772,18 +772,18 @@
    "show": "If convicted, each defendant faced up to 20 years on the wire fraud conspiracy counts and the money laundering count, and 5 years on the bribery count.",
    "scene": {
     "type": "clip",
-    "file": "footage/eusGoSXxNxQ_4.mp4",
-    "from": 0.0,
-    "label": "Source: NBC News · video posted Jun 29, 2026"
+    "file": "footage/buLug8s9eKc_1.mp4",
+    "from": 6.59,
+    "label": "Source: Newsreel · video posted Jul 2, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/qpaNlOK3GR4_4.mp4",
-      "from": 0.0,
-      "label": "Source: NewsNation · video posted Jun 30, 2026"
+      "file": "footage/KuRurx3ACLw_1.mp4",
+      "from": 6.59,
+      "label": "Source: Fox News · video posted Oct 23, 2025"
      }
     }
    ]
@@ -795,18 +795,18 @@
    "show": "In July, Beasley pleaded not guilty and was released on a $100,000 bond, L.A. Magazine reported.",
    "scene": {
     "type": "clip",
-    "file": "footage/Xm5wVsXkzyE_4.mp4",
-    "from": 0.0,
-    "label": "Source: KGW News · video posted Jun 30, 2026"
+    "file": "footage/cliuvSDDhQU_1.mp4",
+    "from": 5.02,
+    "label": "Source: PBS NewsHour · video posted Oct 23, 2025"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/CcxyCNRyHmw_4.mp4",
-      "from": 0.0,
-      "label": "Source: Oxygen True Crime · video posted Jun 30, 2026"
+      "file": "footage/Z38yRHkQPrU_1.mp4",
+      "from": 5.02,
+      "label": "Source: AP Archive · video posted Oct 28, 2025"
      }
     }
    ]
@@ -818,18 +818,18 @@
    "show": "In August, L.A. Magazine reported, he added attorney Jeffrey Lichtman to his legal team. Then, by October, L.A. Magazine reported, his attorneys were negotiating a plea deal.",
    "scene": {
     "type": "clip",
-    "file": "footage/eusGoSXxNxQ_1.mp4",
-    "from": 6.39,
-    "label": "Source: NBC News · video posted Jun 29, 2026"
+    "file": "footage/EWNktjkGwJw_1.mp4",
+    "from": 4.83,
+    "label": "Source: ESPN · video posted Apr 28, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/BIWDY1y0hYw_1.mp4",
-      "from": 6.39,
-      "label": "Source: ABC News · video posted Jun 29, 2026"
+      "file": "footage/xjFI6YyVIlk_1.mp4",
+      "from": 4.83,
+      "label": "Source: NBA on ESPN · video posted Apr 28, 2026"
      }
     }
    ]
@@ -841,45 +841,45 @@
    "show": "He was not the first. The wider gambling sweep was announced on October twenty-third, 2025, by FBI Director Kash Patel and the U.S. Attorney's Office in Brooklyn. Terry Rozier was charged in a sports betting case. Chauncey Billups and Damon Jones were charged in a separate rigged poker case. Lawyers for Rozier and Billups disputed the charges, CBS reported.",
    "scene": {
     "type": "clip",
-    "file": "footage/nDGUmtyIOzg_1.mp4",
-    "from": 0.0,
-    "label": "Source: C-SPAN · video posted Oct 23, 2025"
+    "file": "footage/DGXPYUflJqA_1.mp4",
+    "from": 4.1,
+    "label": "Source: Associated Press · video posted Nov 24, 2025"
    },
    "cuts": [
     {
      "at": 0.2,
      "scene": {
       "type": "clip",
-      "file": "footage/KuRurx3ACLw_1.mp4",
-      "from": 0.0,
-      "label": "Source: Fox News · video posted Oct 23, 2025"
+      "file": "footage/06DCcvvsXM8_1.mp4",
+      "from": 5.08,
+      "label": "Source: ABC News · video posted Apr 18, 2026"
      }
     },
     {
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/cliuvSDDhQU_1.mp4",
-      "from": 0.0,
-      "label": "Source: PBS NewsHour · video posted Oct 23, 2025"
+      "file": "footage/baeyYlr2Q28_1.mp4",
+      "from": 4.81,
+      "label": "Source: NewsNation · video posted Apr 28, 2026"
      }
     },
     {
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/rNpW9aL1kNk_1.mp4",
-      "from": 0.0,
-      "label": "Source: WCNC · video posted Oct 23, 2025"
+      "file": "footage/kxpFx5LBHCc_1.mp4",
+      "from": 3.71,
+      "label": "Source: CBS News · video posted Nov 6, 2025"
      }
     },
     {
      "at": 0.8,
      "scene": {
       "type": "clip",
-      "file": "footage/Z38yRHkQPrU_1.mp4",
-      "from": 0.0,
-      "label": "Source: AP Archive · video posted Oct 28, 2025"
+      "file": "footage/cDN0OXRdMrM_1.mp4",
+      "from": 6.59,
+      "label": "Source: CNN · video posted Oct 24, 2025"
      }
     }
    ]
@@ -891,17 +891,17 @@
    "show": "In April 2026, former NBA player Damon Jones became the first to plead guilty in the sweep, CBS reported. And ESPN notes Beasley is the second NBA player in three years to admit manipulating his performance in a betting scheme, after Jontay Porter.",
    "scene": {
     "type": "clip",
-    "file": "footage/7Ire15Nfkqg_1.mp4",
-    "from": 0.0,
-    "label": "Source: CBS Miami · video posted Oct 23, 2025"
+    "file": "footage/nwLZqyOzTPc_1.mp4",
+    "from": 6.59,
+    "label": "Source: CNBC Television · video posted Oct 24, 2025"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/tzXiv4SOyA8_1.mp4",
-      "from": 0.0,
+      "file": "footage/tzXiv4SOyA8_3.mp4",
+      "from": 4.24,
       "label": "Source: CBS Sports · video posted Oct 23, 2025"
      }
     },
@@ -909,18 +909,18 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/JVeRSugxuKU_1.mp4",
-      "from": 0.0,
-      "label": "Source: NBA on ESPN · video posted Oct 23, 2025"
+      "file": "footage/NVbx0a4Ah70_1.mp4",
+      "from": 6.0,
+      "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/mk2ygyGfcsE_1.mp4",
-      "from": 0.0,
-      "label": "Source: NBC News · video posted Apr 28, 2026"
+      "file": "footage/kgPQupWuXp8_1.mp4",
+      "from": 6.0,
+      "label": "Source: Reuters · video posted Dec 10, 2026"
      }
     }
    ]
@@ -932,9 +932,9 @@
    "show": "Chapter V. The Plea",
    "scene": {
     "type": "clip",
-    "file": "footage/gzcmYiyR2pc_2.mp4",
-    "from": 0.0,
-    "label": "CHAPTER V · THE PLEA · ABS-CBN News · video posted Dec 10, 2026"
+    "file": "footage/GNofJEn3sR0_1.mp4",
+    "from": 5.28,
+    "label": "CHAPTER V · THE PLEA · Reuters · video posted Dec 10, 2026"
    }
   },
   {
@@ -943,18 +943,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/TArBTJPO79I_2.mp4",
-    "from": 0.0,
-    "label": "Source: BETNetworks · video posted Dec 10, 2026"
+    "file": "footage/ibapAbxN1rA_1.mp4",
+    "from": 5.28,
+    "label": "Source: Click On Detroit | Local 4 | WDIV · video posted Dec 9, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/fm0JFHpoWvE_2.mp4",
-      "from": 0.0,
-      "label": "Source: Diario AS · video posted Dec 10, 2026"
+      "file": "footage/GRDyiemxXB0_1.mp4",
+      "from": 5.28,
+      "label": "Source: 9NEWS · video posted Dec 10, 2026"
      }
     }
    ],
@@ -966,18 +966,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/KC9myqXyfOE_2.mp4",
-    "from": 0.0,
-    "label": "Source: TTN World · video posted Dec 10, 2026"
+    "file": "footage/gzcmYiyR2pc_1.mp4",
+    "from": 6.75,
+    "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/NVbx0a4Ah70_3.mp4",
-      "from": 0.0,
-      "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+      "file": "footage/TArBTJPO79I_1.mp4",
+      "from": 6.59,
+      "label": "Source: BETNetworks · video posted Dec 10, 2026"
      }
     }
    ]
@@ -989,18 +989,18 @@
    "show": "According to L.A. Magazine, he also said, quote, I knew what I was doing and I am sorry to the game, my teammates and the Bucks.",
    "scene": {
     "type": "clip",
-    "file": "footage/gzcmYiyR2pc_3.mp4",
-    "from": 0.0,
-    "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
+    "file": "footage/fm0JFHpoWvE_1.mp4",
+    "from": 6.59,
+    "label": "Source: Diario AS · video posted Dec 10, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/TArBTJPO79I_3.mp4",
-      "from": 0.0,
-      "label": "Source: BETNetworks · video posted Dec 10, 2026"
+      "file": "footage/aKXiTBdYpDI_1.mp4",
+      "from": 5.22,
+      "label": "Source: Click On Detroit | Local 4 | WDIV · video posted Oct 28, 2026"
      }
     }
    ]
@@ -1031,9 +1031,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/fm0JFHpoWvE_3.mp4",
-      "from": 0.0,
-      "label": "Source: Diario AS · video posted Dec 10, 2026"
+      "file": "footage/3iCVI2FgYxo_1.mp4",
+      "from": 5.22,
+      "label": "Source: DWS News · video posted Dec 10, 2026"
      }
     }
    ],
@@ -1046,36 +1046,36 @@
    "show": "Some details of the hearing drew attention. L.A. Magazine reported that when the judge asked about alcohol in the previous 48 hours, Beasley said he had champagne and orange juice at 7:30 that morning. The government and the judge agreed the hearing could go on.",
    "scene": {
     "type": "clip",
-    "file": "footage/NVbx0a4Ah70_4.mp4",
+    "file": "footage/KC9myqXyfOE_2.mp4",
     "from": 0.0,
-    "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+    "label": "Source: TTN World · video posted Dec 10, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/NVbx0a4Ah70_1.mp4",
-      "from": 6.0,
-      "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+      "file": "footage/A3TuYikxAgU_1.mp4",
+      "from": 4.1,
+      "label": "Source: Detroit Pistons · video posted May 20, 2025"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/kgPQupWuXp8_1.mp4",
-      "from": 6.0,
-      "label": "Source: Reuters · video posted Dec 10, 2026"
+      "file": "footage/NVbx0a4Ah70_2.mp4",
+      "from": 0.0,
+      "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/GNofJEn3sR0_1.mp4",
-      "from": 5.28,
-      "label": "Source: Reuters · video posted Dec 10, 2026"
+      "file": "footage/gzcmYiyR2pc_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
      }
     }
    ]
@@ -1087,36 +1087,36 @@
    "show": "L.A. Magazine also reported a lunch. Assistant U.S. Attorney Kaitlin Farrell said Beasley paid her bill at a restaurant after they made eye contact. She had the waiter void the transaction. Haney called it a gesture of kindness with no intent to influence the case, and the magistrate judge accepted that.",
    "scene": {
     "type": "clip",
-    "file": "footage/ibapAbxN1rA_1.mp4",
-    "from": 5.28,
-    "label": "Source: Click On Detroit | Local 4 | WDIV · video posted Dec 9, 2026"
+    "file": "footage/TArBTJPO79I_2.mp4",
+    "from": 0.0,
+    "label": "Source: BETNetworks · video posted Dec 10, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/GRDyiemxXB0_1.mp4",
-      "from": 5.28,
-      "label": "Source: 9NEWS · video posted Dec 10, 2026"
+      "file": "footage/fm0JFHpoWvE_2.mp4",
+      "from": 0.0,
+      "label": "Source: Diario AS · video posted Dec 10, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/gzcmYiyR2pc_1.mp4",
-      "from": 6.75,
-      "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
+      "file": "footage/KC9myqXyfOE_2.mp4",
+      "from": 5.61,
+      "label": "Source: TTN World · video posted Dec 10, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/TArBTJPO79I_1.mp4",
-      "from": 6.59,
-      "label": "Source: BETNetworks · video posted Dec 10, 2026"
+      "file": "footage/eusGoSXxNxQ_1.mp4",
+      "from": 9.45,
+      "label": "Source: NBC News · video posted Jun 29, 2026"
      }
     }
    ]
@@ -1128,27 +1128,27 @@
    "show": "Front Office Sports reported he had been recording Cameo videos that afternoon, less than an hour before the hearing was set to begin. The last one was finished at 1:44 in the afternoon. The hearing was set for 2:30.",
    "scene": {
     "type": "clip",
-    "file": "footage/fm0JFHpoWvE_1.mp4",
-    "from": 6.59,
-    "label": "Source: Diario AS · video posted Dec 10, 2026"
+    "file": "footage/BIWDY1y0hYw_2.mp4",
+    "from": 0.0,
+    "label": "Source: ABC News · video posted Jun 29, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/KC9myqXyfOE_1.mp4",
+      "file": "footage/JyZwAjwR8r0_2.mp4",
       "from": 0.0,
-      "label": "Source: TTN World · video posted Dec 10, 2026"
+      "label": "Source: CBS News · video posted Jun 29, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/aKXiTBdYpDI_1.mp4",
-      "from": 5.22,
-      "label": "Source: Click On Detroit | Local 4 | WDIV · video posted Oct 28, 2026"
+      "file": "footage/qpaNlOK3GR4_2.mp4",
+      "from": 0.0,
+      "label": "Source: NewsNation · video posted Jun 30, 2026"
      }
     }
    ]
@@ -1160,27 +1160,27 @@
    "show": "Personal Cameo videos from him mostly cost under $30, Front Office Sports reported, and he had 83 reviews. His lawyer called the day, quote, a day of atonement and acceptance of responsibility.",
    "scene": {
     "type": "clip",
-    "file": "footage/3iCVI2FgYxo_1.mp4",
-    "from": 5.22,
-    "label": "Source: DWS News · video posted Dec 10, 2026"
+    "file": "footage/Xm5wVsXkzyE_2.mp4",
+    "from": 0.0,
+    "label": "Source: KGW News · video posted Jun 30, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/NVbx0a4Ah70_2.mp4",
-      "from": 4.24,
-      "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+      "file": "footage/6FIpTEHZSRo_2.mp4",
+      "from": 0.0,
+      "label": "Source: AP Archive · video posted Jul 6, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/gzcmYiyR2pc_2.mp4",
-      "from": 4.1,
-      "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
+      "file": "footage/kvHMJf4Nohs_2.mp4",
+      "from": 0.0,
+      "label": "Source: TMZSports · video posted Jun 29, 2026"
      }
     }
    ]
@@ -1192,27 +1192,27 @@
    "show": "The judge, ESPN reports, said gambling addiction can be very powerful, and hoped he would continue treatment. Beasley told the court he entered a gambling addiction program in 2024.",
    "scene": {
     "type": "clip",
-    "file": "footage/TArBTJPO79I_2.mp4",
-    "from": 4.43,
-    "label": "Source: BETNetworks · video posted Dec 10, 2026"
+    "file": "footage/vucBf6z0Wsc_2.mp4",
+    "from": 0.0,
+    "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/fm0JFHpoWvE_2.mp4",
-      "from": 4.43,
-      "label": "Source: Diario AS · video posted Dec 10, 2026"
+      "file": "footage/I0ccyYF6VII_2.mp4",
+      "from": 0.0,
+      "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/KC9myqXyfOE_2.mp4",
-      "from": 6.0,
-      "label": "Source: TTN World · video posted Dec 10, 2026"
+      "file": "footage/CcxyCNRyHmw_2.mp4",
+      "from": 0.0,
+      "label": "Source: Oxygen True Crime · video posted Jun 30, 2026"
      }
     }
    ]
@@ -1224,27 +1224,27 @@
    "show": "The plea agreement runs 11 pages. L.A. Magazine reported he also agreed to an obstruction-of-justice enhancement, and that the agreement shields him from additional charges in Brooklyn for certain obstruction conduct from December 2023 through June 2026, if he complies.",
    "scene": {
     "type": "clip",
-    "file": "footage/NVbx0a4Ah70_3.mp4",
-    "from": 6.0,
-    "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+    "file": "footage/buLug8s9eKc_2.mp4",
+    "from": 0.0,
+    "label": "Source: Newsreel · video posted Jul 2, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/gzcmYiyR2pc_3.mp4",
-      "from": 6.2,
-      "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
+      "file": "footage/EWNktjkGwJw_1.mp4",
+      "from": 10.19,
+      "label": "Source: ESPN · video posted Apr 28, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/TArBTJPO79I_3.mp4",
-      "from": 6.2,
-      "label": "Source: BETNetworks · video posted Dec 10, 2026"
+      "file": "footage/xjFI6YyVIlk_1.mp4",
+      "from": 10.63,
+      "label": "Source: NBA on ESPN · video posted Apr 28, 2026"
      }
     }
    ]
@@ -1256,9 +1256,9 @@
    "show": "Chapter VI. What Is Ahead",
    "scene": {
     "type": "clip",
-    "file": "footage/fm0JFHpoWvE_3.mp4",
-    "from": 5.02,
-    "label": "CHAPTER VI · WHAT IS AHEAD · Diario AS · video posted Dec 10, 2026"
+    "file": "footage/kxpFx5LBHCc_1.mp4",
+    "from": 9.51,
+    "label": "CHAPTER VI · WHAT IS AHEAD · CBS News · video posted Nov 6, 2025"
    }
   },
   {
@@ -1268,27 +1268,27 @@
    "show": "Here are the terms. A maximum of 20 years. The government estimates 24 to 30 months in prison, L.A. Magazine reported, if he gets full credit for accepting responsibility. A $25,000 forfeiture. And restitution, to be set at sentencing.",
    "scene": {
     "type": "clip",
-    "file": "footage/NVbx0a4Ah70_4.mp4",
-    "from": 5.61,
-    "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+    "file": "footage/KuRurx3ACLw_2.mp4",
+    "from": 0.0,
+    "label": "Source: Fox News · video posted Oct 23, 2025"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/NVbx0a4Ah70_1.mp4",
+      "file": "footage/cliuvSDDhQU_2.mp4",
       "from": 0.0,
-      "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+      "label": "Source: PBS NewsHour · video posted Oct 23, 2025"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/kgPQupWuXp8_1.mp4",
+      "file": "footage/06DCcvvsXM8_2.mp4",
       "from": 0.0,
-      "label": "Source: Reuters · video posted Dec 10, 2026"
+      "label": "Source: ABC News · video posted Apr 18, 2026"
      }
     }
    ]
@@ -1311,9 +1311,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/GNofJEn3sR0_1.mp4",
+      "file": "footage/baeyYlr2Q28_2.mp4",
       "from": 0.0,
-      "label": "Source: Reuters · video posted Dec 10, 2026"
+      "label": "Source: NewsNation · video posted Apr 28, 2026"
      }
     }
    ]
@@ -1325,36 +1325,36 @@
    "show": "Under the plea agreement, L.A. Magazine reported, the three remaining counts, bribery in sporting contests, honest services wire fraud conspiracy, and money laundering conspiracy, are to be dismissed at sentencing. He also agreed not to appeal a sentence of 33 months or less, L.A. Magazine reported.",
    "scene": {
     "type": "clip",
-    "file": "footage/ibapAbxN1rA_1.mp4",
+    "file": "footage/cDN0OXRdMrM_2.mp4",
     "from": 0.0,
-    "label": "Source: Click On Detroit | Local 4 | WDIV · video posted Dec 9, 2026"
+    "label": "Source: CNN · video posted Oct 24, 2025"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/GRDyiemxXB0_1.mp4",
+      "file": "footage/nwLZqyOzTPc_2.mp4",
       "from": 0.0,
-      "label": "Source: 9NEWS · video posted Dec 10, 2026"
+      "label": "Source: CNBC Television · video posted Oct 24, 2025"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/gzcmYiyR2pc_1.mp4",
+      "file": "footage/A3TuYikxAgU_2.mp4",
       "from": 0.0,
-      "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
+      "label": "Source: Detroit Pistons · video posted May 20, 2025"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/TArBTJPO79I_1.mp4",
-      "from": 0.0,
-      "label": "Source: BETNetworks · video posted Dec 10, 2026"
+      "file": "footage/NVbx0a4Ah70_2.mp4",
+      "from": 5.61,
+      "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
      }
     }
    ]
@@ -1366,36 +1366,36 @@
    "show": "Let us put three numbers side by side. Twenty years is the legal maximum. Twenty-four to thirty months is the government estimate. And 33 months is the ceiling under which he gave up his right to appeal. But none of those is the sentence. That decision belongs to a judge, in October 2027.",
    "scene": {
     "type": "clip",
-    "file": "footage/fm0JFHpoWvE_1.mp4",
-    "from": 0.0,
-    "label": "Source: Diario AS · video posted Dec 10, 2026"
+    "file": "footage/gzcmYiyR2pc_2.mp4",
+    "from": 5.61,
+    "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/KC9myqXyfOE_1.mp4",
-      "from": 6.46,
-      "label": "Source: TTN World · video posted Dec 10, 2026"
+      "file": "footage/TArBTJPO79I_2.mp4",
+      "from": 6.1,
+      "label": "Source: BETNetworks · video posted Dec 10, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/aKXiTBdYpDI_1.mp4",
-      "from": 0.0,
-      "label": "Source: Click On Detroit | Local 4 | WDIV · video posted Oct 28, 2026"
+      "file": "footage/fm0JFHpoWvE_2.mp4",
+      "from": 6.1,
+      "label": "Source: Diario AS · video posted Dec 10, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/3iCVI2FgYxo_1.mp4",
-      "from": 0.0,
-      "label": "Source: DWS News · video posted Dec 10, 2026"
+      "file": "footage/BIWDY1y0hYw_2.mp4",
+      "from": 6.46,
+      "label": "Source: ABC News · video posted Jun 29, 2026"
      }
     }
    ]
@@ -1406,27 +1406,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/NVbx0a4Ah70_2.mp4",
-    "from": 0.0,
-    "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+    "file": "footage/JyZwAjwR8r0_2.mp4",
+    "from": 6.46,
+    "label": "Source: CBS News · video posted Jun 29, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/gzcmYiyR2pc_2.mp4",
-      "from": 0.0,
-      "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
+      "file": "footage/qpaNlOK3GR4_2.mp4",
+      "from": 6.46,
+      "label": "Source: NewsNation · video posted Jun 30, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/TArBTJPO79I_2.mp4",
-      "from": 0.0,
-      "label": "Source: BETNetworks · video posted Dec 10, 2026"
+      "file": "footage/Xm5wVsXkzyE_2.mp4",
+      "from": 5.41,
+      "label": "Source: KGW News · video posted Jun 30, 2026"
      }
     }
    ]
@@ -1438,27 +1438,27 @@
    "show": "ESPN reports NBA spokesperson Mike Bass said, quote, Protecting the integrity of NBA competition remains our highest priority. Beasley's lawyer, Steve Haney, said, quote, This is not the end of the Malik Beasley story.",
    "scene": {
     "type": "clip",
-    "file": "footage/fm0JFHpoWvE_2.mp4",
-    "from": 0.0,
-    "label": "Source: Diario AS · video posted Dec 10, 2026"
+    "file": "footage/6FIpTEHZSRo_2.mp4",
+    "from": 5.41,
+    "label": "Source: AP Archive · video posted Jul 6, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/KC9myqXyfOE_2.mp4",
-      "from": 0.0,
-      "label": "Source: TTN World · video posted Dec 10, 2026"
+      "file": "footage/kvHMJf4Nohs_2.mp4",
+      "from": 5.41,
+      "label": "Source: TMZSports · video posted Jun 29, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/NVbx0a4Ah70_3.mp4",
-      "from": 0.0,
-      "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+      "file": "footage/vucBf6z0Wsc_2.mp4",
+      "from": 5.02,
+      "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
      }
     }
    ]
@@ -1469,27 +1469,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/gzcmYiyR2pc_3.mp4",
-    "from": 0.0,
-    "label": "Source: ABS-CBN News · video posted Dec 10, 2026"
+    "file": "footage/I0ccyYF6VII_2.mp4",
+    "from": 5.02,
+    "label": "Source: WXYZ-TV Detroit | Channel 7 · video posted Jun 29, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/TArBTJPO79I_3.mp4",
-      "from": 0.0,
-      "label": "Source: BETNetworks · video posted Dec 10, 2026"
+      "file": "footage/CcxyCNRyHmw_2.mp4",
+      "from": 5.02,
+      "label": "Source: Oxygen True Crime · video posted Jun 30, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/fm0JFHpoWvE_3.mp4",
-      "from": 0.0,
-      "label": "Source: Diario AS · video posted Dec 10, 2026"
+      "file": "footage/buLug8s9eKc_2.mp4",
+      "from": 6.59,
+      "label": "Source: Newsreel · video posted Jul 2, 2026"
      }
     }
    ],
@@ -1502,27 +1502,27 @@
    "show": "So here are the numbers. Nine seasons. Nearly sixty million dollars earned. Hundreds of thousands of dollars in fraudulent wagers. And a government estimate of 24 to 30 months.",
    "scene": {
     "type": "clip",
-    "file": "footage/NVbx0a4Ah70_4.mp4",
-    "from": 0.0,
-    "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+    "file": "footage/KuRurx3ACLw_2.mp4",
+    "from": 6.46,
+    "label": "Source: Fox News · video posted Oct 23, 2025"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/NVbx0a4Ah70_1.mp4",
+      "file": "footage/cliuvSDDhQU_2.mp4",
       "from": 6.46,
-      "label": "Source: NBA on ESPN · video posted Dec 9, 2026"
+      "label": "Source: PBS NewsHour · video posted Oct 23, 2025"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/kgPQupWuXp8_1.mp4",
+      "file": "footage/06DCcvvsXM8_2.mp4",
       "from": 6.46,
-      "label": "Source: Reuters · video posted Dec 10, 2026"
+      "label": "Source: ABC News · video posted Apr 18, 2026"
      }
     }
    ]

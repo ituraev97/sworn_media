@@ -38,7 +38,7 @@ CL = {}; ptr = {}
 def take(n, d):
     if n not in CL: CL[n] = clen(n); ptr[n] = 0.0
     a = ptr[n]
-    if a + d > CL[n] - 0.2: a = 0.0
+    if a + d > CL[n] - 0.2: a = max(0.0, CL[n] - 0.2 - d)
     ptr[n] = a + d + 0.5
     return round(a, 2)
 def clipscene(n, d): return {"type": "clip", "file": f"footage/{n}.mp4", "from": take(n, d + 0.6), "label": LABEL[n]}
@@ -52,9 +52,22 @@ def mkpool(g):
     for w in sorted(byw): out += byw[w]
     return out
 POOLS = {k: mkpool(k) for k in ("PLEA", "IND", "PROBE", "CAREER")}; CUR = {k: 0 for k in POOLS}
+def cap(n):
+    if n not in CL: CL[n] = clen(n); ptr[n] = 0.0
+    return CL[n] - ptr[n] - 0.2
+SRCUSE = {}
 def nx(k, n):
-    p = POOLS[k] or POOLS["IND"] or POOLS["PLEA"]; r = []
-    for _ in range(n): r.append(p[CUR[k] % len(p)]); CUR[k] += 1
+    # least-used source first (max variety), preferring pool k; never wrap a clip to 0.0
+    r = []
+    for _ in range(n):
+        best = None
+        for pk in [k] + [x for x in ("IND", "PROBE", "PLEA", "CAREER") if x != k]:
+            for nm in POOLS[pk]:
+                if nm in r or cap(nm) < 5.0: continue
+                u = SRCUSE.get(nm.rsplit("_", 1)[0], 0) + (0 if pk == k else 0.5)
+                if best is None or u < best[0]: best = (u, nm)
+        if best:
+            r.append(best[1]); SRCUSE[best[1].rsplit("_", 1)[0]] = SRCUSE.get(best[1].rsplit("_", 1)[0], 0) + 1
     return r
 def L(say, kind, payload, show=None, tone="normal", clips=None, at=0.5): return (say, kind, payload, show, tone, clips, at)
 C = lambda say, pool, n=6, show=None, tone="normal": L(say, "C", (pool, n), show, tone)

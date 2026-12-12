@@ -1,0 +1,56 @@
+{
+ "A": {
+  "left": {
+   "img": "img/plate_A2.png",
+   "cover": true,
+   "pos": "50% 25%",
+   "vignette": false,
+   "chip": "AI ILLUSTRATION"
+  },
+  "right": {
+   "q": [
+    "24\u201330",
+    "MONTHS",
+    "ESTIMATED"
+   ]
+  },
+  "split": 0.6,
+  "tag": "PLEADED GUILTY"
+ },
+ "B": {
+  "left": {
+   "q": [
+    "NEARLY",
+    "$60M",
+    "EARNED"
+   ]
+  },
+  "right": {
+   "img": "img/plate_B.png",
+   "cover": true,
+   "pos": "50% 50%",
+   "vignette": false,
+   "chip": "ILLUSTRATION"
+  },
+  "split": 0.46,
+  "tag": "PLEADED GUILTY"
+ },
+ "C": {
+  "left": {
+   "img": "img/t_doc.jpg",
+   "cover": true,
+   "pos": "50% 0%",
+   "vignette": false,
+   "chip": "RE-TYPESET FROM DOJ RELEASE"
+  },
+  "right": {
+   "q": [
+    "HE FIXED",
+    "HIS OWN",
+    "STATS"
+   ]
+  },
+  "split": 0.5,
+  "tag": "PLEADED GUILTY"
+ }
+}
