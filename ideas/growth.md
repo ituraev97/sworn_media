@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-11)
+# FIX FIRST — automatic health check of this channel (2026-12-12)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -273,21 +273,3 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - Voice audit 2026-11-28: SWORN narration is the flattest of all channels (pitch variation 2.6–2.7 semitones, loudness range 10 dB = monotone). Every run must really use Chatterbox via the TTS relay; if it falls back to Kokoro, use the 'livelier Kokoro' method from coldwarrant-media pipeline/tts_ep.py (commit 54a45a8, owner choice 2026-11-27): blend of voices, per-sentence synthesis, short sentences slower + longer pause, long ones quicker, ±2% jitter — measured on COLD WARRANT as lively as Chatterbox.
 - Mark ~25% of paragraphs tone "hype" (verdicts, the moment the fraud is exposed, numbers) and ~15% "calm" (context) — the relay engine became more expressive today.
 - Target 150–165 words/min for longs, no silence > 0.6 s except one deliberate beat before a reveal.
-
-## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
-views | minutes | channel (subs, channel age) | title | id
-- 4,157,970 | 16 min | Rameshth Neekhra  (67,700 subs, 16 mo) | Finally Karma Caught Up to Bageshwar Baba? 😨 | 01cahdNSDB0
-- 834,992 | 26 min | Alpha Bodycam (4,770 subs, 8 mo) | She Thought She Was Walking Out of a Pawn Shop With $24K — Ends in TOTAL DISASTER | Legal Analysis | y288l0IHAjM
-- 351,908 | 20 min | Bodycam Rico (12,300 subs, 2 mo) | Serial Squatter Gets Evicted From 5 Homes After Fake Checks Bounce | QJEONo4G17I
-- 351,014 | 28 min | Maroon Originals (19,900 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
-- 262,672 | 30 min | Alpha Bodycam (4,770 subs, 8 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
-- 240,970 | 23 min | Bodycam Rico (12,300 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
-- 233,777 | 22 min | Bright Nova (2,420 subs, 1 mo) | FBI TAKES DOWN California Fraud Ring - 11 ARRESTED in MASSIVE $17.4M ‘Hard Money’ Senior Scam! | ftfsNarJxIY
-- 230,966 | 8 min | Scam Interceptors (1,880 subs, 12 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
-- 214,302 | 68 min | Twistbound Stories (7,120 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
-- 155,288 | 234 min | Nagorik Multimedia Group (12,600 subs, 5 mo) | ABC 20/20 New 2026 🍀🍀🍀 The Perfect Couple’s Perfect Scam 🍀🍀🍀ABC 20/20 Season 2026 Full Episode | 9DumWCahWfs
-- 145,178 | 37 min | Lightbox Documentaries (7,620 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
-- 130,187 | 17 min | Shashi Core  (7,790 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
-- 123,550 | 9 min | Express Report (28,800 subs, 6 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
-- 107,471 | 34 min | Further Study (12,800 subs, 16 mo) | why elizabeth holmes got out early | qQmBH03bHLY
-- 99,734 | 12 min | All 50 report (2,020 subs, 1 mo) | $906M Medicare Fraud Allegations Against Filipino Nurse As US Authorities Seize $35M In Assets | LBogU7T_qK0
