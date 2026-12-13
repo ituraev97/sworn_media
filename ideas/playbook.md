@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Long: 12–14 мин (registry 12–15). Наши: 0qhF6QSVQ88 928 s (досмотр 72.7% на 10%, 45.5% на 50%, 27.3% на 90% — лучшая кривая), znJ6izFPKUc 815 s (55% на 10%, 45% на 50%), TwKwSIpXuT8 834 s (36.95% среднего). Конкуренты: efaTkaexg0U 1815 s (107 479), YNfw6MwjrHc 6456 s (105 443). Shorts: 32 с (i4Uhneso1Qw — 1 151 просм., 76.75% досмотра), 34 с (U0RY_jRiHPs — 538).
+Long: 12–15 мин (регламент ≥10:00). Наши 693–981 s: aJHMXNa4Jp4 693 s — 714 просм., TwKwSIpXuT8 834 s — 297, wyKrcCmqwY8 981 s — 118 (медиана 32.5). Кривые: aJHMXNa4Jp4 37% на 10%, 21% на 25%, 13% на 50%; 5H2dkkzRCW8 (810 s, «Georgia inmates fake jury duty scams») 76% на 10%, 68% на 25%, 55% на 50%, 53% на 90% — лучшее удержание; 0qhF6QSVQ88 (928 s): 64/50/43/21%. Конкуренты: efaTkaexg0U 1815 s (112 856), YNfw6MwjrHc 6456 s (119 022). Shorts: 26–32 s (i4Uhneso1Qw 32 s — 1 151, 7Vm78i8kUDE 26 s — 845), медиана 59.5, досмотр 50.4%.
 
 ## Pacing
-Long: сильная кривая у 0qhF6QSVQ88 — 72.7% остаются на 10%, 45.5% на 50% (рассказ по ходу дела с конкретными суммами); Short 32 с: срок в первой фразе → схема → вопрос «Was 37 months enough?».
+У 5H2dkkzRCW8 удержание 68% на 25% и 55% на 50% — история с коротким чётким сюжетом (схема → поимка → приговор); у aJHMXNa4Jp4 к 10% осталось 37% — вступление с предысторией теряет зрителя. Ставить факт из дела и ставку в первые 30 s, затем «A, then B» по главам.
 
 ## Hooks (first 10 s)
-- СРОК + ПОВОРОТ (наш лучший Short i4Uhneso1Qw): «37 months in prison. That's the sentence for the former mayor of Jackson who took $50,000 from developers secretly working for the FBI.» Пример: «[N] years. That's what the CFO got for a lie he told in one email.»
-- ДАТА + ТЕКСТ СООБЩЕНИЯ (TwKwSIpXuT8): «May 14th, 2026. According to federal prosecutors, a text message arrives for the man running an investment firm…». Пример: «According to prosecutors, one text message moved $[X] million in [N] minutes.»
-- ЗАЯВЛЕНИЕ СВИДЕТЕЛЯ ВНУТРИ (Times Radio efaTkaexg0U): «Some are calling it the wildest thing they've ever seen.» Пример: «"I worked with him." A former colleague says what the jury never heard.»
+- ПРИГОВОР ЦИФРОЙ (i4Uhneso1Qw): «37 months in prison. That's the sentence for the former mayor of Jackson.» Пример: «Eleven years. That's what a judge gave the man who ran a $600M fund.»
+- ЗАПРОС ПРОТИВ ПРИГОВОРА «A, then B» (7Vm78i8kUDE): «Prosecutors asked for 262 months. The judge gave Brent Covar 144.» Пример: «The jury needed four hours to convict. The sentencing took two minutes.»
+- СЦЕНА С ДАТОЙ + ФБР-ДЕТАЛЬ (aJHMXNa4Jp4): «December 4th, 2026. A woman the FBI has called one of its most wanted fraudsters arrives in Houston.» Или мидсцена из зала суда как у Judge Caprio (ra7ju0W3tCg, 20 157): сразу реплика судьи.
 
 ## Title formulas
-- [Срок/Число]: [Кто] и [схема] — «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting».
-- [Имя компании]: [Кто] CHARGED — «Backward Hat Capital: 2 Founders of $600M Forex Fund CHARGED».
-- Комментарий очевидца: «What Elizabeth Holmes' Former Colleagues Make of the New Film», «He Murdered a Lawyer, Then Tried to Be One Himself» (22k) — парадокс-описание судьбы.
+- ИМЯ: ТОЧНАЯ ЦИФРА, ДЕТАЛЬ ДЕЛА (статус): «Emylee Thai: $142M Medicare Case, Fled to Vietnam (Charged)» (aJHMXNa4Jp4, 714). Пример: «Name: $12M Tax Case, a Safe in the Garage (Charged)»
+- «A, then B» из регламента TITLES TO WIN: «Huawei Convicted: $100M Through U.S. Banks, a Robot Arm in a Backpack, 10 of 12 Counts» (0qhF6QSVQ88) / «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting». Пример: «Convicted: 14 Counts, One Forged Letter»
+- Громкая тема + «Inside the…» (FTX YNfw6MwjrHc, 119 022): «FTX Scandal: Inside the Money, Greed and Deception». У нас вместо «Greed» — цифра и статус: «Inside the $8B Hole: What the Jury Saw».
 
 ## Thumbnails
-- ОДНО лицо крупным планом, часть лица обрезана краем: у Holmes — глаза и улыбка, подпись в два цвета «WE WORKED / WITH HER» (белый на чёрном, оранжевый на чёрном; efaTkaexg0U, 107k) — registry то же: «одно эмоциональное лицо + короткая фраза».
-- Лицо с эффектом «разлома» (половина портрета / половина экран-пиксель на светлом фоне, зелёная рамка) — SBF (YNfw6MwjrHc, 105k): один образ, никакой коллажности.
-- Только лица тех, о ком ролик (registry: Meng Wanzhou показана без суда — ошибка); максимум 1 штамп; реальные документы вместо AI-«испорченных» бумаг.
+- Сплит: слева фото обвиняемого из легального источника (DOJ/FBI, Wikimedia PD) с красной плашкой «FEDS SAY · CHARGED», справа тёмно-синяя панель и 3 строки белым/жёлтым: «$142M / FLED TO / VIETNAM» (наш aJHMXNa4Jp4).
+- Крупное лицо на весь кадр с эмоцией; половина лица искажена (экранная/пиксельная) как у SBF в YNfw6MwjrHc — приём «публичный образ vs реальность», без текста. Рамка тёмно-зелёная.
+- Не более 3 слов цифр и места, жёлтый как акцент на последнем слове; «fraud» только после приговора/признания, до того — «CHARGED» или «ALLEGED» на плашке.
 
 ## Avoid
-- Обложки-коллажи из 4–5 элементов и AI-документы — у победителей одно лицо и 2–3 слова.
-- Лонги без цифры срока/суммы в первой фразе — у TwKwSIpXuT8 среднее удержание 36.95%, у i4Uhneso1Qw Short со сроком — 76.75%.
+- Длинная биография до самого дела (aJHMXNa4Jp4: 53% на 5% → 37% на 10% → 21% на 25%): у 5H2dkkzRCW8 (темa — схема мошенничества с цифрой 800+ в заголовке) удержание 87% на 5% и 68% на 25%.
+- Однотипные заголовки «Name: sum, статус» без точной детали дела: у победителей конкурентов (FTX, Holmes) крючок — тема-событие, у нашей серии «Chokwe Antar Lumumba: $50K Bribe» — 118 просм.
