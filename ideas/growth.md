@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-12)
+# FIX FIRST — automatic health check of this channel (2026-12-13)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -273,3 +273,21 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - Voice audit 2026-11-28: SWORN narration is the flattest of all channels (pitch variation 2.6–2.7 semitones, loudness range 10 dB = monotone). Every run must really use Chatterbox via the TTS relay; if it falls back to Kokoro, use the 'livelier Kokoro' method from coldwarrant-media pipeline/tts_ep.py (commit 54a45a8, owner choice 2026-11-27): blend of voices, per-sentence synthesis, short sentences slower + longer pause, long ones quicker, ±2% jitter — measured on COLD WARRANT as lively as Chatterbox.
 - Mark ~25% of paragraphs tone "hype" (verdicts, the moment the fraud is exposed, numbers) and ~15% "calm" (context) — the relay engine became more expressive today.
 - Target 150–165 words/min for longs, no silence > 0.6 s except one deliberate beat before a reveal.
+
+## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
+views | minutes | channel (subs, channel age) | title | id
+- 898,443 | 26 min | Alpha Bodycam (5,130 subs, 8 mo) | She Thought She Was Walking Out of a Pawn Shop With $24K — Ends in TOTAL DISASTER | Legal Analysis | y288l0IHAjM
+- 361,642 | 28 min | Maroon Originals (20,100 subs, 1 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
+- 306,067 | 13 min | Latens (751 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
+- 277,215 | 30 min | Alpha Bodycam (5,130 subs, 8 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
+- 251,100 | 23 min | Bodycam Rico (13,300 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
+- 233,577 | 8 min | Scam Interceptors (1,970 subs, 12 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
+- 219,582 | 68 min | Twistbound Stories (7,250 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
+- 207,482 | 46 min | Alpha Bodycam (5,130 subs, 8 mo) | She Hit 3 Banks With Stolen Checks — Friends Fled & Left a Surprise in Her Purse | WqMT8CYl5xc
+- 205,720 | 33 min | Alpha Bodycam (5,130 subs, 8 mo) | Couple Uses Fake IDs at 2 Banks — Then She Ruins Everything by Talking | Z6CdBYUgGbk
+- 158,855 | 234 min | Nagorik Multimedia Group (12,900 subs, 5 mo) | ABC 20/20 New 2026 🍀🍀🍀 The Perfect Couple’s Perfect Scam 🍀🍀🍀ABC 20/20 Season 2026 Full Episode | 9DumWCahWfs
+- 145,464 | 37 min | Lightbox Documentaries (7,720 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
+- 135,392 | 17 min | Shashi Core  (7,830 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
+- 130,800 | 34 min | The State Archive (17,600 subs, 6 mo) | Why Everyone Who Worked for Warren Buffet Hated Him | XHgMjBc0qME
+- 123,609 | 9 min | Express Report (28,800 subs, 7 mo) | I EXPOSED The Sickest Scandal On London's Streets (The Dark Truth) | UyHKKCiCO20
+- 108,700 | 34 min | Further Study (12,900 subs, 17 mo) | why elizabeth holmes got out early | qQmBH03bHLY
