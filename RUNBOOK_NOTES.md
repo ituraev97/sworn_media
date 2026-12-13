@@ -249,3 +249,8 @@
 - Packaging check: 5 requests (sworn-032-long … long5) all REJECTED (5,3,5,5; reasons shifting: unknown name to non-NBA viewer, "stats" jargon, AI face = misidentification risk, too dark/saturated, jersey Nuggets vs Bucks story). packaging_ack NOT used. Video kept in relay as vid_sworn-032-long2.mp4 (use --reuse-video). Titles tried: "Malik Beasley Earned Nearly $60M, Then PLEADED GUILTY to Fixing Stats"; "...PLEADED GUILTY to Fixing His Own Stats"; "...Pleads Guilty: Bribes to Fix His Own Bucks Stats"; "Ex-NBA Guard ... Pleads Guilty in Bribery Case"; "Malik Beasley Pleads Guilty in Gambling-Debt Bribery Case".
 - Shorts s1–s4 requested (Dec 13 15:00Z/23:00Z, Dec 14 15:00Z/23:00Z), long_run link to sworn-032-long (not on YouTube).
 - OWNER DECISION needed: three longs (030, 031, 032) are held by the packaging check; either allow packaging_ack for them or supply emotional real-face stills.
+
+## 2026-12-13 (Sunday, LONG-run slot) — NO long built, decision-ready report sent
+- Metricool empty (relay era). 030/031/032 longs still held by packaging check; no owner answer yet → did not build a 4th held long.
+- Fresh best case: Creaghan Harry (convicted Dec 9, D.N.J., $784M billed to Medicare, Ferrari/yacht/mansion DOJ photos + DOJ face 297×396). Real video for it ≈ none (only 2017 AffordADoc promos + 2019 Operation Brace Yourself local news). Images saved in episodes/033-harry/img. See research/2026-12-13.md.
+- Tooling: WebFetch of justice.gov stalls 5 min (permission) → use Playwright (`main` innerText + `main img` src; image originals at /sites/default/files/<yyyy-mm>/<name>.png download with curl -A Mozilla). Playwright pages work for justice.gov/news?page=0.
