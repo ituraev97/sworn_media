@@ -254,3 +254,11 @@
 - Metricool empty (relay era). 030/031/032 longs still held by packaging check; no owner answer yet → did not build a 4th held long.
 - Fresh best case: Creaghan Harry (convicted Dec 9, D.N.J., $784M billed to Medicare, Ferrari/yacht/mansion DOJ photos + DOJ face 297×396). Real video for it ≈ none (only 2017 AffordADoc promos + 2019 Operation Brace Yourself local news). Images saved in episodes/033-harry/img. See research/2026-12-13.md.
 - Tooling: WebFetch of justice.gov stalls 5 min (permission) → use Playwright (`main` innerText + `main img` src; image originals at /sites/default/files/<yyyy-mm>/<name>.png download with curl -A Mozilla). Playwright pages work for justice.gov/news?page=0.
+
+## 2026-12-14 (Monday, LONG-run slot) — NO long built; Thao (042) verdict package prepared
+- Weekly review done (Performance rules rules 4 and 7 refreshed, changelog line). Metricool YouTube analytics still return rows (Nov 15–Dec 10): first number = views; second number is not reliably AVD for longs — do not use it.
+- Metricool schedule empty (relay era). 030/031/032 still held; no owner answer; packaging_ack not used.
+- Case: Sheng Thao (jury out since Dec 3, resumes Dec 14). Face = Commons PD portrait: the API/original URLs 429 from curl, but Playwright `p.request.get(url,{headers:{Referer:'https://commons.wikimedia.org/'}})` on the 960px thumb URL works (/home/claude/work/thao/dl.js pattern).
+- Footage: wave 034a = 40 clips ordered at ~12:50 ET Dec 14 (blind 11-s windows; check ffprobe v:0 for audio-only, expect ~30 % loss). Relay keeps clips 7 days (until ~Dec 21). clips list in episodes/034-thao/clips_a.json.
+- justice.gov news listing: `main a` filter misses items; use all `a` with /pr/ (list2.js pattern). WebSearch for "this week" is stale; searching a specific named case (trial + verdict) returns live results.
+- NEXT RUN FIRST: verdict check for Thao. Verdict → build 034 immediately; do NOT trust YouTube titles claiming "GUILTY" (a channel posted one on Dec 11 with no verdict).

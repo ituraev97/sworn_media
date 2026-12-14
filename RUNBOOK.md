@@ -245,16 +245,17 @@ Weekly review (Mondays, Asia/Tashkent). Each rule is backed by ≥ 3 of our own 
 1. **Fresh cases beat history recaps.** Shorts on fresh-case days (Nov 14–25, 32 Shorts) median 38 views vs 5 for old-case Shorts (Nov 2–13, 51 Shorts); long videos median 12 (10) vs 7.5 (12). Fresh first; backlog only as fallback.
 2. **Convicted / pleaded beats charged-only.** Verdict/plea/sentence days (Milton, Link, Chen, Belfort, Earl Thomas, Lumumba) carry the channel's top Shorts; charged-only days (Rozier, Backward Hat) median 9. A charged-only case needs a famous name.
 3. **A recognisable name + a dollar figure or exact sentence wins Shorts.** Top Shorts of the month: "37 Months: Jackson's Ex-Mayor and the $50K FBI Sting" 1,148; "$12.8M of $110M … The Wolf's Restitution" 538; "$1.5M–$3M Stolen From Earl Thomas" 435; "\"They're Not FBI by the Way\"" 329 (Lumumba, a politician's own words).
-4. **Number-first Shorts openers** (digit or "$" in the first words): 5 of the top 6 Shorts.
+4. **Number-first Shorts openers** (digit or "$" in the first words): 5 of the top 6 Shorts in Nov 2–25, and again 5 of the top 5 in Nov 16–Dec 10 (Lumumba "37 Months" 1,151; Kovar "262 Months Asked, 144 Given" 843; "$12.8M of $110M" 538; Fritsch "15 Years, and the Defendant Wasn't There" 467; Earl Thomas "$1.5M–$3M" 436). Sentence-math Shorts (asked vs given, in absentia) are the newest winners.
 5. **Long titles ≤ 66 characters** (Nov 2–20 data: median 12 views for ≤ 66 vs 3 above). Keep "Name + what happened" short.
 6. **Documented fresh cases hold long-video viewers 3–4 minutes.** Average view duration: Lumumba 252 s, Backward Hat 194 s, Link 240 s, Earl Thomas 389 s vs old recaps Madoff 4 s, SBF 11 s, Holmes 7–18 s.
-7. **No slot is reliably better — do not reshuffle slots.** Median views by slot: 10:00 ET 8 (24 Shorts), 14:00 ET 16.5 (20), 18:00 ET 9 (21); the biggest outliers (1,148 / 538 / 435) all ran at 10:00 ET, 329 at 14:00 ET. Put the strongest Short at 10:00 ET.
+7. **No slot is reliably better — do not reshuffle slots.** (Dec 14 check, Nov 16–Dec 10, 44 Shorts: 15:00Z/10:00 ET median 66 (17 Shorts), 23:00Z/18:00 ET 57.5 (16), 19:00Z 37 (8); gap is inside the noise.) Median views by slot: 10:00 ET 8 (24 Shorts), 14:00 ET 16.5 (20), 18:00 ET 9 (21); the biggest outliers (1,148 / 538 / 435) all ran at 10:00 ET, 329 at 14:00 ET. Put the strongest Short at 10:00 ET.
 8. **Faceless / corporate / history cases lose.** Huawei (corporate, no protagonist) long 9 views, Shorts 45–65 (dashboard 2026-11-30); Brinks plea long 3 views; Garcia/Juror 52 longs 12 and 8. Pick a named human protagonist with a lawful face.
 Thumbnails: still no measurable data (Test & Compare result needed from the owner).
 
 Changelog:
 - 2026-11-09: section created (first weekly review).
 - 2026-11-16 / 2026-11-23: rewritten (see git history).
+- 2026-12-14: weekly review (Metricool 28 d, 55 rows Nov 15–Dec 10; relay-era rows only): long median 44 views (11 videos, top Thai 716 / Backward Hat 294 / Lumumba 118; bottom Rozier 6, Brinks 8, Huawei 16), Shorts median 59.5 (44; top 1,151/843/538/467/436, bottom 2/6/8/8/9). Rules 4 and 7 refreshed; rules 1–3, 5, 6, 8 unchanged (no contradicting data). New signal, single video so no rule yet: Thai long (CHARGED, $142M Medicare, FBI Most Wanted face, flight twist) is the best long ever. Longs 030/031/032 are held by the packaging gate and are not in these numbers.
 - 2026-11-30: rewritten from Nov 2–25 Metricool rows (105 videos). Slot rule changed from "10:00 strongest" to "no reliable slot"; added faceless-case rule (8); title and AVD rules refreshed; the long-vs-Short split uses the 12:00 ET long slot.
 
 
