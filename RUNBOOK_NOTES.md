@@ -262,3 +262,7 @@
 - Footage: wave 034a = 40 clips ordered at ~12:50 ET Dec 14 (blind 11-s windows; check ffprobe v:0 for audio-only, expect ~30 % loss). Relay keeps clips 7 days (until ~Dec 21). clips list in episodes/034-thao/clips_a.json.
 - justice.gov news listing: `main a` filter misses items; use all `a` with /pr/ (list2.js pattern). WebSearch for "this week" is stale; searching a specific named case (trial + verdict) returns live results.
 - NEXT RUN FIRST: verdict check for Thao. Verdict → build 034 immediately; do NOT trust YouTube titles claiming "GUILTY" (a channel posted one on Dec 11 with no verdict).
+
+## 2026-12-15 (Tuesday, LONG-run slot) — NO long built
+- Thao: still no verdict (YouTube Data API order=date search is the freshest verdict signal; WebSearch stale). Sandbox proxy blocks kqed.org and thebayareabrief.com today; googleapis, justice.gov, archive.org, commons (301) reachable.
+- 030/031/032 still held (packaging check), no owner answer; no 4th held long built. Research in research/2026-12-15.md.
