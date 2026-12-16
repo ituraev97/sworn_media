@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-15)
+# FIX FIRST — automatic health check of this channel (2026-12-16)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - No long video for 8 days (expected at least one every 5). Make the long video this run.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
@@ -277,18 +277,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 912,681 | 26 min | Alpha Bodycam (5,320 subs, 8 mo) | She Thought She Was Walking Out of a Pawn Shop With $24K — Ends in TOTAL DISASTER | Legal Analysis | y288l0IHAjM
-- 375,180 | 13 min | Latens (841 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
-- 368,101 | 28 min | Maroon Originals (20,400 subs, 2 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
-- 351,163 | 17 min | Paper Trail Bureau (268 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
-- 285,662 | 30 min | Alpha Bodycam (5,320 subs, 8 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
-- 259,811 | 23 min | Bodycam Rico (14,000 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
-- 236,507 | 8 min | Scam Interceptors (2,070 subs, 12 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
-- 224,160 | 68 min | Twistbound Stories (7,360 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
-- 209,481 | 46 min | Alpha Bodycam (5,320 subs, 8 mo) | She Hit 3 Banks With Stolen Checks — Friends Fled & Left a Surprise in Her Purse | WqMT8CYl5xc
-- 207,249 | 33 min | Alpha Bodycam (5,320 subs, 8 mo) | Couple Uses Fake IDs at 2 Banks — Then She Ruins Everything by Talking | Z6CdBYUgGbk
-- 201,849 | 12 min | The Dark Side OF Casino (709 subs, 3 mo) | He Could See Everyone's Cards — The Biggest Poker Cheating Scandal | Ltg0EPD8ngc
-- 162,971 | 234 min | Nagorik Multimedia Group (13,200 subs, 6 mo) | ABC 20/20 New 2026 🍀🍀🍀 The Perfect Couple’s Perfect Scam 🍀🍀🍀ABC 20/20 Season 2026 Full Episode | 9DumWCahWfs
-- 158,343 | 24 min | Forgotten Nigeria (1,900 subs, 2 mo) | Invictus Obi: The $11 Million FBI Case, and What Happened Next | 1RQuaQkm0P0
-- 157,808 | 15 min | Alpha Bodycam (5,320 subs, 8 mo) | He Thought He Found a Rich Girl at the Club — Next Day Cops Bust Her Fake ID Car Scam | SE74VT9zjG4
-- 145,809 | 37 min | Lightbox Documentaries (7,820 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
+- 917,259 | 26 min | Alpha Bodycam (5,410 subs, 8 mo) | She Thought She Was Walking Out of a Pawn Shop With $24K — Ends in TOTAL DISASTER | Legal Analysis | y288l0IHAjM
+- 436,095 | 13 min | Latens (902 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
+- 377,565 | 17 min | Paper Trail Bureau (298 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
+- 371,983 | 28 min | Maroon Originals (20,500 subs, 2 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
+- 288,153 | 30 min | Alpha Bodycam (5,410 subs, 8 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
+- 263,747 | 23 min | Bodycam Rico (14,200 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
+- 237,654 | 8 min | Scam Interceptors (2,100 subs, 12 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
+- 226,365 | 68 min | Twistbound Stories (7,400 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
+- 214,227 | 38 min | Alpha Bodycam (5,410 subs, 8 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
+- 210,423 | 46 min | Alpha Bodycam (5,410 subs, 8 mo) | She Hit 3 Banks With Stolen Checks — Friends Fled & Left a Surprise in Her Purse | WqMT8CYl5xc
+- 207,634 | 33 min | Alpha Bodycam (5,410 subs, 8 mo) | Couple Uses Fake IDs at 2 Banks — Then She Ruins Everything by Talking | Z6CdBYUgGbk
+- 165,272 | 40 min | Alpha Bodycam (5,410 subs, 8 mo) | Florida Woman Got Away With $11,000 at 3 Banks... Came Back for a 4th, Horrible Idea | WqS4Z97D6M0
+- 164,007 | 15 min | Alpha Bodycam (5,410 subs, 8 mo) | He Thought He Found a Rich Girl at the Club — Next Day Cops Bust Her Fake ID Car Scam | SE74VT9zjG4
+- 158,358 | 24 min | Forgotten Nigeria (1,920 subs, 2 mo) | Invictus Obi: The $11 Million FBI Case, and What Happened Next | 1RQuaQkm0P0
+- 145,941 | 37 min | Lightbox Documentaries (7,880 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
