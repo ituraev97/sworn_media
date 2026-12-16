@@ -266,3 +266,7 @@
 ## 2026-12-15 (Tuesday, LONG-run slot) — NO long built
 - Thao: still no verdict (YouTube Data API order=date search is the freshest verdict signal; WebSearch stale). Sandbox proxy blocks kqed.org and thebayareabrief.com today; googleapis, justice.gov, archive.org, commons (301) reachable.
 - 030/031/032 still held (packaging check), no owner answer; no 4th held long built. Research in research/2026-12-15.md.
+
+## 2026-12-16 (Wednesday, LONG-run slot) — NO long built
+- Thao still no verdict (Data API after Dec 15 00:40Z: nothing). 030/031/032 still held (packaging check), no owner answer. 7th day without a long on YouTube. justice.gov/news via Playwright (/tmp/jg.js pattern: all `a` with /pr/) works; fresh sentencings listed in research/2026-12-16.md.
+- /tmp/drive_creds.json is absent at session start: restore from Projects doc claude/google-drive-oauth.md before relay calls.
