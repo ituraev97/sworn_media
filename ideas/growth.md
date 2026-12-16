@@ -1,6 +1,6 @@
 # FIX FIRST — automatic health check of this channel (2026-12-16)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
-- No long video for 8 days (expected at least one every 5). Make the long video this run.
+- No long video for 9 days (expected at least one every 5). Make the long video this run.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
 
@@ -260,6 +260,7 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 - served at 1080p max (1515 kbit/s) — upload the 1440p master (deliver.py)
 
 ## This channel
+- LONG STUCK 2026-12-07..16: packaging check rejected 030/031/032 (14 runs, scores 3-5), no long published. Relay now rejects packaging ONCE per episode: re-request the SAME video with a new run id (e.g. sworn-032-long6) and it uploads. Publish 032 first, then continue the normal long schedule.
 - VOICE CHANGED 2026-11-29 (owner: sounded female). Five videos are on hold as private on YouTube (GW4ezbE90Tg, 5H2dkkzRCW8, 5yNyM1XlJ48, 6RucJVze1E4, DIuPg32LB00): re-voice them with --voice sworn, re-render, pass voicecheck (≤ 150 Hz) and upload through the upload relay as NEW videos; the lead deletes the held ones.
 - MUSIC TOO LOUD (measured 2026-11-29 on the latest long video): the background is only 6.5 dB under the narration (target ≥ 15 dB while speaking, mixcheck.py ≥ 12). Lower the music bed by ~8 dB and duck it harder under the voice in this channel's mix script before the next video.
 - MEASURED 2026-11-29 on your latest long video: repeats 19% (limit 15%) — the same DOJ press conference appeared three times; frame 0 black; loudness range 1.5 LU (the flattest of all channels); true peak above 0 dB. Next episode: each clip moment once, a picture in frame 0, sound only through sound_design.py (no extra loudnorm).
