@@ -270,3 +270,6 @@
 ## 2026-12-16 (Wednesday, LONG-run slot) — NO long built
 - Thao still no verdict (Data API after Dec 15 00:40Z: nothing). 030/031/032 still held (packaging check), no owner answer. 7th day without a long on YouTube. justice.gov/news via Playwright (/tmp/jg.js pattern: all `a` with /pr/) works; fresh sentencings listed in research/2026-12-16.md.
 - /tmp/drive_creds.json is absent at session start: restore from Projects doc claude/google-drive-oauth.md before relay calls.
+
+## 2026-12-17 (Thursday, LONG-run slot) — NO long built
+- Thao: day 9 of deliberations ended Dec 16 without verdict (jury asked to clarify two wire-fraud counts). 030/031/032 still held; no owner answer. Metricool empty. /tmp/drive_creds.json absent (not needed, no relay step run). 8th day without a long on YouTube.
