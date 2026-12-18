@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-17)
+# FIX FIRST — automatic health check of this channel (2026-12-18)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Nothing has been published for 3 days and nothing is scheduled. Publishing a finished, QA-passing video is the FIRST job of this run.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
@@ -278,18 +278,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 500,816 | 13 min | Latens (962 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
-- 386,960 | 17 min | Paper Trail Bureau (304 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
-- 375,432 | 28 min | Maroon Originals (20,600 subs, 2 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
-- 289,666 | 30 min | Alpha Bodycam (5,470 subs, 8 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
-- 266,633 | 23 min | Bodycam Rico (14,400 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
-- 238,477 | 8 min | Scam Interceptors (2,130 subs, 12 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
-- 236,108 | 22 min | Bright Nova (2,490 subs, 1 mo) | FBI TAKES DOWN California Fraud Ring - 11 ARRESTED in MASSIVE $17.4M ‘Hard Money’ Senior Scam! | ftfsNarJxIY
-- 228,936 | 68 min | Twistbound Stories (7,430 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
-- 216,670 | 38 min | Alpha Bodycam (5,470 subs, 8 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
-- 211,230 | 46 min | Alpha Bodycam (5,470 subs, 8 mo) | She Hit 3 Banks With Stolen Checks — Friends Fled & Left a Surprise in Her Purse | WqMT8CYl5xc
-- 208,221 | 33 min | Alpha Bodycam (5,470 subs, 8 mo) | Couple Uses Fake IDs at 2 Banks — Then She Ruins Everything by Talking | Z6CdBYUgGbk
-- 158,384 | 24 min | Forgotten Nigeria (1,940 subs, 2 mo) | Invictus Obi: The $11 Million FBI Case, and What Happened Next | 1RQuaQkm0P0
-- 151,165 | 26 min | FEDERAL CASE FILES (3,040 subs, 0 mo) | FBI Arrests 7 Baltimore Cops in One Morning in Shocking Corruption Scandal! —  “WE ALL GOT PAID” | CD-y04IB5no
-- 148,776 | 17 min | Shashi Core  (7,910 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
-- 146,052 | 37 min | Lightbox Documentaries (7,960 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
+- 552,425 | 13 min | Latens (1,030 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
+- 390,035 | 17 min | Paper Trail Bureau (310 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
+- 379,272 | 28 min | Maroon Originals (20,700 subs, 2 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
+- 290,735 | 30 min | Alpha Bodycam (5,540 subs, 8 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
+- 269,015 | 23 min | Bodycam Rico (14,800 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
+- 239,036 | 8 min | Scam Interceptors (2,220 subs, 13 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
+- 230,897 | 68 min | Twistbound Stories (7,450 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
+- 217,866 | 38 min | Alpha Bodycam (5,540 subs, 8 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
+- 212,009 | 46 min | Alpha Bodycam (5,540 subs, 8 mo) | She Hit 3 Banks With Stolen Checks — Friends Fled & Left a Surprise in Her Purse | WqMT8CYl5xc
+- 208,789 | 33 min | Alpha Bodycam (5,540 subs, 8 mo) | Couple Uses Fake IDs at 2 Banks — Then She Ruins Everything by Talking | Z6CdBYUgGbk
+- 178,023 | 26 min | FEDERAL CASE FILES (3,550 subs, 0 mo) | FBI Arrests 7 Baltimore Cops in One Morning in Shocking Corruption Scandal! —  “WE ALL GOT PAID” | CD-y04IB5no
+- 158,401 | 24 min | Forgotten Nigeria (1,950 subs, 2 mo) | Invictus Obi: The $11 Million FBI Case, and What Happened Next | 1RQuaQkm0P0
+- 146,151 | 37 min | Lightbox Documentaries (8,010 subs, 1 mo) | South Africa's Forex Kings: Who Paid for the Lifestyle? The rise of Forex Gurus Part 2 | 11vkH8b3Lzk
+- 133,165 | 34 min | The State Archive (17,900 subs, 6 mo) | Why Everyone Who Worked for Warren Buffet Hated Him | XHgMjBc0qME
+- 122,034 | 27 min | RAID Reports (5,300 subs, 1 mo) | FBI & IRS Raid Florida's Flashiest Lawyer — His $1.2 Billion Law Firm Was a Ponzi Scheme | GKbSGqDhjGw
