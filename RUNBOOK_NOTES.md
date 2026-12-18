@@ -273,3 +273,6 @@
 
 ## 2026-12-17 (Thursday, LONG-run slot) — NO long built
 - Thao: day 9 of deliberations ended Dec 16 without verdict (jury asked to clarify two wire-fraud counts). 030/031/032 still held; no owner answer. Metricool empty. /tmp/drive_creds.json absent (not needed, no relay step run). 8th day without a long on YouTube.
+
+## 2026-12-18 (Friday, LONG-run slot) — NO long built
+- Thao still no verdict. 030/031/032 still held; no owner answer. Metricool empty. Fresh candidate: Devin Elder (San Antonio, $69.5M Ponzi, 20 years, Dec 16–17) — see research/2026-12-18.md. /tmp/drive_creds.json absent (no relay step run). 9th day without a long on YouTube.
