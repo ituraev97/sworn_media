@@ -1,0 +1,362 @@
+[
+ {
+  "name": "Z5vyMmkejqk_c1",
+  "src": "Z5vyMmkejqk",
+  "start": "1:00",
+  "end": "1:40",
+  "outlet": "CBS News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Z5vyMmkejqk_c2",
+  "src": "Z5vyMmkejqk",
+  "start": "3:20",
+  "end": "4:00",
+  "outlet": "CBS News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Z5vyMmkejqk_c3",
+  "src": "Z5vyMmkejqk",
+  "start": "5:30",
+  "end": "6:10",
+  "outlet": "CBS News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Z5vyMmkejqk_c4",
+  "src": "Z5vyMmkejqk",
+  "start": "8:40",
+  "end": "9:20",
+  "outlet": "CBS News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Z5vyMmkejqk_c5",
+  "src": "Z5vyMmkejqk",
+  "start": "11:40",
+  "end": "12:20",
+  "outlet": "CBS News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Z5vyMmkejqk_c6",
+  "src": "Z5vyMmkejqk",
+  "start": "13:40",
+  "end": "14:20",
+  "outlet": "CBS News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "o4xAmV1eNFs_c1",
+  "src": "o4-AmV1eNFs",
+  "start": "0:20",
+  "end": "1:00",
+  "outlet": "USA TODAY",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "o4xAmV1eNFs_c2",
+  "src": "o4-AmV1eNFs",
+  "start": "2:30",
+  "end": "3:10",
+  "outlet": "USA TODAY",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "o4xAmV1eNFs_c3",
+  "src": "o4-AmV1eNFs",
+  "start": "5:00",
+  "end": "5:40",
+  "outlet": "USA TODAY",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "o4xAmV1eNFs_c4",
+  "src": "o4-AmV1eNFs",
+  "start": "7:30",
+  "end": "8:10",
+  "outlet": "USA TODAY",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "o4xAmV1eNFs_c5",
+  "src": "o4-AmV1eNFs",
+  "start": "9:20",
+  "end": "10:00",
+  "outlet": "USA TODAY",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "glo9h4mh20Q_c1",
+  "src": "glo9h4mh20Q",
+  "start": "0:40",
+  "end": "1:20",
+  "outlet": "ABC 7 News - WJLA",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "glo9h4mh20Q_c2",
+  "src": "glo9h4mh20Q",
+  "start": "3:50",
+  "end": "4:30",
+  "outlet": "ABC 7 News - WJLA",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "glo9h4mh20Q_c3",
+  "src": "glo9h4mh20Q",
+  "start": "6:20",
+  "end": "7:00",
+  "outlet": "ABC 7 News - WJLA",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "glo9h4mh20Q_c4",
+  "src": "glo9h4mh20Q",
+  "start": "10:00",
+  "end": "10:40",
+  "outlet": "ABC 7 News - WJLA",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "glo9h4mh20Q_c5",
+  "src": "glo9h4mh20Q",
+  "start": "12:10",
+  "end": "12:50",
+  "outlet": "ABC 7 News - WJLA",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "BdrDg8DObOk_c1",
+  "src": "BdrDg8DObOk",
+  "start": "0:10",
+  "end": "0:50",
+  "outlet": "CRUX",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "BdrDg8DObOk_c2",
+  "src": "BdrDg8DObOk",
+  "start": "2:00",
+  "end": "2:40",
+  "outlet": "CRUX",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "BdrDg8DObOk_c3",
+  "src": "BdrDg8DObOk",
+  "start": "4:40",
+  "end": "5:20",
+  "outlet": "CRUX",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "BdrDg8DObOk_c4",
+  "src": "BdrDg8DObOk",
+  "start": "7:10",
+  "end": "7:50",
+  "outlet": "CRUX",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "wfLMaguYsus_c1",
+  "src": "wfLMaguYsus",
+  "start": "0:50",
+  "end": "1:30",
+  "outlet": "CNN",
+  "date": "2026-04-24",
+  "grp": "CASE"
+ },
+ {
+  "name": "wfLMaguYsus_c2",
+  "src": "wfLMaguYsus",
+  "start": "3:20",
+  "end": "4:00",
+  "outlet": "CNN",
+  "date": "2026-04-24",
+  "grp": "CASE"
+ },
+ {
+  "name": "wfLMaguYsus_c3",
+  "src": "wfLMaguYsus",
+  "start": "6:40",
+  "end": "7:20",
+  "outlet": "CNN",
+  "date": "2026-04-24",
+  "grp": "CASE"
+ },
+ {
+  "name": "wfLMaguYsus_c4",
+  "src": "wfLMaguYsus",
+  "start": "8:20",
+  "end": "9:00",
+  "outlet": "CNN",
+  "date": "2026-04-24",
+  "grp": "CASE"
+ },
+ {
+  "name": "wfLMaguYsus_c5",
+  "src": "wfLMaguYsus",
+  "start": "10:00",
+  "end": "10:40",
+  "outlet": "CNN",
+  "date": "2026-04-24",
+  "grp": "CASE"
+ },
+ {
+  "name": "e6XcyHIIRbQ_c1",
+  "src": "e6Xc_HIIRbQ",
+  "start": "1:10",
+  "end": "1:50",
+  "outlet": "Congress Clips",
+  "date": "2026-04-17",
+  "grp": "MARKET"
+ },
+ {
+  "name": "e6XcyHIIRbQ_c2",
+  "src": "e6Xc_HIIRbQ",
+  "start": "3:40",
+  "end": "4:20",
+  "outlet": "Congress Clips",
+  "date": "2026-04-17",
+  "grp": "MARKET"
+ },
+ {
+  "name": "e6XcyHIIRbQ_c3",
+  "src": "e6Xc_HIIRbQ",
+  "start": "6:40",
+  "end": "7:20",
+  "outlet": "Congress Clips",
+  "date": "2026-04-17",
+  "grp": "MARKET"
+ },
+ {
+  "name": "Acpy9599zcg_c1",
+  "src": "Acpy9599zcg",
+  "start": "0:30",
+  "end": "1:10",
+  "outlet": "DRM News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Acpy9599zcg_c2",
+  "src": "Acpy9599zcg",
+  "start": "2:50",
+  "end": "3:30",
+  "outlet": "DRM News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Acpy9599zcg_c3",
+  "src": "Acpy9599zcg",
+  "start": "5:20",
+  "end": "6:00",
+  "outlet": "DRM News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Acpy9599zcg_c4",
+  "src": "Acpy9599zcg",
+  "start": "7:50",
+  "end": "8:30",
+  "outlet": "DRM News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Acpy9599zcg_c5",
+  "src": "Acpy9599zcg",
+  "start": "10:00",
+  "end": "10:40",
+  "outlet": "DRM News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "4BrzQVdeFwo_c1",
+  "src": "4BrzQVdeFwo",
+  "start": "1:00",
+  "end": "1:40",
+  "outlet": "moneycontrol",
+  "date": "2026-11-24",
+  "grp": "MARKET"
+ },
+ {
+  "name": "4BrzQVdeFwo_c2",
+  "src": "4BrzQVdeFwo",
+  "start": "3:20",
+  "end": "4:00",
+  "outlet": "moneycontrol",
+  "date": "2026-11-24",
+  "grp": "MARKET"
+ },
+ {
+  "name": "4BrzQVdeFwo_c3",
+  "src": "4BrzQVdeFwo",
+  "start": "5:00",
+  "end": "5:40",
+  "outlet": "moneycontrol",
+  "date": "2026-11-24",
+  "grp": "MARKET"
+ },
+ {
+  "name": "wkEJ0egy6xE_c1",
+  "src": "wkEJ0eg_6-E",
+  "start": "0:20",
+  "end": "1:00",
+  "outlet": "FRANCE 24 English",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "wkEJ0egy6xE_c2",
+  "src": "wkEJ0eg_6-E",
+  "start": "1:50",
+  "end": "2:30",
+  "outlet": "FRANCE 24 English",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "9vIAxq5jxIw_c1",
+  "src": "9vIA-q5j-Iw",
+  "start": "0:25",
+  "end": "1:05",
+  "outlet": "Sen. Adam Schiff",
+  "date": "2026-08-18",
+  "grp": "MARKET"
+ },
+ {
+  "name": "9vIAxq5jxIw_c2",
+  "src": "9vIA-q5j-Iw",
+  "start": "1:40",
+  "end": "2:20",
+  "outlet": "Sen. Adam Schiff",
+  "date": "2026-08-18",
+  "grp": "MARKET"
+ }
+]

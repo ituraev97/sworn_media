@@ -1,0 +1,362 @@
+[
+ {
+  "name": "Z5vyMmkejqk_b1",
+  "src": "Z5vyMmkejqk",
+  "start": "2:00",
+  "end": "2:11",
+  "outlet": "CBS News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Z5vyMmkejqk_b2",
+  "src": "Z5vyMmkejqk",
+  "start": "7:00",
+  "end": "7:11",
+  "outlet": "CBS News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "Z5vyMmkejqk_b3",
+  "src": "Z5vyMmkejqk",
+  "start": "10:40",
+  "end": "10:51",
+  "outlet": "CBS News",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "o4xAmV1eNFs_b1",
+  "src": "o4-AmV1eNFs",
+  "start": "1:30",
+  "end": "1:41",
+  "outlet": "USA TODAY",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "o4xAmV1eNFs_b2",
+  "src": "o4-AmV1eNFs",
+  "start": "4:20",
+  "end": "4:31",
+  "outlet": "USA TODAY",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "o4xAmV1eNFs_b3",
+  "src": "o4-AmV1eNFs",
+  "start": "7:30",
+  "end": "7:41",
+  "outlet": "USA TODAY",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "glo9h4mh20Q_b1",
+  "src": "glo9h4mh20Q",
+  "start": "2:30",
+  "end": "2:41",
+  "outlet": "ABC 7 News - WJLA",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "glo9h4mh20Q_b2",
+  "src": "glo9h4mh20Q",
+  "start": "8:20",
+  "end": "8:31",
+  "outlet": "ABC 7 News - WJLA",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "BdrDg8DObOk_b1",
+  "src": "BdrDg8DObOk",
+  "start": "0:40",
+  "end": "0:51",
+  "outlet": "CRUX",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "BdrDg8DObOk_b2",
+  "src": "BdrDg8DObOk",
+  "start": "3:20",
+  "end": "3:31",
+  "outlet": "CRUX",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "BdrDg8DObOk_b3",
+  "src": "BdrDg8DObOk",
+  "start": "6:00",
+  "end": "6:11",
+  "outlet": "CRUX",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "BdrDg8DObOk_b4",
+  "src": "BdrDg8DObOk",
+  "start": "8:20",
+  "end": "8:31",
+  "outlet": "CRUX",
+  "date": "2026-01-03",
+  "grp": "RAID"
+ },
+ {
+  "name": "wfLMaguYsus_b1",
+  "src": "wfLMaguYsus",
+  "start": "1:50",
+  "end": "2:01",
+  "outlet": "CNN",
+  "date": "2026-04-24",
+  "grp": "CASE"
+ },
+ {
+  "name": "wfLMaguYsus_b2",
+  "src": "wfLMaguYsus",
+  "start": "5:00",
+  "end": "5:11",
+  "outlet": "CNN",
+  "date": "2026-04-24",
+  "grp": "CASE"
+ },
+ {
+  "name": "wfLMaguYsus_b3",
+  "src": "wfLMaguYsus",
+  "start": "9:20",
+  "end": "9:31",
+  "outlet": "CNN",
+  "date": "2026-04-24",
+  "grp": "CASE"
+ },
+ {
+  "name": "wzYDdWyPOTM_b1",
+  "src": "wzYDdW_POTM",
+  "start": "0:06",
+  "end": "0:17",
+  "outlet": "Raw Gavel",
+  "date": "2026-04-25",
+  "grp": "CASE"
+ },
+ {
+  "name": "wzYDdWyPOTM_b2",
+  "src": "wzYDdW_POTM",
+  "start": "0:40",
+  "end": "0:51",
+  "outlet": "Raw Gavel",
+  "date": "2026-04-25",
+  "grp": "CASE"
+ },
+ {
+  "name": "P6yupExfSyc_b1",
+  "src": "P6_upExfS_c",
+  "start": "0:20",
+  "end": "0:31",
+  "outlet": "60 Minutes",
+  "date": "2026-05-18",
+  "grp": "CASE"
+ },
+ {
+  "name": "P6yupExfSyc_b2",
+  "src": "P6_upExfS_c",
+  "start": "1:35",
+  "end": "1:46",
+  "outlet": "60 Minutes",
+  "date": "2026-05-18",
+  "grp": "CASE"
+ },
+ {
+  "name": "WEgY06SYdzg_b1",
+  "src": "WEgY06SYdzg",
+  "start": "0:20",
+  "end": "0:31",
+  "outlet": "NewsNation",
+  "date": "2026-12-09",
+  "grp": "CASE"
+ },
+ {
+  "name": "WEgY06SYdzg_b2",
+  "src": "WEgY06SYdzg",
+  "start": "2:05",
+  "end": "2:16",
+  "outlet": "NewsNation",
+  "date": "2026-12-09",
+  "grp": "CASE"
+ },
+ {
+  "name": "i0O4CpFySdY_b1",
+  "src": "i0O4CpF_SdY",
+  "start": "0:05",
+  "end": "0:16",
+  "outlet": "Market Hour",
+  "date": "2026-12-19",
+  "grp": "CASE"
+ },
+ {
+  "name": "i0O4CpFySdY_b2",
+  "src": "i0O4CpF_SdY",
+  "start": "0:40",
+  "end": "0:51",
+  "outlet": "Market Hour",
+  "date": "2026-12-19",
+  "grp": "CASE"
+ },
+ {
+  "name": "i0O4CpFySdY_b3",
+  "src": "i0O4CpF_SdY",
+  "start": "1:25",
+  "end": "1:36",
+  "outlet": "Market Hour",
+  "date": "2026-12-19",
+  "grp": "CASE"
+ },
+ {
+  "name": "ABFszZvRVlU_b1",
+  "src": "ABFszZvRVlU",
+  "start": "0:30",
+  "end": "0:41",
+  "outlet": "LiveNOW from FOX",
+  "date": "2026-12-19",
+  "grp": "CASE"
+ },
+ {
+  "name": "ABFszZvRVlU_b2",
+  "src": "ABFszZvRVlU",
+  "start": "1:20",
+  "end": "1:31",
+  "outlet": "LiveNOW from FOX",
+  "date": "2026-12-19",
+  "grp": "CASE"
+ },
+ {
+  "name": "ABFszZvRVlU_b3",
+  "src": "ABFszZvRVlU",
+  "start": "2:30",
+  "end": "2:41",
+  "outlet": "LiveNOW from FOX",
+  "date": "2026-12-19",
+  "grp": "CASE"
+ },
+ {
+  "name": "9vIAxq5jxIw_b1",
+  "src": "9vIA-q5j-Iw",
+  "start": "0:05",
+  "end": "0:16",
+  "outlet": "Sen. Adam Schiff",
+  "date": "2026-08-18",
+  "grp": "MARKET"
+ },
+ {
+  "name": "9vIAxq5jxIw_b2",
+  "src": "9vIA-q5j-Iw",
+  "start": "1:00",
+  "end": "1:11",
+  "outlet": "Sen. Adam Schiff",
+  "date": "2026-08-18",
+  "grp": "MARKET"
+ },
+ {
+  "name": "9vIAxq5jxIw_b3",
+  "src": "9vIA-q5j-Iw",
+  "start": "2:20",
+  "end": "2:31",
+  "outlet": "Sen. Adam Schiff",
+  "date": "2026-08-18",
+  "grp": "MARKET"
+ },
+ {
+  "name": "e6XcyHIIRbQ_b1",
+  "src": "e6Xc_HIIRbQ",
+  "start": "0:20",
+  "end": "0:31",
+  "outlet": "Congress Clips",
+  "date": "2026-04-17",
+  "grp": "MARKET"
+ },
+ {
+  "name": "e6XcyHIIRbQ_b2",
+  "src": "e6Xc_HIIRbQ",
+  "start": "2:30",
+  "end": "2:41",
+  "outlet": "Congress Clips",
+  "date": "2026-04-17",
+  "grp": "MARKET"
+ },
+ {
+  "name": "e6XcyHIIRbQ_b3",
+  "src": "e6Xc_HIIRbQ",
+  "start": "5:00",
+  "end": "5:11",
+  "outlet": "Congress Clips",
+  "date": "2026-04-17",
+  "grp": "MARKET"
+ },
+ {
+  "name": "e6XcyHIIRbQ_b4",
+  "src": "e6Xc_HIIRbQ",
+  "start": "8:20",
+  "end": "8:31",
+  "outlet": "Congress Clips",
+  "date": "2026-04-17",
+  "grp": "MARKET"
+ },
+ {
+  "name": "4BrzQVdeFwo_b1",
+  "src": "4BrzQVdeFwo",
+  "start": "0:20",
+  "end": "0:31",
+  "outlet": "moneycontrol",
+  "date": "2026-11-24",
+  "grp": "MARKET"
+ },
+ {
+  "name": "4BrzQVdeFwo_b2",
+  "src": "4BrzQVdeFwo",
+  "start": "2:30",
+  "end": "2:41",
+  "outlet": "moneycontrol",
+  "date": "2026-11-24",
+  "grp": "MARKET"
+ },
+ {
+  "name": "4BrzQVdeFwo_b3",
+  "src": "4BrzQVdeFwo",
+  "start": "5:30",
+  "end": "5:41",
+  "outlet": "moneycontrol",
+  "date": "2026-11-24",
+  "grp": "MARKET"
+ },
+ {
+  "name": "RPuv8N6cQrE_b1",
+  "src": "RPuv8N6cQrE",
+  "start": "0:10",
+  "end": "0:21",
+  "outlet": "DWS News",
+  "date": "2026-01-07",
+  "grp": "RAID"
+ },
+ {
+  "name": "RPuv8N6cQrE_b2",
+  "src": "RPuv8N6cQrE",
+  "start": "2:00",
+  "end": "2:11",
+  "outlet": "DWS News",
+  "date": "2026-01-07",
+  "grp": "RAID"
+ },
+ {
+  "name": "RPuv8N6cQrE_b3",
+  "src": "RPuv8N6cQrE",
+  "start": "4:40",
+  "end": "4:51",
+  "outlet": "DWS News",
+  "date": "2026-01-07",
+  "grp": "RAID"
+ }
+]

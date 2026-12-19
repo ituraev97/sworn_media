@@ -1,0 +1,61 @@
+{
+ "title": "13 Bets in 7 Days Before the Maduro Raid: The Indictment #shorts",
+ "template": "document-led (indictment)",
+ "lines": [
+  {
+   "say": "Thirteen bets. Seven days. The indictment says every one was a yes.",
+   "tone": "hype",
+   "show": "13 bets. 7 days. The indictment says every one was a yes.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_vpn.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · ALLEGED",
+    "number": "13 BETS",
+    "label": "DEC 27 – JAN 2 · POLYMARKET"
+   }
+  },
+  {
+   "say": "It says he opened the account on December twenty-sixth, through a VPN with an exit point in a foreign country.",
+   "tone": "normal",
+   "show": "It says he opened the account on December 26, through a VPN with an exit point in a foreign country.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/WmUstAtavoQ_1.mp4",
+    "from": 3.0,
+    "label": "Source: Right Side Broadcasting Network · video posted Jan 3, 2026"
+   }
+  },
+  {
+   "say": "The last bet, it says, went in at nine fifty-eight on the night of January second.",
+   "tone": "normal",
+   "show": "The last bet, it says, went in at 9:58 on the night of January 2.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/d9UxgwzfPyA_1.mp4",
+    "from": 3.0,
+    "label": "Source: The White House · video posted Jan 4, 2026"
+   }
+  },
+  {
+   "say": "Hours later, U.S. forces captured Mah-doo-roh.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Z5vyMmkejqk_1.mp4",
+    "from": 4.0,
+    "label": "Source: CBS News · video posted Jan 3, 2026"
+   },
+   "show": "Hours later, U.S. forces captured Maduro."
+  },
+  {
+   "say": "A jury convicted him on one count. Full case on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

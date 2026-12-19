@@ -1,0 +1,59 @@
+{
+ "title": "Soldier's Maduro Bets: Guilty on 1 of 5 Counts #shorts",
+ "template": "number reveal (verdict, footage-led)",
+ "lines": [
+  {
+   "say": "Prosecutors say a Special Forces Master Sergeant bet about thirty-three thousand dollars on Polly-market that Mah-doo-roh would be out, and that it earned him four hundred nine thousand.",
+   "tone": "hype",
+   "show": "Prosecutors say a Special Forces Master Sergeant bet about $33,000 on Polymarket that Maduro would be out, and that it earned him $409,000.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_bets.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "CONVICTED ON 1 OF 5 COUNTS · DEC 18",
+    "number": "$409,881",
+    "label": "ALLEGED PROFIT · GANNON VAN DYKE"
+   }
+  },
+  {
+   "say": "A Manhattan jury convicted him of wire fraud.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/SeB437Drem0_1.mp4",
+    "from": 2.0,
+    "label": "Source: NBC News · video posted Dec 19, 2026"
+   }
+  },
+  {
+   "say": "It acquitted him on the other four counts.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ABFszZvRVlU_1.mp4",
+    "from": 4.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
+   }
+  },
+  {
+   "say": "The wire fraud count carries up to twenty years. Law Commentary reports sentencing is set for June twenty twenty-seven.",
+   "tone": "normal",
+   "show": "The wire fraud count carries up to 20 years. Law Commentary reports sentencing is set for June 2027.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Ri3nfiCd7ho_1.mp4",
+    "from": 3.0,
+    "label": "Source: CBS 8 San Diego · video posted Dec 19, 2026"
+   }
+  },
+  {
+   "say": "Was that the right verdict?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

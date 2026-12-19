@@ -1,0 +1,49 @@
+{
+ "title": "9:58 PM Bet, 4:21 AM Announcement: Convicted of Wire Fraud #shorts",
+ "template": "timeline trailer (document-led)",
+ "lines": [
+  {
+   "say": "Nine fifty-eight p.m. The last Polly-market bet, the indictment says.",
+   "tone": "hype",
+   "show": "9:58 p.m. The last Polymarket bet, the indictment says.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_ship.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · JAN 2–3, 2026",
+    "number": "9:58 PM",
+    "label": "LAST BET · ALLEGED"
+   }
+  },
+  {
+   "say": "About four twenty-one a.m., the indictment says, President Trump announces the capture of Mah-doo-roh.",
+   "tone": "normal",
+   "show": "About 4:21 a.m., the indictment says, President Trump announces the capture of Maduro.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/FhV4oU7Ttlc_1.mp4",
+    "from": 4.0,
+    "label": "Source: ABC News · video posted Jan 3, 2026"
+   }
+  },
+  {
+   "say": "Less than seven hours apart. The bettor, prosecutors say, was a soldier who helped plan the raid.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/kuSjMqN196Y_1.mp4",
+    "from": 2.0,
+    "label": "Source: TRT World · video posted Jan 4, 2026"
+   }
+  },
+  {
+   "say": "Convicted of wire fraud. Cleared on four counts. Full story on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}
