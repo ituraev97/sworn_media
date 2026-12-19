@@ -1,6 +1,6 @@
 import json, os, datetime
 from PIL import Image
-HERE = os.path.dirname(os.path.abspath(__file__)); HL = json.load(open(os.path.join(HERE, "hl.json"))); POOL = {c["name"]: c for f in ("a","b","c") for c in json.load(open(os.path.join(HERE, f"footage_pool_{f}.json")))}
+HERE = os.path.dirname(os.path.abspath(__file__)); HL = json.load(open(os.path.join(HERE, "hl.json"))); POOL = {c["name"]: c for f in ("a","b","c","d") for c in json.load(open(os.path.join(HERE, f"footage_pool_{f}.json")))}
 SKIP = set(json.load(open(os.path.join(HERE, "skip.json")))) if os.path.exists(os.path.join(HERE, "skip.json")) else set()
 def hookimg(name, key, key2=None, extra=0.0, y=720):
     img, a, b = HL[key]

@@ -1,0 +1,59 @@
+[
+ {
+  "out": "thumb_A.jpg",
+  "layout": "evidence",
+  "plate": "plates/plate_A.png",
+  "doc": "img/ind_c4.jpg",
+  "doc_top": 0,
+  "highlights": [
+   [
+    560,
+    100,
+    540,
+    120
+   ]
+  ],
+  "tag": "CONVICTED \u00b7 WIRE FRAUD",
+  "stamp": "1 OF 5",
+  "line1": "MADURO RAID BETS",
+  "line2": "GUILTY ON ONE"
+ },
+ {
+  "out": "thumb_B.jpg",
+  "layout": "evidence",
+  "plate": "plates/plate_B.png",
+  "doc": "img/ind_p2.jpg",
+  "doc_top": 0,
+  "highlights": [
+   [
+    100,
+    190,
+    1450,
+    240
+   ]
+  ],
+  "tag": "INDICTMENT SAYS",
+  "stamp": "13 BETS",
+  "line1": "BET ON THE RAID?",
+  "line2": "SPECIAL FORCES"
+ },
+ {
+  "out": "thumb_C.jpg",
+  "layout": "evidence",
+  "plate": "plates/plate_C.png",
+  "doc": "img/doj_counts.jpg",
+  "doc_top": 0,
+  "highlights": [
+   [
+    100,
+    240,
+    1500,
+    620
+   ]
+  ],
+  "tag": "DOJ SAYS",
+  "stamp": "$409,881",
+  "line1": "ALLEGED PROFIT",
+  "line2": "JURY SPLIT"
+ }
+]

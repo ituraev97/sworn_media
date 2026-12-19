@@ -5,7 +5,7 @@ A line = (say, kind, payload, show, tone, clips, at): "G" graphic scene (optiona
 import json, os, sys, subprocess, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); W = sys.argv[1]
 HL = json.load(open(os.path.join(HERE, "hl.json")))
-POOLJ = json.load(open(os.path.join(HERE, "footage_pool_a.json"))) + json.load(open(os.path.join(HERE, "footage_pool_b.json"))) + json.load(open(os.path.join(HERE, "footage_pool_c.json")))
+POOLJ = json.load(open(os.path.join(HERE, "footage_pool_a.json"))) + json.load(open(os.path.join(HERE, "footage_pool_b.json"))) + json.load(open(os.path.join(HERE, "footage_pool_c.json"))) + json.load(open(os.path.join(HERE, "footage_pool_d.json")))
 SKIP = set(json.load(open(os.path.join(HERE, "skip.json")))) if os.path.exists(os.path.join(HERE, "skip.json")) else set()
 SI = "U.S. Attorney's Office, S.D.N.Y., release, Apr. 23, 2026"
 SD = "U.S. Attorney's Office, S.D.N.Y., statement, Dec. 18, 2026"
@@ -47,7 +47,7 @@ def mkpool(g):
     # interleave: first window of every video, then second windows ... (max variety)
     names = [c["name"] for c in POOLJ if GROUP[c["name"]] == g and ok(c["name"])]
     byw = {}
-    for n in names: byw.setdefault((int(n.rsplit("_", 1)[1][1:]) + (10 if n.rsplit("_", 1)[1][0]=="b" else 20)) if not n.rsplit("_", 1)[1].isdigit() else int(n.rsplit("_", 1)[1]), []).append(n)
+    for n in names: byw.setdefault((int(n.rsplit("_", 1)[1][1:]) + {"b":10,"c":20,"d":30}[n.rsplit("_", 1)[1][0]]) if not n.rsplit("_", 1)[1].isdigit() else int(n.rsplit("_", 1)[1]), []).append(n)
     out = []
     for w in sorted(byw): out += byw[w]
     return out

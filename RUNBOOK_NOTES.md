@@ -276,3 +276,11 @@
 
 ## 2026-12-18 (Friday, LONG-run slot) — NO long built
 - Thao still no verdict. 030/031/032 still held; no owner answer. Metricool empty. Fresh candidate: Devin Elder (San Antonio, $69.5M Ponzi, 20 years, Dec 16–17) — see research/2026-12-18.md. /tmp/drive_creds.json absent (no relay step run). 9th day without a long on YouTube.
+
+## 2026-12-19 run (LONG, episode 035 Van Dyke)
+- Case: Gannon Van Dyke (S.D.N.Y. verdict Dec 18: guilty 1 of 5 counts). Thao still without verdict; 030/031/032 remain held by the packaging check.
+- Relays are slow today: TTS long ~2 h, images ~38 min, footage waves 1–2 h. Order everything at the start. ~45 % of relay clips come back audio-only (check ffprobe v:0, put in skip.json).
+- Shorts text was fixed after the long TTS request → a separate Shorts-only TTS request (035s) was used; fetch long and Shorts runs into separate dirs and copy only vo/ (a later fetch overwrites sN/vo).
+- make.sh does not run describe.py without meta.json: create meta.json BEFORE the build (the clips pass alone takes ~90 min for 85 clips).
+- Packaging check: first title "Gannon Van Dyke: Maduro Raid Bets, CONVICTED on 1 of 5 Counts" + evidence thumbnail with AI silhouette = 5/10 REJECT. Re-request with a new RUN id, topic-first title and a single-focal-point thumbnail (full-bleed plate + 2 lines) passed as WEAK (5) and uploaded: 3camtRdx9Jk, publishAt 2026-12-20T17:00Z. No lawful face of the defendant exists → lacks face.
+- footage_share: 81.8 % (670.5 s of 819.4 s), 134 clip blocks, 0 missing; 160 clips ordered, 158 files received, 87 usable video.

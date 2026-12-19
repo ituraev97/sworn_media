@@ -93,18 +93,18 @@
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/d9UxgwzfPyA_1.mp4",
+      "file": "footage/M5UxZET4Vgg_d1.mp4",
       "from": 0.0,
-      "label": "Source: The White House · video posted Jan 4, 2026"
+      "label": "Source: ABC News · video posted Dec 16, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/Z5vyMmkejqk_1.mp4",
+      "file": "footage/2dydSJyhrkI_d1.mp4",
       "from": 0.0,
-      "label": "Source: CBS News · video posted Jan 3, 2026"
+      "label": "Source: NBC News · video posted Dec 19, 2026"
      }
     }
    ]
@@ -124,18 +124,18 @@
      "at": 0.55,
      "scene": {
       "type": "clip",
-      "file": "footage/FhV4oU7Ttlc_1.mp4",
+      "file": "footage/rAXozPTfChQ_d1.mp4",
       "from": 0.0,
-      "label": "Source: ABC News · video posted Jan 3, 2026"
+      "label": "Source: CBS News · video posted Dec 17, 2026"
      }
     },
     {
      "at": 0.775,
      "scene": {
       "type": "clip",
-      "file": "footage/wkEJ0egy6xE_1.mp4",
+      "file": "footage/Pe5CymRSAjI_d1.mp4",
       "from": 0.0,
-      "label": "Source: FRANCE 24 English · video posted Jan 3, 2026"
+      "label": "Source: CBS News · video posted Dec 18, 2026"
      }
     }
    ]
@@ -147,9 +147,9 @@
    "show": "Chapter I. The Operation",
    "scene": {
     "type": "clip",
-    "file": "footage/kuSjMqN196Y_1.mp4",
+    "file": "footage/d9UxgwzfPyA_1.mp4",
     "from": 0.0,
-    "label": "CHAPTER I · THE OPERATION · TRT World · video posted Jan 4, 2026"
+    "label": "CHAPTER I · THE OPERATION · The White House · video posted Jan 4, 2026"
    }
   },
   {
@@ -159,27 +159,27 @@
    "show": "In the predawn hours of January third, 2026, U.S. special forces captured Venezuelan President Nicolas Maduro and his wife in Caracas, the indictment says. The indictment calls it Operation Absolute Resolve.",
    "scene": {
     "type": "clip",
-    "file": "footage/o4xAmV1eNFs_1.mp4",
+    "file": "footage/Z5vyMmkejqk_1.mp4",
     "from": 0.0,
-    "label": "Source: USA TODAY · video posted Jan 3, 2026"
+    "label": "Source: CBS News · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/glo9h4mh20Q_1.mp4",
+      "file": "footage/FhV4oU7Ttlc_1.mp4",
       "from": 0.0,
-      "label": "Source: ABC 7 News - WJLA · video posted Jan 3, 2026"
+      "label": "Source: ABC News · video posted Jan 3, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/WmUstAtavoQ_1.mp4",
+      "file": "footage/wkEJ0egy6xE_1.mp4",
       "from": 0.0,
-      "label": "Source: Right Side Broadcasting Network · video posted Jan 3, 2026"
+      "label": "Source: FRANCE 24 English · video posted Jan 3, 2026"
      }
     }
    ]
@@ -190,18 +190,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/BdrDg8DObOk_b1.mp4",
+    "file": "footage/kuSjMqN196Y_1.mp4",
     "from": 0.0,
-    "label": "Source: CRUX · video posted Jan 3, 2026"
+    "label": "Source: TRT World · video posted Jan 4, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/RPuv8N6cQrE_b1.mp4",
+      "file": "footage/o4xAmV1eNFs_1.mp4",
       "from": 0.0,
-      "label": "Source: DWS News · video posted Jan 7, 2026"
+      "label": "Source: USA TODAY · video posted Jan 3, 2026"
      }
     }
    ],
@@ -214,18 +214,18 @@
    "show": "The Justice Department says one soldier had been inside the planning. Gannon Ken Van Dyke, 38, of Fayetteville, North Carolina.",
    "scene": {
     "type": "clip",
-    "file": "footage/Acpy9599zcg_c1.mp4",
+    "file": "footage/glo9h4mh20Q_1.mp4",
     "from": 0.0,
-    "label": "Source: DRM News · video posted Jan 3, 2026"
+    "label": "Source: ABC 7 News - WJLA · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/9vIAxq5jxIw_b1.mp4",
+      "file": "footage/WmUstAtavoQ_1.mp4",
       "from": 0.0,
-      "label": "Source: Sen. Adam Schiff · video posted Aug 18, 2026"
+      "label": "Source: Right Side Broadcasting Network · video posted Jan 3, 2026"
      }
     }
    ]
@@ -257,9 +257,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/e6XcyHIIRbQ_b1.mp4",
+      "file": "footage/Acpy9599zcg_c1.mp4",
       "from": 0.0,
-      "label": "Source: Congress Clips · video posted Apr 17, 2026"
+      "label": "Source: DRM News · video posted Jan 3, 2026"
      }
     }
    ]
@@ -291,9 +291,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/4BrzQVdeFwo_b1.mp4",
+      "file": "footage/PBnp9Czp58g_d1.mp4",
       "from": 0.0,
-      "label": "Source: moneycontrol · video posted Nov 24, 2026"
+      "label": "Source: CBS Boston · video posted Jan 5, 2026"
      }
     }
    ]
@@ -324,9 +324,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/FhV4oU7Ttlc_1.mp4",
-      "from": 4.28,
-      "label": "Source: ABC News · video posted Jan 3, 2026"
+      "file": "footage/2u48p3cI1S0_d1.mp4",
+      "from": 0.0,
+      "label": "Source: The Wall Street Journal · video posted Jan 5, 2026"
      }
     }
    ]
@@ -358,9 +358,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/wkEJ0egy6xE_1.mp4",
-      "from": 4.28,
-      "label": "Source: FRANCE 24 English · video posted Jan 3, 2026"
+      "file": "footage/TLiiQoOetm8_d1.mp4",
+      "from": 0.0,
+      "label": "Source: Channel 4 News · video posted Jan 3, 2026"
      }
     }
    ]
@@ -392,9 +392,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/kuSjMqN196Y_1.mp4",
-      "from": 4.1,
-      "label": "Source: TRT World · video posted Jan 4, 2026"
+      "file": "footage/PfflDwq3bds_d1.mp4",
+      "from": 0.0,
+      "label": "Source: NBC News · video posted Jan 3, 2026"
      }
     }
    ]
@@ -406,9 +406,9 @@
    "show": "Chapter II. The Bets",
    "scene": {
     "type": "clip",
-    "file": "footage/9vIAxq5jxIw_b1.mp4",
-    "from": 5.02,
-    "label": "CHAPTER II · THE BETS · Sen. Adam Schiff · video posted Aug 18, 2026"
+    "file": "footage/e6XcyHIIRbQ_b1.mp4",
+    "from": 0.0,
+    "label": "CHAPTER II · THE BETS · Congress Clips · video posted Apr 17, 2026"
    }
   },
   {
@@ -418,18 +418,18 @@
    "show": "Polymarket is a prediction marketplace. Users buy yes or no shares in an event, and a share on the right side pays $1.",
    "scene": {
     "type": "clip",
-    "file": "footage/4BrzQVdeFwo_b1.mp4",
-    "from": 5.22,
-    "label": "Source: moneycontrol · video posted Nov 24, 2026"
+    "file": "footage/9vIAxq5jxIw_b2.mp4",
+    "from": 0.0,
+    "label": "Source: Sen. Adam Schiff · video posted Aug 18, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/e6XcyHIIRbQ_b2.mp4",
+      "file": "footage/JXRsNNFvE3M_d1.mp4",
       "from": 0.0,
-      "label": "Source: Congress Clips · video posted Apr 17, 2026"
+      "label": "Source: TRT World · video posted Jan 5, 2026"
      }
     }
    ]
@@ -441,18 +441,18 @@
    "show": "In the fall of 2025, the indictment says, Polymarket listed contracts on whether Maduro would be out of power by dates including January thirty-first, 2026.",
    "scene": {
     "type": "clip",
-    "file": "footage/o4xAmV1eNFs_1.mp4",
-    "from": 4.91,
-    "label": "Source: USA TODAY · video posted Jan 3, 2026"
+    "file": "footage/L4iHIqjMfi8_d1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 · video posted Jan 5, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/glo9h4mh20Q_1.mp4",
-      "from": 4.91,
-      "label": "Source: ABC 7 News - WJLA · video posted Jan 3, 2026"
+      "file": "footage/xYa7w5fZc94_d1.mp4",
+      "from": 0.0,
+      "label": "Source: Associated Press · video posted Jan 4, 2026"
      }
     }
    ]
@@ -463,36 +463,36 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/WmUstAtavoQ_1.mp4",
-    "from": 5.28,
-    "label": "Source: Right Side Broadcasting Network · video posted Jan 3, 2026"
+    "file": "footage/ocgsbctex7k_d1.mp4",
+    "from": 0.0,
+    "label": "Source: FRANCE 24 English · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/d9UxgwzfPyA_2.mp4",
+      "file": "footage/WzqXsnIKSZ8_d1.mp4",
       "from": 0.0,
-      "label": "Source: The White House · video posted Jan 4, 2026"
+      "label": "Source: FOX 5 New York · video posted Mar 26, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/Z5vyMmkejqk_2.mp4",
+      "file": "footage/TLtTXYdeRc4_d1.mp4",
       "from": 0.0,
-      "label": "Source: CBS News · video posted Jan 3, 2026"
+      "label": "Source: Inside Edition · video posted Jan 5, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/BdrDg8DObOk_b1.mp4",
-      "from": 5.22,
-      "label": "Source: CRUX · video posted Jan 3, 2026"
+      "file": "footage/FCPAJ51JTyo_d1.mp4",
+      "from": 0.0,
+      "label": "Source: NBC News · video posted Jan 5, 2026"
      }
     }
    ]
@@ -523,9 +523,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/RPuv8N6cQrE_b1.mp4",
-      "from": 5.18,
-      "label": "Source: DWS News · video posted Jan 7, 2026"
+      "file": "footage/fYTfEJeXx00_d1.mp4",
+      "from": 0.0,
+      "label": "Source: WPLG Local 10 · video posted Jan 5, 2026"
      }
     }
    ],
@@ -557,9 +557,9 @@
      "at": 0.55,
      "scene": {
       "type": "clip",
-      "file": "footage/ABFszZvRVlU_1.mp4",
-      "from": 5.02,
-      "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
+      "file": "footage/PFVBvw3hlRU_d1.mp4",
+      "from": 0.0,
+      "label": "Source: NBC News · video posted Dec 18, 2026"
      }
     }
    ],
@@ -572,27 +572,27 @@
    "show": "They included Maduro out by January thirty-first, and U.S. forces in Venezuela by January thirty-first. The last bet came at about 9:58 on the night of January second, the indictment says.",
    "scene": {
     "type": "clip",
-    "file": "footage/Acpy9599zcg_c1.mp4",
-    "from": 5.02,
-    "label": "Source: DRM News · video posted Jan 3, 2026"
+    "file": "footage/e6XcyHIIRbQ_b1.mp4",
+    "from": 4.1,
+    "label": "Source: Congress Clips · video posted Apr 17, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/Ri3nfiCd7ho_1.mp4",
-      "from": 5.02,
-      "label": "Source: CBS 8 San Diego · video posted Dec 19, 2026"
+      "file": "footage/9vIAxq5jxIw_b2.mp4",
+      "from": 5.81,
+      "label": "Source: Sen. Adam Schiff · video posted Aug 18, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/WEgY06SYdzg_1.mp4",
-      "from": 5.02,
-      "label": "Source: NewsNation · video posted Dec 9, 2026"
+      "file": "footage/d9UxgwzfPyA_1.mp4",
+      "from": 4.1,
+      "label": "Source: The White House · video posted Jan 4, 2026"
      }
     }
    ]
@@ -604,36 +604,36 @@
    "show": "On December 30, he bought about 13,769 yes shares of Maduro out by January 31, at an average of about nine cents each. The cost, about $1,238.",
    "scene": {
     "type": "clip",
-    "file": "footage/wfLMaguYsus_2.mp4",
-    "from": 0.0,
-    "label": "Source: CNN · video posted Apr 24, 2026"
+    "file": "footage/Z5vyMmkejqk_1.mp4",
+    "from": 5.28,
+    "label": "Source: CBS News · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/P6yupExfSyc_2.mp4",
-      "from": 0.0,
-      "label": "Source: 60 Minutes · video posted May 18, 2026"
+      "file": "footage/FhV4oU7Ttlc_1.mp4",
+      "from": 5.28,
+      "label": "Source: ABC News · video posted Jan 3, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/SeB437Drem0_2.mp4",
-      "from": 0.0,
-      "label": "Source: NBC News · video posted Dec 19, 2026"
+      "file": "footage/wkEJ0egy6xE_1.mp4",
+      "from": 5.28,
+      "label": "Source: FRANCE 24 English · video posted Jan 3, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/wzYDdWyPOTM_b1.mp4",
-      "from": 4.83,
-      "label": "Source: Raw Gavel · video posted Apr 25, 2026"
+      "file": "footage/kuSjMqN196Y_1.mp4",
+      "from": 5.22,
+      "label": "Source: TRT World · video posted Jan 4, 2026"
      }
     }
    ]
@@ -645,27 +645,27 @@
    "show": "On January first, the indictment says, he put in about six thousand one hundred dollars more, at prices of six and seven cents a share. On the morning of January second, about $6,150 more.",
    "scene": {
     "type": "clip",
-    "file": "footage/i0O4CpFySdY_b2.mp4",
-    "from": 0.0,
-    "label": "Source: Market Hour · video posted Dec 19, 2026"
+    "file": "footage/o4xAmV1eNFs_1.mp4",
+    "from": 5.22,
+    "label": "Source: USA TODAY · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/9vIAxq5jxIw_b2.mp4",
-      "from": 0.0,
-      "label": "Source: Sen. Adam Schiff · video posted Aug 18, 2026"
+      "file": "footage/glo9h4mh20Q_1.mp4",
+      "from": 5.02,
+      "label": "Source: ABC 7 News - WJLA · video posted Jan 3, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/4BrzQVdeFwo_b2.mp4",
-      "from": 0.0,
-      "label": "Source: moneycontrol · video posted Nov 24, 2026"
+      "file": "footage/WmUstAtavoQ_1.mp4",
+      "from": 5.02,
+      "label": "Source: Right Side Broadcasting Network · video posted Jan 3, 2026"
      }
     }
    ]
@@ -677,36 +677,36 @@
    "show": "And that evening, the indictment says, he bought three more times, for about six thousand, seven thousand, and seven thousand two hundred dollars. The last order went in at about 9:58 at night. Less than seven hours before Trump announced the raid, according to the indictment.",
    "scene": {
     "type": "clip",
-    "file": "footage/e6XcyHIIRbQ_b3.mp4",
-    "from": 0.0,
-    "label": "Source: Congress Clips · video posted Apr 17, 2026"
+    "file": "footage/Acpy9599zcg_c1.mp4",
+    "from": 6.28,
+    "label": "Source: DRM News · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/d9UxgwzfPyA_2.mp4",
-      "from": 5.32,
-      "label": "Source: The White House · video posted Jan 4, 2026"
+      "file": "footage/PBnp9Czp58g_d1.mp4",
+      "from": 5.22,
+      "label": "Source: CBS Boston · video posted Jan 5, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/Z5vyMmkejqk_2.mp4",
-      "from": 5.32,
-      "label": "Source: CBS News · video posted Jan 3, 2026"
+      "file": "footage/2u48p3cI1S0_d1.mp4",
+      "from": 5.6,
+      "label": "Source: The Wall Street Journal · video posted Jan 5, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/FhV4oU7Ttlc_2.mp4",
-      "from": 0.0,
-      "label": "Source: ABC News · video posted Jan 3, 2026"
+      "file": "footage/xYa7w5fZc94_d1.mp4",
+      "from": 6.39,
+      "label": "Source: Associated Press · video posted Jan 4, 2026"
      }
     }
    ]
@@ -728,8 +728,8 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/wkEJ0egy6xE_2.mp4",
-      "from": 0.0,
+      "file": "footage/ocgsbctex7k_d1.mp4",
+      "from": 4.15,
       "label": "Source: FRANCE 24 English · video posted Jan 3, 2026"
      }
     }
@@ -741,18 +741,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/kuSjMqN196Y_2.mp4",
-    "from": 0.0,
-    "label": "Source: TRT World · video posted Jan 4, 2026"
+    "file": "footage/WzqXsnIKSZ8_d1.mp4",
+    "from": 5.32,
+    "label": "Source: FOX 5 New York · video posted Mar 26, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/o4xAmV1eNFs_2.mp4",
-      "from": 0.0,
-      "label": "Source: USA TODAY · video posted Jan 3, 2026"
+      "file": "footage/TLtTXYdeRc4_d1.mp4",
+      "from": 5.32,
+      "label": "Source: Inside Edition · video posted Jan 5, 2026"
      }
     }
    ],
@@ -784,9 +784,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/glo9h4mh20Q_2.mp4",
-      "from": 0.0,
-      "label": "Source: ABC 7 News - WJLA · video posted Jan 3, 2026"
+      "file": "footage/FCPAJ51JTyo_d1.mp4",
+      "from": 4.07,
+      "label": "Source: NBC News · video posted Jan 5, 2026"
      }
     }
    ],
@@ -798,8 +798,8 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/wfLMaguYsus_2.mp4",
-    "from": 5.32,
+    "file": "footage/wfLMaguYsus_1.mp4",
+    "from": 6.39,
     "label": "Source: CNN · video posted Apr 24, 2026"
    },
    "cuts": [
@@ -807,9 +807,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/P6yupExfSyc_2.mp4",
-      "from": 5.32,
-      "label": "Source: 60 Minutes · video posted May 18, 2026"
+      "file": "footage/ABFszZvRVlU_1.mp4",
+      "from": 5.02,
+      "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
      }
     }
    ],
@@ -822,9 +822,9 @@
    "show": "Chapter III. The Cash-Out",
    "scene": {
     "type": "clip",
-    "file": "footage/ABFszZvRVlU_2.mp4",
-    "from": 0.0,
-    "label": "CHAPTER III · THE CASH-OUT · LiveNOW from FOX · video posted Dec 19, 2026"
+    "file": "footage/Ri3nfiCd7ho_1.mp4",
+    "from": 5.02,
+    "label": "CHAPTER III · THE CASH-OUT · CBS 8 San Diego · video posted Dec 19, 2026"
    }
   },
   {
@@ -854,9 +854,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/Ri3nfiCd7ho_2.mp4",
-      "from": 0.0,
-      "label": "Source: CBS 8 San Diego · video posted Dec 19, 2026"
+      "file": "footage/WEgY06SYdzg_1.mp4",
+      "from": 5.02,
+      "label": "Source: NewsNation · video posted Dec 9, 2026"
      }
     }
    ]
@@ -868,18 +868,18 @@
    "show": "On January sixteenth, the indictment says, about $444,000 moved from the vault to his exchange account, and then into a new brokerage account.",
    "scene": {
     "type": "clip",
-    "file": "footage/WEgY06SYdzg_2.mp4",
+    "file": "footage/P6yupExfSyc_2.mp4",
     "from": 0.0,
-    "label": "Source: NewsNation · video posted Dec 9, 2026"
+    "label": "Source: 60 Minutes · video posted May 18, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/wzYDdWyPOTM_b2.mp4",
+      "file": "footage/SeB437Drem0_2.mp4",
       "from": 0.0,
-      "label": "Source: Raw Gavel · video posted Apr 25, 2026"
+      "label": "Source: NBC News · video posted Dec 19, 2026"
      }
     }
    ]
@@ -901,9 +901,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/WmUstAtavoQ_2.mp4",
+      "file": "footage/TLiiQoOetm8_d2.mp4",
       "from": 0.0,
-      "label": "Source: Right Side Broadcasting Network · video posted Jan 3, 2026"
+      "label": "Source: Channel 4 News · video posted Jan 3, 2026"
      }
     }
    ]
@@ -914,18 +914,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/i0O4CpFySdY_b3.mp4",
-    "from": 0.0,
-    "label": "Source: Market Hour · video posted Dec 19, 2026"
+    "file": "footage/wzYDdWyPOTM_b1.mp4",
+    "from": 4.83,
+    "label": "Source: Raw Gavel · video posted Apr 25, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/BdrDg8DObOk_b2.mp4",
+      "file": "footage/i0O4CpFySdY_b2.mp4",
       "from": 0.0,
-      "label": "Source: CRUX · video posted Jan 3, 2026"
+      "label": "Source: Market Hour · video posted Dec 19, 2026"
      }
     }
    ],
@@ -957,9 +957,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/RPuv8N6cQrE_b2.mp4",
-      "from": 0.0,
-      "label": "Source: DWS News · video posted Jan 7, 2026"
+      "file": "footage/rAXozPTfChQ_d1.mp4",
+      "from": 4.28,
+      "label": "Source: CBS News · video posted Dec 17, 2026"
      }
     }
    ],
@@ -971,18 +971,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/Acpy9599zcg_c1.mp4",
-    "from": 10.3,
-    "label": "Source: DRM News · video posted Jan 3, 2026"
+    "file": "footage/Pe5CymRSAjI_d1.mp4",
+    "from": 4.28,
+    "label": "Source: CBS News · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/ABFszZvRVlU_2.mp4",
-      "from": 4.1,
-      "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
+      "file": "footage/PFVBvw3hlRU_d1.mp4",
+      "from": 6.04,
+      "label": "Source: NBC News · video posted Dec 18, 2026"
      }
     }
    ]
@@ -994,9 +994,9 @@
    "show": "Chapter IV. The Charges",
    "scene": {
     "type": "clip",
-    "file": "footage/wfLMaguYsus_3.mp4",
+    "file": "footage/M5UxZET4Vgg_d2.mp4",
     "from": 0.0,
-    "label": "CHAPTER IV · THE CHARGES · CNN · video posted Apr 24, 2026"
+    "label": "CHAPTER IV · THE CHARGES · ABC News · video posted Dec 16, 2026"
    }
   },
   {
@@ -1005,18 +1005,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/P6yupExfSyc_3.mp4",
+    "file": "footage/PfflDwq3bds_d2.mp4",
     "from": 0.0,
-    "label": "Source: 60 Minutes · video posted May 18, 2026"
+    "label": "Source: NBC News · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/WEgY06SYdzg_3.mp4",
+      "file": "footage/JXRsNNFvE3M_d2.mp4",
       "from": 0.0,
-      "label": "Source: NewsNation · video posted Dec 9, 2026"
+      "label": "Source: TRT World · video posted Jan 5, 2026"
      }
     }
    ],
@@ -1049,9 +1049,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/i0O4CpFySdY_b3.mp4",
-      "from": 4.83,
-      "label": "Source: Market Hour · video posted Dec 19, 2026"
+      "file": "footage/L4iHIqjMfi8_d2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 · video posted Jan 5, 2026"
      }
     }
    ]
@@ -1082,9 +1082,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/FhV4oU7Ttlc_2.mp4",
-      "from": 3.3,
-      "label": "Source: ABC News · video posted Jan 3, 2026"
+      "file": "footage/fYTfEJeXx00_d2.mp4",
+      "from": 0.0,
+      "label": "Source: WPLG Local 10 · video posted Jan 5, 2026"
      }
     }
    ]
@@ -1095,27 +1095,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/kuSjMqN196Y_2.mp4",
-    "from": 5.02,
-    "label": "Source: TRT World · video posted Jan 4, 2026"
+    "file": "footage/ABFszZvRVlU_2.mp4",
+    "from": 0.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/o4xAmV1eNFs_2.mp4",
-      "from": 5.02,
-      "label": "Source: USA TODAY · video posted Jan 3, 2026"
+      "file": "footage/Ri3nfiCd7ho_2.mp4",
+      "from": 0.0,
+      "label": "Source: CBS 8 San Diego · video posted Dec 19, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/WmUstAtavoQ_2.mp4",
-      "from": 5.02,
-      "label": "Source: Right Side Broadcasting Network · video posted Jan 3, 2026"
+      "file": "footage/WEgY06SYdzg_2.mp4",
+      "from": 0.0,
+      "label": "Source: NewsNation · video posted Dec 9, 2026"
      }
     }
    ]
@@ -1126,27 +1126,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/d9UxgwzfPyA_3.mp4",
+    "file": "footage/P6yupExfSyc_3.mp4",
     "from": 0.0,
-    "label": "Source: The White House · video posted Jan 4, 2026"
+    "label": "Source: 60 Minutes · video posted May 18, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/Z5vyMmkejqk_3.mp4",
+      "file": "footage/wzYDdWyPOTM_b2.mp4",
       "from": 0.0,
-      "label": "Source: CBS News · video posted Jan 3, 2026"
+      "label": "Source: Raw Gavel · video posted Apr 25, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/glo9h4mh20Q_3.mp4",
-      "from": 0.0,
-      "label": "Source: ABC 7 News - WJLA · video posted Jan 3, 2026"
+      "file": "footage/i0O4CpFySdY_b2.mp4",
+      "from": 4.71,
+      "label": "Source: Market Hour · video posted Dec 19, 2026"
      }
     }
    ]
@@ -1158,27 +1158,27 @@
    "show": "Wire fraud carries up to 20 years. Each of the other counts carries up to 10. The release said any sentence would be decided by the judge. The case was assigned to U.S. District Judge Margaret Garnett.",
    "scene": {
     "type": "clip",
-    "file": "footage/BdrDg8DObOk_b2.mp4",
-    "from": 4.83,
-    "label": "Source: CRUX · video posted Jan 3, 2026"
+    "file": "footage/M5UxZET4Vgg_d2.mp4",
+    "from": 4.1,
+    "label": "Source: ABC News · video posted Dec 16, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/RPuv8N6cQrE_b2.mp4",
-      "from": 5.34,
-      "label": "Source: DWS News · video posted Jan 7, 2026"
+      "file": "footage/rAXozPTfChQ_d2.mp4",
+      "from": 0.0,
+      "label": "Source: CBS News · video posted Dec 17, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/Acpy9599zcg_c1.mp4",
-      "from": 16.31,
-      "label": "Source: DRM News · video posted Jan 3, 2026"
+      "file": "footage/d9UxgwzfPyA_2.mp4",
+      "from": 0.0,
+      "label": "Source: The White House · video posted Jan 4, 2026"
      }
     }
    ]
@@ -1189,18 +1189,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/9vIAxq5jxIw_b3.mp4",
+    "file": "footage/e6XcyHIIRbQ_b2.mp4",
     "from": 0.0,
-    "label": "Source: Sen. Adam Schiff · video posted Aug 18, 2026"
+    "label": "Source: Congress Clips · video posted Apr 17, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/e6XcyHIIRbQ_b3.mp4",
-      "from": 5.71,
-      "label": "Source: Congress Clips · video posted Apr 17, 2026"
+      "file": "footage/FhV4oU7Ttlc_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC News · video posted Jan 3, 2026"
      }
     }
    ],
@@ -1212,18 +1212,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/4BrzQVdeFwo_b3.mp4",
+    "file": "footage/kuSjMqN196Y_2.mp4",
     "from": 0.0,
-    "label": "Source: moneycontrol · video posted Nov 24, 2026"
+    "label": "Source: TRT World · video posted Jan 4, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/wkEJ0egy6xE_c1.mp4",
+      "file": "footage/WmUstAtavoQ_2.mp4",
       "from": 0.0,
-      "label": "Source: FRANCE 24 English · video posted Jan 3, 2026"
+      "label": "Source: Right Side Broadcasting Network · video posted Jan 3, 2026"
      }
     }
    ]
@@ -1234,18 +1234,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/wfLMaguYsus_3.mp4",
-    "from": 4.1,
-    "label": "Source: CNN · video posted Apr 24, 2026"
+    "file": "footage/Acpy9599zcg_c1.mp4",
+    "from": 11.98,
+    "label": "Source: DRM News · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/P6yupExfSyc_3.mp4",
-      "from": 5.41,
-      "label": "Source: 60 Minutes · video posted May 18, 2026"
+      "file": "footage/PBnp9Czp58g_d2.mp4",
+      "from": 0.0,
+      "label": "Source: CBS Boston · video posted Jan 5, 2026"
      }
     }
    ],
@@ -1258,9 +1258,9 @@
    "show": "Chapter V. The Trial",
    "scene": {
     "type": "clip",
-    "file": "footage/ABFszZvRVlU_3.mp4",
+    "file": "footage/2u48p3cI1S0_d2.mp4",
     "from": 0.0,
-    "label": "CHAPTER V · THE TRIAL · LiveNOW from FOX · video posted Dec 19, 2026"
+    "label": "CHAPTER V · THE TRIAL · The Wall Street Journal · video posted Jan 5, 2026"
    }
   },
   {
@@ -1269,18 +1269,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/WEgY06SYdzg_3.mp4",
-    "from": 5.3,
-    "label": "Source: NewsNation · video posted Dec 9, 2026"
+    "file": "footage/TLiiQoOetm8_d2.mp4",
+    "from": 5.02,
+    "label": "Source: Channel 4 News · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/FhV4oU7Ttlc_3.mp4",
-      "from": 0.0,
-      "label": "Source: ABC News · video posted Jan 3, 2026"
+      "file": "footage/PfflDwq3bds_d2.mp4",
+      "from": 5.34,
+      "label": "Source: NBC News · video posted Jan 3, 2026"
      }
     }
    ]
@@ -1292,27 +1292,27 @@
    "show": "Prosecutors argued that his role gave him an enormous advantage over the public. Courthouse News reported they said he was a lead communication specialist, and was aboard the USS Iwo Jima in the weeks before the raid.",
    "scene": {
     "type": "clip",
-    "file": "footage/o4xAmV1eNFs_3.mp4",
-    "from": 0.0,
-    "label": "Source: USA TODAY · video posted Jan 3, 2026"
+    "file": "footage/JXRsNNFvE3M_d2.mp4",
+    "from": 5.36,
+    "label": "Source: TRT World · video posted Jan 5, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/Z5vyMmkejqk_4.mp4",
-      "from": 0.0,
-      "label": "Source: CBS News · video posted Jan 3, 2026"
+      "file": "footage/L4iHIqjMfi8_d2.mp4",
+      "from": 4.39,
+      "label": "Source: ABC7 · video posted Jan 5, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/glo9h4mh20Q_b1.mp4",
+      "file": "footage/WzqXsnIKSZ8_d2.mp4",
       "from": 0.0,
-      "label": "Source: ABC 7 News - WJLA · video posted Jan 3, 2026"
+      "label": "Source: FOX 5 New York · video posted Mar 26, 2026"
      }
     }
    ]
@@ -1323,18 +1323,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/BdrDg8DObOk_b3.mp4",
-    "from": 0.0,
-    "label": "Source: CRUX · video posted Jan 3, 2026"
+    "file": "footage/ABFszZvRVlU_2.mp4",
+    "from": 4.89,
+    "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/RPuv8N6cQrE_b3.mp4",
-      "from": 0.0,
-      "label": "Source: DWS News · video posted Jan 7, 2026"
+      "file": "footage/Ri3nfiCd7ho_2.mp4",
+      "from": 4.89,
+      "label": "Source: CBS 8 San Diego · video posted Dec 19, 2026"
      }
     }
    ],
@@ -1346,27 +1346,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/Acpy9599zcg_c1.mp4",
-    "from": 22.24,
-    "label": "Source: DRM News · video posted Jan 3, 2026"
+    "file": "footage/WEgY06SYdzg_2.mp4",
+    "from": 4.88,
+    "label": "Source: NewsNation · video posted Dec 9, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/wkEJ0egy6xE_c1.mp4",
-      "from": 6.39,
-      "label": "Source: FRANCE 24 English · video posted Jan 3, 2026"
+      "file": "footage/P6yupExfSyc_b1.mp4",
+      "from": 0.0,
+      "label": "Source: 60 Minutes · video posted May 18, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/9vIAxq5jxIw_b3.mp4",
-      "from": 4.84,
-      "label": "Source: Sen. Adam Schiff · video posted Aug 18, 2026"
+      "file": "footage/i0O4CpFySdY_b3.mp4",
+      "from": 0.0,
+      "label": "Source: Market Hour · video posted Dec 19, 2026"
      }
     }
    ],
@@ -1378,27 +1378,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/e6XcyHIIRbQ_b4.mp4",
+    "file": "footage/rAXozPTfChQ_d3.mp4",
     "from": 0.0,
-    "label": "Source: Congress Clips · video posted Apr 17, 2026"
+    "label": "Source: CBS News · video posted Dec 17, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/4BrzQVdeFwo_c1.mp4",
-      "from": 0.0,
-      "label": "Source: moneycontrol · video posted Nov 24, 2026"
+      "file": "footage/FhV4oU7Ttlc_2.mp4",
+      "from": 5.02,
+      "label": "Source: ABC News · video posted Jan 3, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/ABFszZvRVlU_3.mp4",
-      "from": 4.1,
-      "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
+      "file": "footage/d9UxgwzfPyA_3.mp4",
+      "from": 0.0,
+      "label": "Source: The White House · video posted Jan 4, 2026"
      }
     }
    ],
@@ -1411,36 +1411,36 @@
    "show": "iGaming Business reported he said two media reports from December 2025 informed his trades. He also said, per the Financial Times as cited by Law Commentary, that he did not trade after the capture but before the announcement because he already knew the outcome.",
    "scene": {
     "type": "clip",
-    "file": "footage/wfLMaguYsus_4.mp4",
-    "from": 0.0,
-    "label": "Source: CNN · video posted Apr 24, 2026"
+    "file": "footage/Acpy9599zcg_c1.mp4",
+    "from": 17.2,
+    "label": "Source: DRM News · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/P6yupExfSyc_b1.mp4",
-      "from": 0.0,
-      "label": "Source: 60 Minutes · video posted May 18, 2026"
+      "file": "footage/PBnp9Czp58g_d2.mp4",
+      "from": 5.22,
+      "label": "Source: CBS Boston · video posted Jan 5, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/WEgY06SYdzg_b1.mp4",
-      "from": 0.0,
-      "label": "Source: NewsNation · video posted Dec 9, 2026"
+      "file": "footage/2u48p3cI1S0_d2.mp4",
+      "from": 4.1,
+      "label": "Source: The Wall Street Journal · video posted Jan 5, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/o4xAmV1eNFs_4.mp4",
+      "file": "footage/L4iHIqjMfi8_d3.mp4",
       "from": 0.0,
-      "label": "Source: USA TODAY · video posted Jan 3, 2026"
+      "label": "Source: ABC7 · video posted Jan 5, 2026"
      }
     }
    ]
@@ -1451,8 +1451,8 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/e6XcyHIIRbQ_b4.mp4",
-    "from": 5.28,
+    "file": "footage/e6XcyHIIRbQ_b2.mp4",
+    "from": 5.02,
     "label": "Source: Congress Clips · video posted Apr 17, 2026"
    },
    "cuts": [
@@ -1460,9 +1460,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/4BrzQVdeFwo_c1.mp4",
-      "from": 5.28,
-      "label": "Source: moneycontrol · video posted Nov 24, 2026"
+      "file": "footage/e6XcyHIIRbQ_b3.mp4",
+      "from": 0.0,
+      "label": "Source: Congress Clips · video posted Apr 17, 2026"
      }
     }
    ],
@@ -1474,18 +1474,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/Z5vyMmkejqk_b1.mp4",
+    "file": "footage/ABFszZvRVlU_3.mp4",
     "from": 0.0,
-    "label": "Source: CBS News · video posted Jan 3, 2026"
+    "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/glo9h4mh20Q_b2.mp4",
+      "file": "footage/WEgY06SYdzg_3.mp4",
       "from": 0.0,
-      "label": "Source: ABC 7 News - WJLA · video posted Jan 3, 2026"
+      "label": "Source: NewsNation · video posted Dec 9, 2026"
      }
     }
    ]
@@ -1496,27 +1496,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/BdrDg8DObOk_b3.mp4",
-    "from": 5.41,
-    "label": "Source: CRUX · video posted Jan 3, 2026"
+    "file": "footage/P6yupExfSyc_b2.mp4",
+    "from": 0.0,
+    "label": "Source: 60 Minutes · video posted May 18, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/RPuv8N6cQrE_b3.mp4",
-      "from": 5.41,
-      "label": "Source: DWS News · video posted Jan 7, 2026"
+      "file": "footage/rAXozPTfChQ_d3.mp4",
+      "from": 5.28,
+      "label": "Source: CBS News · video posted Dec 17, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/Acpy9599zcg_c1.mp4",
-      "from": 28.7,
-      "label": "Source: DRM News · video posted Jan 3, 2026"
+      "file": "footage/d9UxgwzfPyA_3.mp4",
+      "from": 5.28,
+      "label": "Source: The White House · video posted Jan 4, 2026"
      }
     }
    ],
@@ -1529,9 +1529,9 @@
    "show": "Chapter VI. The Verdict",
    "scene": {
     "type": "clip",
-    "file": "footage/wkEJ0egy6xE_c1.mp4",
-    "from": 12.85,
-    "label": "CHAPTER VI · THE VERDICT · FRANCE 24 English · video posted Jan 3, 2026"
+    "file": "footage/FhV4oU7Ttlc_3.mp4",
+    "from": 0.0,
+    "label": "CHAPTER VI · THE VERDICT · ABC News · video posted Jan 3, 2026"
    }
   },
   {
@@ -1541,18 +1541,18 @@
    "show": "The jury deliberated more than 12 hours, iGaming Business reported. On Friday afternoon, the judge dismissed a juror, an alternate took the seat, and deliberations restarted.",
    "scene": {
     "type": "clip",
-    "file": "footage/9vIAxq5jxIw_c1.mp4",
-    "from": 0.0,
-    "label": "Source: Sen. Adam Schiff · video posted Aug 18, 2026"
+    "file": "footage/Acpy9599zcg_c1.mp4",
+    "from": 22.71,
+    "label": "Source: DRM News · video posted Jan 3, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/wfLMaguYsus_4.mp4",
-      "from": 5.1,
-      "label": "Source: CNN · video posted Apr 24, 2026"
+      "file": "footage/2u48p3cI1S0_d3.mp4",
+      "from": 0.0,
+      "label": "Source: The Wall Street Journal · video posted Jan 5, 2026"
      }
     }
    ]
@@ -1563,9 +1563,9 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/P6yupExfSyc_b1.mp4",
+    "file": "footage/L4iHIqjMfi8_d3.mp4",
     "from": 5.51,
-    "label": "Source: 60 Minutes · video posted May 18, 2026"
+    "label": "Source: ABC7 · video posted Jan 5, 2026"
    }
   },
   {
@@ -1585,18 +1585,18 @@
      "at": 0.55,
      "scene": {
       "type": "clip",
-      "file": "footage/WEgY06SYdzg_b1.mp4",
-      "from": 5.51,
-      "label": "Source: NewsNation · video posted Dec 9, 2026"
+      "file": "footage/ABFszZvRVlU_3.mp4",
+      "from": 5.81,
+      "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
      }
     },
     {
      "at": 0.775,
      "scene": {
       "type": "clip",
-      "file": "footage/ABFszZvRVlU_b1.mp4",
-      "from": 0.0,
-      "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
+      "file": "footage/WEgY06SYdzg_3.mp4",
+      "from": 5.81,
+      "label": "Source: NewsNation · video posted Dec 9, 2026"
      }
     }
    ]
@@ -1608,27 +1608,27 @@
    "show": "Why the split? Law Commentary reported that some jurors told the AP that questions about whether prosecutors could bring certain charges in New York influenced their acquittals, since the bets were placed aboard a ship.",
    "scene": {
     "type": "clip",
-    "file": "footage/o4xAmV1eNFs_4.mp4",
-    "from": 5.51,
-    "label": "Source: USA TODAY · video posted Jan 3, 2026"
+    "file": "footage/P6yupExfSyc_b2.mp4",
+    "from": 5.28,
+    "label": "Source: 60 Minutes · video posted May 18, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/Z5vyMmkejqk_b2.mp4",
-      "from": 0.0,
-      "label": "Source: CBS News · video posted Jan 3, 2026"
+      "file": "footage/FhV4oU7Ttlc_3.mp4",
+      "from": 4.1,
+      "label": "Source: ABC News · video posted Jan 3, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/BdrDg8DObOk_b4.mp4",
-      "from": 0.0,
-      "label": "Source: CRUX · video posted Jan 3, 2026"
+      "file": "footage/Acpy9599zcg_c1.mp4",
+      "from": 28.91,
+      "label": "Source: DRM News · video posted Jan 3, 2026"
      }
     }
    ]
@@ -1639,8 +1639,8 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/e6XcyHIIRbQ_c1.mp4",
-    "from": 0.0,
+    "file": "footage/e6XcyHIIRbQ_b3.mp4",
+    "from": 4.72,
     "label": "Source: Congress Clips · video posted Apr 17, 2026"
    },
    "cuts": [
@@ -1648,9 +1648,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/4BrzQVdeFwo_c1.mp4",
-      "from": 10.7,
-      "label": "Source: moneycontrol · video posted Nov 24, 2026"
+      "file": "footage/e6XcyHIIRbQ_b4.mp4",
+      "from": 0.0,
+      "label": "Source: Congress Clips · video posted Apr 17, 2026"
      }
     }
    ],
@@ -1682,9 +1682,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/glo9h4mh20Q_c1.mp4",
+      "file": "footage/WEgY06SYdzg_b1.mp4",
       "from": 0.0,
-      "label": "Source: ABC 7 News - WJLA · video posted Jan 3, 2026"
+      "label": "Source: NewsNation · video posted Dec 9, 2026"
      }
     }
    ],
@@ -1696,18 +1696,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/Acpy9599zcg_c1.mp4",
-    "from": 33.99,
-    "label": "Source: DRM News · video posted Jan 3, 2026"
+    "file": "footage/ABFszZvRVlU_b1.mp4",
+    "from": 0.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/wkEJ0egy6xE_c1.mp4",
-      "from": 16.95,
-      "label": "Source: FRANCE 24 English · video posted Jan 3, 2026"
+      "file": "footage/Acpy9599zcg_c1.mp4",
+      "from": 34.59,
+      "label": "Source: DRM News · video posted Jan 3, 2026"
      }
     }
    ],
@@ -1719,42 +1719,9 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/9vIAxq5jxIw_c1.mp4",
-    "from": 6.2,
-    "label": "Source: Sen. Adam Schiff · video posted Aug 18, 2026"
-   },
-   "cuts": [
-    {
-     "at": 0.333,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wfLMaguYsus_b1.mp4",
-      "from": 0.0,
-      "label": "Source: CNN · video posted Apr 24, 2026"
-     }
-    },
-    {
-     "at": 0.667,
-     "scene": {
-      "type": "clip",
-      "file": "footage/ABFszZvRVlU_b1.mp4",
-      "from": 3.6,
-      "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
-     }
-    }
-   ],
-   "show": "CBS News reported that Van Dyke remains in the Army, though he is no longer with the special forces unit. A federal conviction does not by itself reveal what the Army will do next. That is not in the record yet."
-  },
-  {
-   "say": "Van Dike was thirty-eight when charged. The wire fraud count carries up to twenty years, though Law Commentary says the actual sentence could be considerably shorter. Law Commentary also reports sentencing is set for June twenty-fifth, twenty twenty-seven, before Judge Gar-net.",
-   "tone": "hype",
-   "pause": 0.5,
-   "show": "Van Dyke was 38 when charged. The wire fraud count carries up to 20 years, though Law Commentary says the actual sentence could be considerably shorter. Law Commentary also reports sentencing is set for June twenty-fifth, 2027, before Judge Garnett.",
-   "scene": {
-    "type": "clip",
-    "file": "footage/P6yupExfSyc_b2.mp4",
-    "from": 0.0,
-    "label": "Source: 60 Minutes · video posted May 18, 2026"
+    "file": "footage/ABFszZvRVlU_b1.mp4",
+    "from": 4.88,
+    "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
    },
    "cuts": [
     {
@@ -1770,9 +1737,42 @@
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/o4xAmV1eNFs_b1.mp4",
+      "file": "footage/Acpy9599zcg_c2.mp4",
       "from": 0.0,
-      "label": "Source: USA TODAY · video posted Jan 3, 2026"
+      "label": "Source: DRM News · video posted Jan 3, 2026"
+     }
+    }
+   ],
+   "show": "CBS News reported that Van Dyke remains in the Army, though he is no longer with the special forces unit. A federal conviction does not by itself reveal what the Army will do next. That is not in the record yet."
+  },
+  {
+   "say": "Van Dike was thirty-eight when charged. The wire fraud count carries up to twenty years, though Law Commentary says the actual sentence could be considerably shorter. Law Commentary also reports sentencing is set for June twenty-fifth, twenty twenty-seven, before Judge Gar-net.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Van Dyke was 38 when charged. The wire fraud count carries up to 20 years, though Law Commentary says the actual sentence could be considerably shorter. Law Commentary also reports sentencing is set for June twenty-fifth, 2027, before Judge Garnett.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/e6XcyHIIRbQ_c1.mp4",
+    "from": 0.0,
+    "label": "Source: Congress Clips · video posted Apr 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ABFszZvRVlU_b2.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Acpy9599zcg_c2.mp4",
+      "from": 6.46,
+      "label": "Source: DRM News · video posted Jan 3, 2026"
      }
     }
    ]
@@ -1784,18 +1784,18 @@
    "show": "So the numbers. About thirty-three thousand dollars bet. About $409,000 in alleged profit. One conviction. Four acquittals. And up to 20 years.",
    "scene": {
     "type": "clip",
-    "file": "footage/Z5vyMmkejqk_b2.mp4",
-    "from": 5.1,
-    "label": "Source: CBS News · video posted Jan 3, 2026"
+    "file": "footage/e6XcyHIIRbQ_c1.mp4",
+    "from": 6.46,
+    "label": "Source: Congress Clips · video posted Apr 17, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/BdrDg8DObOk_b4.mp4",
-      "from": 5.1,
-      "label": "Source: CRUX · video posted Jan 3, 2026"
+      "file": "footage/ABFszZvRVlU_b3.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Dec 19, 2026"
      }
     }
    ]
@@ -1812,9 +1812,9 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/glo9h4mh20Q_c1.mp4",
-      "from": 6.45,
-      "label": "Source: ABC 7 News - WJLA · video posted Jan 3, 2026"
+      "file": "footage/Acpy9599zcg_c2.mp4",
+      "from": 12.92,
+      "label": "Source: DRM News · video posted Jan 3, 2026"
      }
     }
    ]
