@@ -1,45 +1,46 @@
-# Ideas for today — 2026-12-18
+# Ideas for today — 2026-12-19
 
-Written automatically by the analytics dashboard. Verdict: Лонгов за 7 дней нет (лонг стоит с 12-07), Shorts за неделю дали 442 просмотра при медиане 61; сильные: aJHMXNa4Jp4 «Emylee Thai» — 888 (score 17,4) и i4Uhneso1Qw «37 Months» — 1 151 (18,9).
+Written automatically by the analytics dashboard. Verdict: Лонг Emylee Thai дал 920 просмотров (aJHMXNa4Jp4, score 18.0), Short Kovar — 845 (13.9), остальные 20–321; последний Short опубликован 14 декабря (5 дней без загрузок), медиана Short 61.
 
-## 20261215-sworn-1 · P1 · long
+## 20261219-sworn-1 · P1 · long
+**Bets on Maduro's Ouster: A Soldier Convicted of Wire Fraud, Cleared on Classified Info**
+
+Why: Новость ≤72 ч: PBS/CNBC/ABC/WSJ/Reuters — военный осуждён за wire fraud из-за ставок на Polymarket, оправдан по обвинению в злоупотреблении секретной информацией; «fraud» допустим — приговор есть.
+Evidence: —
+
+## 20261219-sworn-2 · P1 · short
+**A Soldier Bet on Maduro's Ouster. The Jury Said Wire Fraud #shorts**
+
+Why: Та же новость (≤72 ч, Reuters, WSJ); Short-вход в лонг, score «громкая цифра+исход» (Kovar 845).
+Evidence: —
+
+## 20261215-sworn-1 · P2 · long
 **A Telemedicine Owner Convicted in a $784 Million Medicare Equipment Scheme**
 
-Why: Medicare-мошенничество — лучший лонг (aJHMXNa4Jp4 888, score 17,4); ровно такая новость «convicted … $784M» ждёт публикации.
+Why: Лонг про осуждённого владельца телемедицины ($784M) — тип Emylee Thai (920, 18×): Medicare-схема + исход.
 Evidence: https://youtu.be/aJHMXNa4Jp4, https://youtu.be/TwKwSIpXuT8
 
-## 20261218-sworn-2 · P1 · short
+## 20261219-sworn-4 · P2 · short
+**Elizabeth Holmes Asks a Judge to Vacate Her Theranos Fraud Conviction #shorts**
+
+Why: Новость (NYT, ≤72 ч): Холмс подала ходатайство об отмене приговора; осуждена — слово «fraud» допустимо.
+Evidence: —
+
+## 20261218-sworn-2 · P3 · short
 **20 Years, $69.5 Million: A San Antonio CEO's Fraud Sentence #shorts**
 
-Why: Новость 1,1 ч (KSAT): «San Antonio CEO sentenced to 20 years in prison for $69.5 million fraud scheme»; паттерн «срок + сумма» — 7Vm78i8kUDE 845.
+Why: Gtrends «sentenced» 1.41×; Short Kovar 845 показывает: приговор с цифрами работает.
 Evidence: https://youtu.be/7Vm78i8kUDE, https://youtu.be/i4Uhneso1Qw
 
-## 20261217-sworn-3 · P2 · short
-**Two Newton County Commissioners, One Federal Jury: Convicted of Fraud #shorts**
-
-Why: Публичные лица (мэр, чиновники): i4Uhneso1Qw — 1 151 (18,9); тема окружных комиссионеров с вердиктом присяжных.
-Evidence: https://youtu.be/i4Uhneso1Qw, https://youtu.be/wyKrcCmqwY8
-
-## 20261217-sworn-2 · P2 · short
-**8 Years, $61.5 Million: What a Raleigh Healthcare and Tax Fraud Sentence Covers #shorts**
-
-Why: Паттерн «срок + сумма» (7Vm78i8kUDE — 845, score 13,85); DOJ-пресс-релизы о приговорах по healthcare-мошенничеству выходят ежедневно (DOJ, Houston, 4–10 ч назад в signals).
-Evidence: https://youtu.be/7Vm78i8kUDE
-
-## 20261216-sworn-2 · P3 · short
-**Fled Before His Atlanta Federal Trial. Honduras Sent Him Back (Charged) #shorts**
-
-Why: Побег до суда + возвращение — как Emylee Thai (aJHMXNa4Jp4, 888): беглец + крупная сумма; формулировка «Charged».
-Evidence: https://youtu.be/aJHMXNa4Jp4
-
 ## What works on this channel now
-- i4Uhneso1Qw «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting» — 1 151, удержание 77%; wyKrcCmqwY8 Lumumba long — 121 (2,37): публичное лицо + срок + деталь дела.
-- 7Vm78i8kUDE «262 Months Asked, 144 Given» — 845 (13,85): запрошено против назначено; GfiIzQ9Pgn0 «Every Friday Afternoon» — 280 (4,59).
-- aJHMXNa4Jp4 «Emylee Thai: $142M Medicare Case» — 888 (17,41) и TwKwSIpXuT8 «Backward Hat Capital» — 308 (6,04): крупная сумма + побег/фонд.
+- aJHMXNa4Jp4 «Emylee Thai: $142M Medicare Case, Fled to Vietnam (Charged)» — 920 (18.04), ср. просмотр 156 с.
+- 7Vm78i8kUDE «262 Months Asked, 144 Given: Brent Kovar's Sentence» — 845 (13.85), удержание 50%; J60kLf7lG4o «Malik Beasley Pleads Guilty» — 321 (5.26).
+- Паттерн: громкая цифра + имя + исход (приговор/признание вины).
 
 ## What does not work
-- Спорт-ставки: Beasley/Clase Shorts — 56 / 45 / 20 (12-14) и 70 / 35 / 72 / 136 (12-09/10), все ниже или около медианы 61; J60kLf7lG4o — 321 единственный выброс.
-- Лонги: 0qhF6QSVQ88 «Huawei Convicted» — 16 (0,31), N3JeZhZvJ8U «Brinks $100M» — 10 (0,2), LQHrKfZO298 — 23.
+- Серия Clase: P3tqGhQisLs 136, 3x2jTi3t7rY 72, PRFTZlPBjQQ 70, 9HIW61y6A8I 35 — не выше медианы 61 при 4 Shorts.
+- Серия Beasley: 8LMJStwrOlo 45, Oz0-7leqbC0 56, R5-9VCvCVew 20 — после 321 ниже медианы 61.
+- Лонги без громких имён: DPaVDyX9R6s 18, N3JeZhZvJ8U 10, LQHrKfZO298 23.
 
 ## Fix
-Опубликовать застрявший лонг 032 после исправления packaging check; спорт-ставки Shorts ограничить одним в неделю.
+Остановить серии по 3–4 Shorts на одно дело — не более 2.
