@@ -3,26 +3,26 @@
 Written by the analytics dashboard from the best competitor and own videos (hooks, titles, thumbnails, retention). Follow it unless it conflicts with this channel's rules.
 
 ## Length
-Long: 12–15 мин (регламент ≥10:00). Наши 693–981 s: aJHMXNa4Jp4 693 s — 714 просм., TwKwSIpXuT8 834 s — 297, wyKrcCmqwY8 981 s — 118 (медиана 32.5). Кривые: aJHMXNa4Jp4 37% на 10%, 21% на 25%, 13% на 50%; 5H2dkkzRCW8 (810 s, «Georgia inmates fake jury duty scams») 76% на 10%, 68% на 25%, 55% на 50%, 53% на 90% — лучшее удержание; 0qhF6QSVQ88 (928 s): 64/50/43/21%. Конкуренты: efaTkaexg0U 1815 s (112 856), YNfw6MwjrHc 6456 s (119 022). Shorts: 26–32 s (i4Uhneso1Qw 32 s — 1 151, 7Vm78i8kUDE 26 s — 845), медиана 59.5, досмотр 50.4%.
+Long: 11–13 мин, но с сильным ранним крючком. Наш единственный long в источнике aJHMXNa4Jp4 — 693 с, 950 просм., 22,7% досмотра (кривая: 92% на 2%, 57,8% на 5%, 43% на 10%, 16% на 50%). В analytics есть более удержанный ролик 5H2dkkzRCW8 (810 с): 84,4% на 5%, 75,6% на 10%, 55,6% на 50% — длина 810 с держится при сильном входе. Конкуренты: ULYOT 5Yxk-YX6CjA 930 с (70,8 тыс., «The Entire Elizabeth Holmes Scandal in 15 Minutes») и YNfw6MwjrHc 6456 с (125 тыс., FTX). Shorts 26–32 с: i4Uhneso1Qw (32 с, 1 151 просм., 76,8% досмотра), 7Vm78i8kUDE (26 с, 845; 50%).
 
 ## Pacing
-У 5H2dkkzRCW8 удержание 68% на 25% и 55% на 50% — история с коротким чётким сюжетом (схема → поимка → приговор); у aJHMXNa4Jp4 к 10% осталось 37% — вступление с предысторией теряет зрителя. Ставить факт из дела и ставку в первые 30 s, затем «A, then B» по главам.
+Cold open: приговор/сумма/число в первых 5 с → хронология (улика, свидетель, перелом) главами по ~2 мин → payoff «что решил суд» к 60%, а не в конце (у aJHMXNa4Jp4 кривая теряет 42% к 5% — вход надо делать короче); Shorts 26–32 с = один факт и число.
 
 ## Hooks (first 10 s)
-- ПРИГОВОР ЦИФРОЙ (i4Uhneso1Qw): «37 months in prison. That's the sentence for the former mayor of Jackson.» Пример: «Eleven years. That's what a judge gave the man who ran a $600M fund.»
-- ЗАПРОС ПРОТИВ ПРИГОВОРА «A, then B» (7Vm78i8kUDE): «Prosecutors asked for 262 months. The judge gave Brent Covar 144.» Пример: «The jury needed four hours to convict. The sentencing took two minutes.»
-- СЦЕНА С ДАТОЙ + ФБР-ДЕТАЛЬ (aJHMXNa4Jp4): «December 4th, 2026. A woman the FBI has called one of its most wanted fraudsters arrives in Houston.» Или мидсцена из зала суда как у Judge Caprio (ra7ju0W3tCg, 20 157): сразу реплика судьи.
+- ЦИФРА СРОКА В ПЕРВОМ СЛОВЕ (наш i4Uhneso1Qw: «37 months in prison. That's the sentence for the former mayor of Jackson who took $50,000 from developers secretly working for the FBI»). Пример: «Prosecutors asked for [N] months. The judge gave [N]. Here is why.»
+- ДАТА + ПРИБЫТИЕ (наш aJHMXNa4Jp4: «December 4th, 2026. A woman the FBI has called one of its most wanted fraudsters arrives in Houston»). Пример: «At [time] a federal agent opens a storage unit and finds what the indictment calls the ledger.»
+- ЭМОЦИЯ СВИДЕТЕЛЬСТВА (Banijay wt1Scl_XZfs в нише: «I never was afraid of him until I realized that I needed to be»). Пример: ««I thought it was a normal invoice,» the bookkeeper told the jury.» — только слова из открытого процесса.
 
 ## Title formulas
-- ИМЯ: ТОЧНАЯ ЦИФРА, ДЕТАЛЬ ДЕЛА (статус): «Emylee Thai: $142M Medicare Case, Fled to Vietnam (Charged)» (aJHMXNa4Jp4, 714). Пример: «Name: $12M Tax Case, a Safe in the Garage (Charged)»
-- «A, then B» из регламента TITLES TO WIN: «Huawei Convicted: $100M Through U.S. Banks, a Robot Arm in a Backpack, 10 of 12 Counts» (0qhF6QSVQ88) / «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting». Пример: «Convicted: 14 Counts, One Forged Letter»
-- Громкая тема + «Inside the…» (FTX YNfw6MwjrHc, 119 022): «FTX Scandal: Inside the Money, Greed and Deception». У нас вместо «Greed» — цифра и статус: «Inside the $8B Hole: What the Jury Saw».
+- ТОЧНОЕ ЧИСЛО + «A, then B» (правило TITLES TO WIN; наш i4Uhneso1Qw): «37 Months: Jackson's Ex-Mayor and the $50K FBI Sting». Пример: «262 Months Asked, 144 Given: Brent Kovar's Sentence».
+- ДЕНЬГИ + ПОБЕГ + СТАТУС «Charged» (наш aJHMXNa4Jp4): «Emylee Thai: $142M Medicare Case, Fled to Vietnam (Charged)» — «Fraud» только после приговора. Пример: «$31M Loan Case: Founder Left for Dubai (Charged)».
+- ВРЕМЕННАЯ РАМКА ДЕЛА (ULYOT 5Yxk-YX6CjA): «The Entire Elizabeth Holmes Scandal in 15 Minutes» (70 тыс. просм.). Пример: «The Whole Case in 12 Minutes: What the Jury Saw».
 
 ## Thumbnails
-- Сплит: слева фото обвиняемого из легального источника (DOJ/FBI, Wikimedia PD) с красной плашкой «FEDS SAY · CHARGED», справа тёмно-синяя панель и 3 строки белым/жёлтым: «$142M / FLED TO / VIETNAM» (наш aJHMXNa4Jp4).
-- Крупное лицо на весь кадр с эмоцией; половина лица искажена (экранная/пиксельная) как у SBF в YNfw6MwjrHc — приём «публичный образ vs реальность», без текста. Рамка тёмно-зелёная.
-- Не более 3 слов цифр и места, жёлтый как акцент на последнем слове; «fraud» только после приговора/признания, до того — «CHARGED» или «ALLEGED» на плашке.
+- Крупное лицо справа/слева (из DOJ/FBI, Wikimedia PD) + огромное число/слово: «$142M FLED TO VIETNAM» (жёлтый на синем), «IN 15 MINUTES» (красная 15). Наш aJHMXNa4Jp4 уже так сделан: плашка «FEDS SAY · CHARGED» вверху — оставить.
+- Двойное лицо/сплит («SBF» — половина лица с глитч-эффектом) или шок-лицо с жёлтой стрелкой («Electrocuted» у Home Alone 2): эмоция крупнее текста; сильная эмоция + 1 слово. Лица только законные, не AI.
+- Наши Shorts-обложки (тёмные, вертикальная панель посередине, цифра «37 MONTHS» большим жёлтым) самые читаемые из тёмных — оставлять цифру ≥1/3 ширины; мелкие подписи «SENTENCED» убирать.
 
 ## Avoid
-- Длинная биография до самого дела (aJHMXNa4Jp4: 53% на 5% → 37% на 10% → 21% на 25%): у 5H2dkkzRCW8 (темa — схема мошенничества с цифрой 800+ в заголовке) удержание 87% на 5% и 68% на 25%.
-- Однотипные заголовки «Name: sum, статус» без точной детали дела: у победителей конкурентов (FTX, Holmes) крючок — тема-событие, у нашей серии «Chokwe Antar Lumumba: $50K Bribe» — 118 просм.
+- Затянутый вход для long: aJHMXNa4Jp4 теряет 42% зрителей в первые 5% хронометража, 5H2dkkzRCW8 — только 15,6% (первая минута с результатом решает).
+- Слово «fraud» до приговора и подробные эпизоды преступлений против детей — наши Shorts с точной ценой/сроком (845–1 151 просм.) работают без них, а у конкурентов выигрывают именно «scandal/entire»-тезисы без пугающих деталей.
