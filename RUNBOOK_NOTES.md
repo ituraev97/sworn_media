@@ -284,3 +284,12 @@
 - make.sh does not run describe.py without meta.json: create meta.json BEFORE the build (the clips pass alone takes ~90 min for 85 clips).
 - Packaging check: first title "Gannon Van Dyke: Maduro Raid Bets, CONVICTED on 1 of 5 Counts" + evidence thumbnail with AI silhouette = 5/10 REJECT. Re-request with a new RUN id, topic-first title and a single-focal-point thumbnail (full-bleed plate + 2 lines) passed as WEAK (5) and uploaded: 3camtRdx9Jk, publishAt 2026-12-20T17:00Z. No lawful face of the defendant exists → lacks face.
 - footage_share: 81.8 % (670.5 s of 819.4 s), 134 clip blocks, 0 missing; 160 clips ordered, 158 files received, 87 usable video.
+
+## 2026-12-21 run (LONG, episode 036 Mahn)
+- Case: Andrew Mahn (convicted hacker; rented plane found empty in Quebec; Moscow claim to WIRED). Weekly review done, Performance rule 6 rewritten (flight/fugitive hooks win).
+- Tool calls time out at 2 min by default: background waiters started with plain `&` die — use `setsid nohup ... < /dev/null &` and poll with `timeout` up to 590000 ms.
+- IMG relay FAILED twice (sd-cli RAM crash, 1280x720 and 1024x576). Fallback: plates cut from real news frames of the plane (N40812) — no AI plates. Footage came back in ~1 h: 160 ordered, 158 files, 15 audio-only + 3 creator-vlog clips skipped.
+- make.sh crashes at the legacy thumb.js step if thumb.json is missing (long.mp4 + contact sheet are already written); run `make.sh ... shorts` separately for Shorts.
+- Verdict card stamp must be short (long stamp text overlaps big text): "SENTENCED".
+- qa_gate: Short with a doc-hook line > ~8 s fails `picture` (<55 %): replace static anchor/doc scenes by moving B-roll; `cuts` with clip scenes inside a hook line break clips.py (ffmpeg trim error).
+- footage_share: 85.8 % (655.3 of 763.8 s), 135 clip blocks, 0 missing.

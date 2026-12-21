@@ -138,9 +138,9 @@
      "at": 0.775,
      "scene": {
       "type": "clip",
-      "file": "footage/xHvlZFG37Uw_1.mp4",
+      "file": "footage/bQIACCBcvcA_1.mp4",
       "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+      "label": "Source: KTVN 2 News Nevada · video posted Dec 19, 2026"
      }
     }
    ]
@@ -289,9 +289,9 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/bQIACCBcvcA_1.mp4",
+    "file": "footage/kNNLpjQyNVA_1.mp4",
     "from": 0.0,
-    "label": "Source: KTVN 2 News Nevada · video posted Dec 19, 2026"
+    "label": "Source: WMUR-TV · video posted Dec 15, 2026"
    }
   },
   {
@@ -300,18 +300,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/kNNLpjQyNVA_1.mp4",
+    "file": "footage/ZsiN2cyub74_1.mp4",
     "from": 0.0,
-    "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+    "label": "Source: CTV News · video posted Dec 19, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/ZsiN2cyub74_1.mp4",
+      "file": "footage/ykMtxbgen14_1.mp4",
       "from": 0.0,
-      "label": "Source: CTV News · video posted Dec 19, 2026"
+      "label": "Source: CTV News · video posted Dec 18, 2026"
      }
     }
    ]
@@ -322,27 +322,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/ykMtxbgen14_1.mp4",
+    "file": "footage/GuxkMphUWn0_1.mp4",
     "from": 0.0,
-    "label": "Source: CTV News · video posted Dec 18, 2026"
+    "label": "Source: WMUR-TV · video posted Dec 17, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/GuxkMphUWn0_1.mp4",
+      "file": "footage/wUD1SeatlCo_1.mp4",
       "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+      "label": "Source: CTV News · video posted Dec 18, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/wUD1SeatlCo_1.mp4",
+      "file": "footage/Uc4eAdJsGbw_1.mp4",
       "from": 0.0,
-      "label": "Source: CTV News · video posted Dec 18, 2026"
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
      }
     }
    ]
@@ -377,7 +377,7 @@
      "at": 0.45,
      "scene": {
       "type": "clip",
-      "file": "footage/Uc4eAdJsGbw_1.mp4",
+      "file": "footage/XuPTrfMOYIg_1.mp4",
       "from": 0.0,
       "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
      }
@@ -386,18 +386,18 @@
      "at": 0.633,
      "scene": {
       "type": "clip",
-      "file": "footage/XuPTrfMOYIg_1.mp4",
+      "file": "footage/65KkFI6CZvA_1.mp4",
       "from": 0.0,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+      "label": "Source: CTV Your Morning · video posted Dec 18, 2026"
      }
     },
     {
      "at": 0.817,
      "scene": {
       "type": "clip",
-      "file": "footage/65KkFI6CZvA_1.mp4",
+      "file": "footage/xQhEayxxQts_1.mp4",
       "from": 0.0,
-      "label": "Source: CTV Your Morning · video posted Dec 18, 2026"
+      "label": "Source: CTV News · video posted Dec 18, 2026"
      }
     }
    ]
@@ -408,27 +408,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/xQhEayxxQts_1.mp4",
+    "file": "footage/pAeR7ydFNzU_1.mp4",
     "from": 0.0,
-    "label": "Source: CTV News · video posted Dec 18, 2026"
+    "label": "Source: WMTW-TV · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/pAeR7ydFNzU_1.mp4",
+      "file": "footage/DpcFhIeMrhw_1.mp4",
       "from": 0.0,
-      "label": "Source: WMTW-TV · video posted Dec 18, 2026"
+      "label": "Source: ABC News · video posted Dec 19, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/Yy5P6Te4iwE_1.mp4",
+      "file": "footage/1v85yp8b2ds_1.mp4",
       "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
      }
     }
    ]
@@ -439,7 +439,7 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/Yyj1EXXP2yY_1.mp4",
+    "file": "footage/0qkXpcs2YM4_1.mp4",
     "from": 0.0,
     "label": "Source: WMUR-TV · video posted Dec 18, 2026"
    },
@@ -448,9 +448,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/DpcFhIeMrhw_1.mp4",
+      "file": "footage/4QTYfM4Co4Q_1.mp4",
       "from": 0.0,
-      "label": "Source: ABC News · video posted Dec 19, 2026"
+      "label": "Source: Boston 25 News · video posted Dec 19, 2026"
      }
     }
    ]
@@ -461,27 +461,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/1v85yp8b2ds_1.mp4",
+    "file": "footage/6HwGInNr3tQ_1.mp4",
     "from": 0.0,
-    "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+    "label": "Source: WMUR-TV · video posted Dec 19, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/0qkXpcs2YM4_1.mp4",
+      "file": "footage/EKQQ2uWdUC0_1.mp4",
       "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 19, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/4QTYfM4Co4Q_1.mp4",
+      "file": "footage/cRTL3w3K8Mg_1.mp4",
       "from": 0.0,
-      "label": "Source: Boston 25 News · video posted Dec 19, 2026"
+      "label": "Source: WMTW-TV · video posted Dec 18, 2026"
      }
     }
    ]
@@ -554,9 +554,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/6HwGInNr3tQ_1.mp4",
+      "file": "footage/x1kdjGLonJM_1.mp4",
       "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+      "label": "Source: NewsNation · video posted Dec 18, 2026"
      }
     }
    ]
@@ -588,9 +588,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/EKQQ2uWdUC0_1.mp4",
+      "file": "footage/MKXVEDVYcKw_1.mp4",
       "from": 0.0,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 19, 2026"
+      "label": "Source: NEWS CENTER Maine · video posted Dec 18, 2026"
      }
     }
    ]
@@ -622,9 +622,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/cRTL3w3K8Mg_1.mp4",
+      "file": "footage/yVcZIKFWwjo_1.mp4",
       "from": 0.0,
-      "label": "Source: WMTW-TV · video posted Dec 18, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
      }
     }
    ]
@@ -635,36 +635,36 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/x1kdjGLonJM_1.mp4",
+    "file": "footage/TS0w9rZLSZE_1.mp4",
     "from": 0.0,
-    "label": "Source: NewsNation · video posted Dec 18, 2026"
+    "label": "Source: Boston 25 News · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/MKXVEDVYcKw_1.mp4",
+      "file": "footage/sRyGFRu9sw0_1.mp4",
       "from": 0.0,
-      "label": "Source: NEWS CENTER Maine · video posted Dec 18, 2026"
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/yVcZIKFWwjo_1.mp4",
+      "file": "footage/adatCZOxghI_1.mp4",
       "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+      "label": "Source: WCAX Channel 3 News · video posted Dec 19, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/TS0w9rZLSZE_1.mp4",
+      "file": "footage/GZgBl2wb0ms_1.mp4",
       "from": 0.0,
-      "label": "Source: Boston 25 News · video posted Dec 18, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
      }
     }
    ]
@@ -676,7 +676,7 @@
    "show": "On September 28, 2020, that employee texted back his code. Mahn then changed the employee's settings so future codes would go to Mahn's own phones.",
    "scene": {
     "type": "clip",
-    "file": "footage/sRyGFRu9sw0_1.mp4",
+    "file": "footage/u3eFM1645J4_1.mp4",
     "from": 0.0,
     "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
    },
@@ -685,9 +685,9 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/adatCZOxghI_1.mp4",
+      "file": "footage/LXrWgFanmak_1.mp4",
       "from": 0.0,
-      "label": "Source: WCAX Channel 3 News · video posted Dec 19, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
      }
     }
    ]
@@ -719,9 +719,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/GZgBl2wb0ms_1.mp4",
-      "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
+      "file": "footage/liX9dxeFJW4_1.mp4",
+      "from": 4.1,
+      "label": "Source: ABC 7 Chicago · video posted Dec 17, 2026"
      }
     }
    ]
@@ -733,27 +733,27 @@
    "show": "Prosecutors later said the investigation cost the company about $200,000, the Boston Globe reported. The Globe also reported that records show Mahn maintains the hack was only an, quote, intellectual exercise.",
    "scene": {
     "type": "clip",
-    "file": "footage/u3eFM1645J4_1.mp4",
-    "from": 0.0,
-    "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+    "file": "footage/ZlA0bLu0xh0_1.mp4",
+    "from": 5.71,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/LXrWgFanmak_1.mp4",
-      "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
+      "file": "footage/VjwxRIfrjQo_1.mp4",
+      "from": 5.71,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/liX9dxeFJW4_1.mp4",
-      "from": 4.1,
-      "label": "Source: ABC 7 Chicago · video posted Dec 17, 2026"
+      "file": "footage/BubEXY8VaXo_1.mp4",
+      "from": 5.71,
+      "label": "Source: CBS Chicago · video posted Dec 17, 2026"
      }
     }
    ]
@@ -765,36 +765,36 @@
    "show": "What does the plea agreement list as evidence? The fake login page was paid for in bitcoin. His personal email opened the crypto wallet that paid. And his Massport work account visited the company's website from the same internet address, at least 13 times, from the same internet address that sent the phishing texts.",
    "scene": {
     "type": "clip",
-    "file": "footage/ZlA0bLu0xh0_1.mp4",
+    "file": "footage/R3387V0WrXI_1.mp4",
     "from": 4.91,
-    "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+    "label": "Source: WMUR-TV · video posted Dec 17, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/VjwxRIfrjQo_1.mp4",
-      "from": 4.91,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+      "file": "footage/u8WhAizmAzw_1.mp4",
+      "from": 4.92,
+      "label": "Source: ABC 7 Chicago · video posted Dec 17, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/BubEXY8VaXo_1.mp4",
+      "file": "footage/exuX6ekhxF0_1.mp4",
       "from": 4.91,
-      "label": "Source: CBS Chicago · video posted Dec 17, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 14, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/R3387V0WrXI_1.mp4",
-      "from": 4.91,
-      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+      "file": "footage/Vxgj5bg6gOw_1.mp4",
+      "from": 5.41,
+      "label": "Source: CBS Boston · video posted Dec 17, 2026"
      }
     }
    ]
@@ -826,9 +826,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/exuX6ekhxF0_1.mp4",
+      "file": "footage/iLl0m52CxVQ_1.mp4",
       "from": 3.34,
-      "label": "Source: WMUR-TV · video posted Dec 14, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 16, 2026"
      }
     }
    ]
@@ -839,18 +839,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/Vxgj5bg6gOw_1.mp4",
-    "from": 5.41,
-    "label": "Source: CBS Boston · video posted Dec 17, 2026"
+    "file": "footage/tFRlpV5QTpo_1.mp4",
+    "from": 5.71,
+    "label": "Source: NEWS CENTER Maine · video posted Dec 17, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/iLl0m52CxVQ_1.mp4",
-      "from": 4.1,
-      "label": "Source: WMUR-TV · video posted Dec 16, 2026"
+      "file": "footage/xUxu49XnF6Q_1.mp4",
+      "from": 5.69,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
      }
     }
    ]
@@ -862,9 +862,9 @@
    "show": "Chapter III. The Passport",
    "scene": {
     "type": "clip",
-    "file": "footage/tFRlpV5QTpo_1.mp4",
+    "file": "footage/aEypF9izHbI_1.mp4",
     "from": 5.71,
-    "label": "CHAPTER III · THE PASSPORT · NEWS CENTER Maine · video posted Dec 17, 2026"
+    "label": "CHAPTER III · THE PASSPORT · WMUR-TV · video posted Dec 15, 2026"
    }
   },
   {
@@ -894,9 +894,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/xUxu49XnF6Q_1.mp4",
+      "file": "footage/jwLoHMueNGI_1.mp4",
       "from": 4.4,
-      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
      }
     }
    ]
@@ -908,17 +908,17 @@
    "show": "He gave a false date of birth. He used his own photograph. He supported the application with a student ID card from a fictional school, and a New Hampshire ID card, and a falsely generated New Hampshire birth certificate.",
    "scene": {
     "type": "clip",
-    "file": "footage/aEypF9izHbI_1.mp4",
-    "from": 5.1,
-    "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+    "file": "footage/uOxKEznkj2o_1.mp4",
+    "from": 5.02,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 16, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/jwLoHMueNGI_1.mp4",
-      "from": 5.1,
+      "file": "footage/MhRbsyLye4c_1.mp4",
+      "from": 5.02,
       "label": "Source: WMUR-TV · video posted Dec 15, 2026"
      }
     },
@@ -926,9 +926,9 @@
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/uOxKEznkj2o_1.mp4",
+      "file": "footage/pqG9UfTjsik_1.mp4",
       "from": 5.02,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 16, 2026"
+      "label": "Source: WMTW-TV · video posted Dec 16, 2026"
      }
     }
    ]
@@ -939,18 +939,18 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/MhRbsyLye4c_1.mp4",
-    "from": 4.91,
-    "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+    "file": "footage/0eMfC6pI4yI_1.mp4",
+    "from": 4.92,
+    "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/pqG9UfTjsik_1.mp4",
+      "file": "footage/s9IxjUltfsw_1.mp4",
       "from": 4.91,
-      "label": "Source: WMTW-TV · video posted Dec 16, 2026"
+      "label": "Source: WMTW-TV · video posted Dec 15, 2026"
      }
     }
    ]
@@ -982,9 +982,9 @@
      "at": 0.65,
      "scene": {
       "type": "clip",
-      "file": "footage/0eMfC6pI4yI_1.mp4",
+      "file": "footage/dCYZ2y43PYY_1.mp4",
       "from": 4.02,
-      "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
      }
     }
    ]
@@ -1016,9 +1016,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/s9IxjUltfsw_1.mp4",
-      "from": 3.77,
-      "label": "Source: WMTW-TV · video posted Dec 15, 2026"
+      "file": "footage/dFEX6D8tTYM_2.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
      }
     }
    ]
@@ -1030,9 +1030,9 @@
    "show": "Chapter IV. The Plea and the Sentence",
    "scene": {
     "type": "clip",
-    "file": "footage/dCYZ2y43PYY_1.mp4",
-    "from": 5.28,
-    "label": "CHAPTER IV · THE PLEA AND THE SENTENCE · WMUR-TV · video posted Dec 15, 2026"
+    "file": "footage/njk2LH55rB4_2.mp4",
+    "from": 0.0,
+    "label": "CHAPTER IV · THE PLEA AND THE SENTENCE · WCAX Channel 3 News · video posted Dec 16, 2026"
    }
   },
   {
@@ -1062,9 +1062,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/dFEX6D8tTYM_2.mp4",
+      "file": "footage/DCTPlFvYzuc_3.mp4",
       "from": 0.0,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+      "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
      }
     }
    ]
@@ -1076,18 +1076,18 @@
    "show": "Wire fraud carries up to 20 years. Passport fraud, up to 10. The government agreed to dismiss the earlier indictments, in New Hampshire and in Chicago, after sentencing.",
    "scene": {
     "type": "clip",
-    "file": "footage/DCTPlFvYzuc_2.mp4",
-    "from": 0.0,
-    "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
+    "file": "footage/uKvl3jdSPEM_1.mp4",
+    "from": 6.39,
+    "label": "Source: Global News · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/njk2LH55rB4_2.mp4",
-      "from": 0.0,
-      "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
+      "file": "footage/qgrGkOt0404_1.mp4",
+      "from": 4.71,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
      }
     }
    ]
@@ -1119,9 +1119,9 @@
      "at": 0.6,
      "scene": {
       "type": "clip",
-      "file": "footage/qgrGkOt0404_1.mp4",
+      "file": "footage/JZdGiqGIEoc_1.mp4",
       "from": 5.22,
-      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
      }
     }
    ]
@@ -1132,27 +1132,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/JZdGiqGIEoc_1.mp4",
-    "from": 5.22,
-    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+    "file": "footage/UJsH86gvbxM_1.mp4",
+    "from": 4.19,
+    "label": "Source: WMUR-TV · video posted Dec 17, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/UJsH86gvbxM_1.mp4",
+      "file": "footage/bQIACCBcvcA_1.mp4",
       "from": 4.19,
-      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+      "label": "Source: KTVN 2 News Nevada · video posted Dec 19, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/xHvlZFG37Uw_1.mp4",
-      "from": 4.19,
-      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+      "file": "footage/kNNLpjQyNVA_1.mp4",
+      "from": 4.63,
+      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
      }
     }
    ]
@@ -1165,7 +1165,7 @@
    "scene": {
     "type": "verdict",
     "kicker": "UNITED STATES v. MAHN · D.N.H.",
-    "stamp": "SENTENCED · WIRE FRAUD + PASSPORT FRAUD",
+    "stamp": "SENTENCED",
     "big": "12 months + 1 day",
     "sub": "3 years supervised release · $31,100 restitution",
     "neutral": true
@@ -1175,16 +1175,16 @@
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/bQIACCBcvcA_1.mp4",
-      "from": 4.63,
-      "label": "Source: KTVN 2 News Nevada · video posted Dec 19, 2026"
+      "file": "footage/GuxkMphUWn0_1.mp4",
+      "from": 5.28,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/ykMtxbgen14_1.mp4",
+      "file": "footage/wUD1SeatlCo_1.mp4",
       "from": 5.28,
       "label": "Source: CTV News · video posted Dec 18, 2026"
      }
@@ -1198,31 +1198,8 @@
    "show": "He was released in March 2024. Fox News reported he paid off the restitution about five months later.",
    "scene": {
     "type": "clip",
-    "file": "footage/GuxkMphUWn0_1.mp4",
-    "from": 5.28,
-    "label": "Source: WMUR-TV · video posted Dec 17, 2026"
-   },
-   "cuts": [
-    {
-     "at": 0.5,
-     "scene": {
-      "type": "clip",
-      "file": "footage/wUD1SeatlCo_1.mp4",
-      "from": 5.28,
-      "label": "Source: CTV News · video posted Dec 18, 2026"
-     }
-    }
-   ]
-  },
-  {
-   "say": "A July twenty twenty-four amended judgment added a condition. He needed court or probation permission before leaving his authorized district.",
-   "tone": "normal",
-   "pause": 0.5,
-   "show": "A July 2024 amended judgment added a condition. He needed court or probation permission before leaving his authorized district.",
-   "scene": {
-    "type": "clip",
     "file": "footage/Uc4eAdJsGbw_1.mp4",
-    "from": 3.6,
+    "from": 5.28,
     "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
    },
    "cuts": [
@@ -1238,15 +1215,38 @@
    ]
   },
   {
+   "say": "A July twenty twenty-four amended judgment added a condition. He needed court or probation permission before leaving his authorized district.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "A July 2024 amended judgment added a condition. He needed court or probation permission before leaving his authorized district.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/65KkFI6CZvA_1.mp4",
+    "from": 3.6,
+    "label": "Source: CTV Your Morning · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/xQhEayxxQts_1.mp4",
+      "from": 3.6,
+      "label": "Source: CTV News · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
    "say": "Chapter five. The Mistake.",
    "tone": "normal",
    "pause": 0.5,
    "show": "Chapter V. The Mistake",
    "scene": {
     "type": "clip",
-    "file": "footage/65KkFI6CZvA_1.mp4",
-    "from": 3.6,
-    "label": "CHAPTER V · THE MISTAKE · CTV Your Morning · video posted Dec 18, 2026"
+    "file": "footage/pAeR7ydFNzU_1.mp4",
+    "from": 5.28,
+    "label": "CHAPTER V · THE MISTAKE · WMTW-TV · video posted Dec 18, 2026"
    }
   },
   {
@@ -1256,27 +1256,27 @@
    "show": "Fast forward to March 2026. Mahn was in the third year of his three years of supervision. On March 18, his lawyer, Eric Wolpin, asked the court to end it early.",
    "scene": {
     "type": "clip",
-    "file": "footage/xQhEayxxQts_1.mp4",
-    "from": 5.28,
-    "label": "Source: CTV News · video posted Dec 18, 2026"
+    "file": "footage/eQzPEa9hKzo_2.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/pAeR7ydFNzU_1.mp4",
-      "from": 5.28,
-      "label": "Source: WMTW-TV · video posted Dec 18, 2026"
+      "file": "footage/ykMtxbgen14_2.mp4",
+      "from": 0.0,
+      "label": "Source: CTV News · video posted Dec 18, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/Yy5P6Te4iwE_1.mp4",
-      "from": 5.28,
-      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+      "file": "footage/gEJiAF6Au6Y_1.mp4",
+      "from": 5.02,
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
      }
     }
    ]
@@ -1287,27 +1287,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/uKvl3jdSPEM_2.mp4",
-    "from": 0.0,
-    "label": "Source: Global News · video posted Dec 18, 2026"
+    "file": "footage/BHHu2KR3v3c_1.mp4",
+    "from": 5.02,
+    "label": "Source: CBS Boston · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/eQzPEa9hKzo_2.mp4",
-      "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+      "file": "footage/DpcFhIeMrhw_1.mp4",
+      "from": 5.28,
+      "label": "Source: ABC News · video posted Dec 19, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/kNNLpjQyNVA_2.mp4",
-      "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+      "file": "footage/1v85yp8b2ds_1.mp4",
+      "from": 5.28,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
      }
     }
    ]
@@ -1319,18 +1319,18 @@
    "show": "Then came March 23. Judge McCafferty granted the request. The government's 14 days to respond had not run out.",
    "scene": {
     "type": "clip",
-    "file": "footage/ZsiN2cyub74_2.mp4",
-    "from": 0.0,
-    "label": "Source: CTV News · video posted Dec 19, 2026"
+    "file": "footage/x1kdjGLonJM_1.mp4",
+    "from": 5.81,
+    "label": "Source: NewsNation · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/Yyj1EXXP2yY_2.mp4",
-      "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+      "file": "footage/MKXVEDVYcKw_1.mp4",
+      "from": 5.9,
+      "label": "Source: NEWS CENTER Maine · video posted Dec 18, 2026"
      }
     }
    ]
@@ -1341,27 +1341,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/gEJiAF6Au6Y_1.mp4",
-    "from": 4.71,
-    "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+    "file": "footage/TS0w9rZLSZE_1.mp4",
+    "from": 4.72,
+    "label": "Source: Boston 25 News · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/BHHu2KR3v3c_1.mp4",
+      "file": "footage/sRyGFRu9sw0_1.mp4",
       "from": 4.71,
-      "label": "Source: CBS Boston · video posted Dec 18, 2026"
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/x1kdjGLonJM_1.mp4",
-      "from": 4.71,
-      "label": "Source: NewsNation · video posted Dec 18, 2026"
+      "file": "footage/adatCZOxghI_1.mp4",
+      "from": 4.72,
+      "label": "Source: WCAX Channel 3 News · video posted Dec 19, 2026"
      }
     }
    ]
@@ -1373,27 +1373,27 @@
    "show": "On March 31, after a 41-minute hearing, Fox reported, she denied the request. His restrictions stayed in place. The Boston Globe reported prosecutors had cited his, quote, willingness to violate court-imposed conditions.",
    "scene": {
     "type": "clip",
-    "file": "footage/MKXVEDVYcKw_1.mp4",
+    "file": "footage/GZgBl2wb0ms_1.mp4",
     "from": 5.41,
-    "label": "Source: NEWS CENTER Maine · video posted Dec 18, 2026"
+    "label": "Source: WMUR-TV · video posted Dec 20, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/yVcZIKFWwjo_1.mp4",
-      "from": 5.41,
-      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+      "file": "footage/0qkXpcs2YM4_2.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/TS0w9rZLSZE_1.mp4",
-      "from": 5.41,
-      "label": "Source: Boston 25 News · video posted Dec 18, 2026"
+      "file": "footage/4QTYfM4Co4Q_2.mp4",
+      "from": 0.0,
+      "label": "Source: Boston 25 News · video posted Dec 19, 2026"
      }
     }
    ]
@@ -1405,36 +1405,36 @@
    "show": "On December 1, according to WIRED, Mahn was summoned to appear before a federal grand jury, in a new investigation into computer fraud and aggravated identity theft. WCVB traced that claim to Dougan, and said it could not be independently verified. Such proceedings are normally secret.",
    "scene": {
     "type": "clip",
-    "file": "footage/u3eFM1645J4_1.mp4",
-    "from": 5.54,
-    "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+    "file": "footage/6HwGInNr3tQ_2.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 19, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/LXrWgFanmak_1.mp4",
-      "from": 5.54,
-      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
+      "file": "footage/EKQQ2uWdUC0_2.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 19, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/DpcFhIeMrhw_2.mp4",
+      "file": "footage/cRTL3w3K8Mg_2.mp4",
       "from": 0.0,
-      "label": "Source: ABC News · video posted Dec 19, 2026"
+      "label": "Source: WMTW-TV · video posted Dec 18, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/1v85yp8b2ds_2.mp4",
+      "file": "footage/yVcZIKFWwjo_2.mp4",
       "from": 0.0,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
      }
     }
    ]
@@ -1446,9 +1446,9 @@
    "show": "Chapter VI. Moscow?",
    "scene": {
     "type": "clip",
-    "file": "footage/0qkXpcs2YM4_2.mp4",
+    "file": "footage/u3eFM1645J4_2.mp4",
     "from": 0.0,
-    "label": "CHAPTER VI · MOSCOW? · WMUR-TV · video posted Dec 18, 2026"
+    "label": "CHAPTER VI · MOSCOW? · WCVB Channel 5 Boston · video posted Dec 20, 2026"
    }
   },
   {
@@ -1458,16 +1458,16 @@
    "show": "On Thursday, December 17, WIRED published a report. In a video call, Mahn told its reporter he was in Moscow. He apologized for taking the plane and offered to pay for it. Quote, Send me a bill.",
    "scene": {
     "type": "clip",
-    "file": "footage/4QTYfM4Co4Q_2.mp4",
+    "file": "footage/LXrWgFanmak_2.mp4",
     "from": 0.0,
-    "label": "Source: Boston 25 News · video posted Dec 19, 2026"
+    "label": "Source: WMUR-TV · video posted Dec 20, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/6HwGInNr3tQ_2.mp4",
+      "file": "footage/gEJiAF6Au6Y_2.mp4",
       "from": 0.0,
       "label": "Source: WMUR-TV · video posted Dec 19, 2026"
      }
@@ -1476,9 +1476,9 @@
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/EKQQ2uWdUC0_2.mp4",
+      "file": "footage/DpcFhIeMrhw_2.mp4",
       "from": 0.0,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 19, 2026"
+      "label": "Source: ABC News · video posted Dec 19, 2026"
      }
     }
    ]
@@ -1490,27 +1490,27 @@
    "show": "The Russia report traced back to another man, WMUR reported. John Mark Dougan, a former Florida sheriff's deputy who fled to Moscow in 2016 while facing criminal charges, as WIRED and Newsweek reported.",
    "scene": {
     "type": "clip",
-    "file": "footage/cRTL3w3K8Mg_2.mp4",
+    "file": "footage/1v85yp8b2ds_2.mp4",
     "from": 0.0,
-    "label": "Source: WMTW-TV · video posted Dec 18, 2026"
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/sRyGFRu9sw0_2.mp4",
-      "from": 0.0,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+      "file": "footage/0qkXpcs2YM4_2.mp4",
+      "from": 5.28,
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/adatCZOxghI_2.mp4",
-      "from": 0.0,
-      "label": "Source: WCAX Channel 3 News · video posted Dec 19, 2026"
+      "file": "footage/4QTYfM4Co4Q_2.mp4",
+      "from": 5.28,
+      "label": "Source: Boston 25 News · video posted Dec 19, 2026"
      }
     }
    ]
@@ -1522,18 +1522,18 @@
    "show": "Newsweek reported the European Union sanctioned Dougan in December 2025 over Russian disinformation operations. Dougan told WIRED that Mahn's, quote, intention was only to flee from prosecution.",
    "scene": {
     "type": "clip",
-    "file": "footage/GZgBl2wb0ms_2.mp4",
-    "from": 0.0,
-    "label": "Source: WMUR-TV · video posted Dec 20, 2026"
+    "file": "footage/6HwGInNr3tQ_2.mp4",
+    "from": 4.71,
+    "label": "Source: WMUR-TV · video posted Dec 19, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/gEJiAF6Au6Y_2.mp4",
-      "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+      "file": "footage/EKQQ2uWdUC0_2.mp4",
+      "from": 4.71,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 19, 2026"
      }
     }
    ]
@@ -1544,27 +1544,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/BHHu2KR3v3c_2.mp4",
-    "from": 0.0,
-    "label": "Source: CBS Boston · video posted Dec 18, 2026"
+    "file": "footage/cRTL3w3K8Mg_2.mp4",
+    "from": 5.61,
+    "label": "Source: WMTW-TV · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/DpcFhIeMrhw_2.mp4",
-      "from": 5.61,
-      "label": "Source: ABC News · video posted Dec 19, 2026"
+      "file": "footage/x1kdjGLonJM_2.mp4",
+      "from": 0.0,
+      "label": "Source: NewsNation · video posted Dec 18, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/1v85yp8b2ds_2.mp4",
+      "file": "footage/yVcZIKFWwjo_2.mp4",
       "from": 5.61,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
      }
     }
    ]
@@ -1576,36 +1576,36 @@
    "show": "One more detail, not shown to be connected. Newsweek reported that on November 10, 2026, a company named Test Pilot LLC NUF was registered in Norway, with Mahn as the contact person. Its stated activity: software for aviation education. The Norwegian register said a registration does not by itself show business operations.",
    "scene": {
     "type": "clip",
-    "file": "footage/0qkXpcs2YM4_2.mp4",
-    "from": 4.1,
-    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+    "file": "footage/TS0w9rZLSZE_2.mp4",
+    "from": 0.0,
+    "label": "Source: Boston 25 News · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.25,
      "scene": {
       "type": "clip",
-      "file": "footage/cRTL3w3K8Mg_2.mp4",
-      "from": 5.0,
-      "label": "Source: WMTW-TV · video posted Dec 18, 2026"
+      "file": "footage/sRyGFRu9sw0_2.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
      }
     },
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/x1kdjGLonJM_2.mp4",
+      "file": "footage/adatCZOxghI_2.mp4",
       "from": 0.0,
-      "label": "Source: NewsNation · video posted Dec 18, 2026"
+      "label": "Source: WCAX Channel 3 News · video posted Dec 19, 2026"
      }
     },
     {
      "at": 0.75,
      "scene": {
       "type": "clip",
-      "file": "footage/MKXVEDVYcKw_2.mp4",
+      "file": "footage/GZgBl2wb0ms_2.mp4",
       "from": 0.0,
-      "label": "Source: NEWS CENTER Maine · video posted Dec 18, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
      }
     }
    ]
@@ -1616,27 +1616,27 @@
    "pause": 0.5,
    "scene": {
     "type": "clip",
-    "file": "footage/yVcZIKFWwjo_2.mp4",
-    "from": 0.0,
-    "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+    "file": "footage/u3eFM1645J4_2.mp4",
+    "from": 4.1,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/TS0w9rZLSZE_2.mp4",
+      "file": "footage/LXrWgFanmak_3.mp4",
       "from": 0.0,
-      "label": "Source: Boston 25 News · video posted Dec 18, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/sRyGFRu9sw0_2.mp4",
-      "from": 5.54,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+      "file": "footage/exuX6ekhxF0_2.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 14, 2026"
      }
     }
    ]
@@ -1648,18 +1648,18 @@
    "show": "And on paper, Mahn is still under federal supervision, which would ordinarily run into March 2027, AVweb reported.",
    "scene": {
     "type": "clip",
-    "file": "footage/adatCZOxghI_2.mp4",
-    "from": 5.54,
-    "label": "Source: WCAX Channel 3 News · video posted Dec 19, 2026"
+    "file": "footage/iLl0m52CxVQ_2.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 16, 2026"
    },
    "cuts": [
     {
      "at": 0.5,
      "scene": {
       "type": "clip",
-      "file": "footage/u3eFM1645J4_2.mp4",
+      "file": "footage/xUxu49XnF6Q_2.mp4",
       "from": 0.0,
-      "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
      }
     }
    ]
@@ -1671,27 +1671,27 @@
    "show": "So the numbers. 34 minutes of flight data. 4 days to find the plane. 12 months and a day for the hack. $31,100 in restitution.",
    "scene": {
     "type": "clip",
-    "file": "footage/qgrGkOt0404_2.mp4",
-    "from": 0.0,
-    "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+    "file": "footage/eQzPEa9hKzo_2.mp4",
+    "from": 5.28,
+    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
    },
    "cuts": [
     {
      "at": 0.333,
      "scene": {
       "type": "clip",
-      "file": "footage/JZdGiqGIEoc_2.mp4",
+      "file": "footage/qgrGkOt0404_2.mp4",
       "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
      }
     },
     {
      "at": 0.667,
      "scene": {
       "type": "clip",
-      "file": "footage/UJsH86gvbxM_2.mp4",
+      "file": "footage/JZdGiqGIEoc_2.mp4",
       "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
      }
     }
    ]
@@ -1708,9 +1708,9 @@
      "at": 0.4,
      "scene": {
       "type": "clip",
-      "file": "footage/LXrWgFanmak_2.mp4",
+      "file": "footage/aEypF9izHbI_2.mp4",
       "from": 0.0,
-      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
+      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
      }
     }
    ]

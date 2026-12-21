@@ -7,13 +7,10 @@
    "tone": "hype",
    "show": "November 15, 2022. A man free on release applies for a U.S. passport in a false name, the plea agreement says.",
    "scene": {
-    "type": "hook",
-    "img": "img/h_pass.jpg",
-    "pos": "50% 0%",
-    "zoom": 1.0,
-    "tag": "PLEA AGREEMENT · D.N.H.",
-    "number": "NOV 15, 2022",
-    "label": "FALSE-NAME PASSPORT APPLICATION"
+    "type": "clip",
+    "file": "footage/JZdGiqGIEoc_2.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
    }
   },
   {
@@ -21,9 +18,9 @@
    "tone": "normal",
    "scene": {
     "type": "clip",
-    "file": "footage/VjwxRIfrjQo_1.mp4",
-    "from": 3.0,
-    "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+    "file": "footage/65KkFI6CZvA_1.mp4",
+    "from": 1.0,
+    "label": "Source: CTV Your Morning · video posted Dec 18, 2026"
    }
   },
   {
@@ -31,9 +28,9 @@
    "tone": "normal",
    "scene": {
     "type": "clip",
-    "file": "footage/eQzPEa9hKzo_1.mp4",
-    "from": 3.0,
-    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+    "file": "footage/bQIACCBcvcA_1.mp4",
+    "from": 1.0,
+    "label": "Source: KTVN 2 News Nevada · video posted Dec 19, 2026"
    }
   },
   {
