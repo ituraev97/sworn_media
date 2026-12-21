@@ -1,0 +1,58 @@
+{
+ "title": "\"This Was a Mistake on My Part\": The Judge and the Hacker #shorts",
+ "template": "quote-card (judge's docket entry)",
+ "lines": [
+  {
+   "say": "“This was a mistake on my part.” A federal judge wrote that on March twenty-fourth.",
+   "tone": "hype",
+   "show": "“This was a mistake on my part.” A federal judge wrote that on March 24.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_mistake.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOCKET ENTRY · MAR. 24, 2026",
+    "number": "A MISTAKE",
+    "label": "AS QUOTED BY FOX NEWS"
+   }
+  },
+  {
+   "say": "She had granted a convicted hacker's request to end his supervised release early, before prosecutors could respond, Fox News reported.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/iLl0m52CxVQ_1.mp4",
+    "from": 3.0,
+    "label": "Source: WMUR-TV · video posted Dec 16, 2026"
+   }
+  },
+  {
+   "say": "Fox reported prosecutors called it a procedural error. She reversed it the next day.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Vxgj5bg6gOw_1.mp4",
+    "from": 3.0,
+    "label": "Source: CBS Boston · video posted Dec 17, 2026"
+   }
+  },
+  {
+   "say": "Almost nine months later, a rented plane went missing from New Hampshire. Police say its pilot is believed to be him.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/JZdGiqGIEoc_1.mp4",
+    "from": 3.0,
+    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+   }
+  },
+  {
+   "say": "Full case on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

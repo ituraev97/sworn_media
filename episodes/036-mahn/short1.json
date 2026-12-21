@@ -1,0 +1,59 @@
+{
+ "title": "1 Year and a Day for a Hack. Then a Plane Went Missing. #shorts",
+ "template": "number reveal (sentence document, footage-led)",
+ "lines": [
+  {
+   "say": "One year and a day in prison. That was the sentence for a hack and a fake passport application. Andrew Mahn.",
+   "tone": "hype",
+   "show": "1 year and a day in prison. That was the sentence for a hack and a fake passport application. Andrew Mahn.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_sent.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "SENTENCED · WIRE FRAUD + PASSPORT FRAUD",
+    "number": "1 YEAR + 1 DAY",
+    "label": "U.S. v. MAHN · STIPULATED IN PLEA"
+   }
+  },
+  {
+   "say": "Then, on December thirteenth, a rented plane took off from Laconia, New Hampshire. Police believe the pilot was him.",
+   "tone": "normal",
+   "show": "Then, on December 13, a rented plane took off from Laconia, New Hampshire. Police believe the pilot was him.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/dFEX6D8tTYM_1.mp4",
+    "from": 3.0,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+   }
+  },
+  {
+   "say": "Four days later, the plane turned up empty at an airport near Montreal, Quebec police said.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/uKvl3jdSPEM_1.mp4",
+    "from": 4.0,
+    "label": "Source: Global News · video posted Dec 18, 2026"
+   }
+  },
+  {
+   "say": "WIRED reports he told it, on a video call, that he is in Moscow. Officials have not confirmed that.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/gEJiAF6Au6Y_1.mp4",
+    "from": 3.0,
+    "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+   }
+  },
+  {
+   "say": "Will he ever face a judge again?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

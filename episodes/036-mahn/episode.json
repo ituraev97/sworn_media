@@ -1,0 +1,1719 @@
+{
+ "label": "SWORN 036 · ANDREW MAHN, THE HACKER AND THE PLANE",
+ "lines": [
+  {
+   "say": "Sunday, December thirteenth, twenty twenty-six. A rented single-engine Piper takes off from Laconia Municipal Airport in New Hampshire, at about eight thirty-four in the morning.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Sunday, December thirteenth, 2026. A rented single-engine Piper takes off from Laconia Municipal Airport in New Hampshire, at about 8:34 in the morning.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/dFEX6D8tTYM_1.mp4",
+    "from": 0.0,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/DCTPlFvYzuc_1.mp4",
+      "from": 0.0,
+      "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Thirty-four minutes later, its last transponder signal puts it over Berlin, New Hampshire, at about eighteen hundred feet. Then the signal stops.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "34 minutes later, its last transponder signal puts it over Berlin, New Hampshire, at about 1,800 feet. Then the signal stops.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/exuX6ekhxF0_1.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 14, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Vxgj5bg6gOw_1.mp4",
+      "from": 0.0,
+      "label": "Source: CBS Boston · video posted Dec 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Four days later, the plane turns up at an airport near Montreal, Quebec provincial police say. There is no one in it, and no one near it.",
+   "tone": "hype",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/uKvl3jdSPEM_1.mp4",
+    "from": 0.0,
+    "label": "Source: Global News · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/eQzPEa9hKzo_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The man believed to have been at the controls is thirty-one-year-old Andrew Mahn. A convicted federal felon, still on supervised release.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The man believed to have been at the controls is 31-year-old Andrew Mahn. A convicted federal felon, still on supervised release.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/qgrGkOt0404_1.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/JZdGiqGIEoc_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And now WIRED reports that Mahn, on a video call, says he is in Moscow. Officials have not confirmed that.",
+   "tone": "hype",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/gEJiAF6Au6Y_1.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/BHHu2KR3v3c_1.mp4",
+      "from": 0.0,
+      "label": "Source: CBS Boston · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "This is the case file. A hack. A fake passport. A sentence. A judge's mistake. And a plane. From court records, the Justice Department, and the reporting. Everything about where he is now is unconfirmed.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "title",
+    "kicker": "SWORN · CASE 036 · CONVICTED, THEN MISSING",
+    "title": "The Hacker and the Plane",
+    "sub": "United States v. Mahn · District of New Hampshire"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/UJsH86gvbxM_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/xHvlZFG37Uw_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter one. The Flight.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter I. The Flight",
+   "scene": {
+    "type": "clip",
+    "file": "footage/iLl0m52CxVQ_1.mp4",
+    "from": 0.0,
+    "label": "CHAPTER I · THE FLIGHT · WMUR-TV · video posted Dec 16, 2026"
+   }
+  },
+  {
+   "say": "The plane was owned by Emerson Aviation, a Gilford, New Hampshire company that rented it. AVweb lists it as a nineteen seventy-three Piper PA-28, tail number November four zero eight one two. Mahn, according to the FAA database, had held a private pilot license since twenty nineteen.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The plane was owned by Emerson Aviation, a Gilford, New Hampshire company that rented it. AVweb lists it as a 1973 Piper PA-28, tail number N40812. Mahn, according to the FAA database, had held a private pilot license since 2019.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/tFRlpV5QTpo_1.mp4",
+    "from": 0.0,
+    "label": "Source: NEWS CENTER Maine · video posted Dec 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/xUxu49XnF6Q_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/aEypF9izHbI_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/jwLoHMueNGI_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The flight was supposed to end at Berlin Regional Airport, about seventy miles north. It never did. Police were alerted Monday when Mahn failed to return the plane, Newsweek reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The flight was supposed to end at Berlin Regional Airport, about 70 miles north. It never did. Police were alerted Monday when Mahn failed to return the plane, Newsweek reported.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/uOxKEznkj2o_1.mp4",
+    "from": 0.0,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/MhRbsyLye4c_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/pqG9UfTjsik_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMTW-TV · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On Monday, the FAA first listed the plane as crashed. Then it said that was an error. The aircraft, it said, had not been located.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/FF003b5AHPM_1.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/njk2LH55rB4_1.mp4",
+      "from": 0.0,
+      "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Searchers went out anyway. New Hampshire State Police, Fish and Game, the Army National Guard, the Civil Air Patrol, and drone teams, local outlets reported, combing the woods of northern New Hampshire.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/0eMfC6pI4yI_1.mp4",
+    "from": 0.0,
+    "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/s9IxjUltfsw_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMTW-TV · video posted Dec 15, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/dCYZ2y43PYY_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Then, Tuesday night, investigators learned new information, NHPR reported.",
+   "tone": "hype",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/bQIACCBcvcA_1.mp4",
+    "from": 0.0,
+    "label": "Source: KTVN 2 News Nevada · video posted Dec 19, 2026"
+   }
+  },
+  {
+   "say": "On Wednesday, state police said, quote, an investigation has determined that the pilot believed to be at the controls is no longer in the United States.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/kNNLpjQyNVA_1.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ZsiN2cyub74_1.mp4",
+      "from": 0.0,
+      "label": "Source: CTV News · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "U.S. Attorney Erin Creegan said federal authorities were investigating Mahn's, quote, involvement with an aircraft, that left Laconia. The Justice Department added that the whereabouts of the aircraft were, quote, currently unknown.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/ykMtxbgen14_1.mp4",
+    "from": 0.0,
+    "label": "Source: CTV News · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/GuxkMphUWn0_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wUD1SeatlCo_1.mp4",
+      "from": 0.0,
+      "label": "Source: CTV News · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Thursday, December seventeenth, a little before one in the afternoon. The Piper turns up at San Yah-sant airport, about thirty miles from Montreal, Quebec provincial police said. No one is on or near it.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Thursday, December seventeenth, a little before one in the afternoon. The Piper turns up at Saint-Hyacinthe airport, about 30 miles from Montreal, Quebec provincial police said. No one is on or near it.",
+   "scene": {
+    "type": "timeline",
+    "kicker": "THE PLANE · DEC 13–17, 2026",
+    "events": [
+     {
+      "date": "SUN DEC 13",
+      "text": "Takes off from Laconia, N.H."
+     },
+     {
+      "date": "TUE DEC 15",
+      "text": "Search; FAA 'crashed' notice withdrawn"
+     },
+     {
+      "date": "THU DEC 17",
+      "text": "Found empty in Saint-Hyacinthe, Quebec"
+     }
+    ],
+    "at": 2,
+    "src": "NHPR, Newsweek, CTV News, Boston.com · Dec. 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.45,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Uc4eAdJsGbw_1.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.633,
+     "scene": {
+      "type": "clip",
+      "file": "footage/XuPTrfMOYIg_1.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.817,
+     "scene": {
+      "type": "clip",
+      "file": "footage/65KkFI6CZvA_1.mp4",
+      "from": 0.0,
+      "label": "Source: CTV Your Morning · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Quebec police said, quote, all indications suggest that the presumed pilot may have left Canada. The Royal Canadian Mounted Police said they believed the person being sought may have left as well.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/xQhEayxxQts_1.mp4",
+    "from": 0.0,
+    "label": "Source: CTV News · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/pAeR7ydFNzU_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMTW-TV · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Yy5P6Te4iwE_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The company that rented the Piper to Mahn told Global News, quote, we certainly rented it to him with the understanding that it would be returned.",
+   "tone": "hype",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/Yyj1EXXP2yY_1.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/DpcFhIeMrhw_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC News · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "How did he get from a Quebec airfield to anywhere else? Authorities have not said. Court documents suggest he may have used fraudulent identification, Global News reported, but it said there is no confirmation of that.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/1v85yp8b2ds_1.mp4",
+    "from": 0.0,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/0qkXpcs2YM4_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/4QTYfM4Co4Q_1.mp4",
+      "from": 0.0,
+      "label": "Source: Boston 25 News · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter two. The Hack.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter II. The Hack",
+   "scene": {
+    "type": "clip",
+    "file": "footage/liX9dxeFJW4_1.mp4",
+    "from": 0.0,
+    "label": "CHAPTER II · THE HACK · ABC 7 Chicago · video posted Dec 17, 2026"
+   }
+  },
+  {
+   "say": "To understand how a man like this ends up on a flight like that, go back to twenty twenty. Andrew Mahn had once worked as a radio technician for a communications company in Chicago. Court papers call it Company A. News reports name it as Motorola Solutions.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "To understand how a man like this ends up on a flight like that, go back to 2020. Andrew Mahn had once worked as a radio technician for a communications company in Chicago. Court papers call it Company A. News reports name it as Motorola Solutions.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ZlA0bLu0xh0_1.mp4",
+    "from": 0.0,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/VjwxRIfrjQo_1.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/BubEXY8VaXo_1.mp4",
+      "from": 0.0,
+      "label": "Source: CBS Chicago · video posted Dec 17, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/R3387V0WrXI_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "He later worked for the Massachusetts Port Authority, called Massport. While he worked there, the plea agreement says, he went after his former employer.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/u8WhAizmAzw_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC 7 Chicago · video posted Dec 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/6HwGInNr3tQ_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In August and September twenty twenty, he sent spear-phishing emails to company employees. Each carried a link to a fake login page that looked like the company's payroll page. Several employees typed in their passwords.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In August and September 2020, he sent spear-phishing emails to company employees. Each carried a link to a fake login page that looked like the company's payroll page. Several employees typed in their passwords.",
+   "scene": {
+    "type": "doc",
+    "img": "img/plea_hack.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0467,
+     1.0,
+     0.9066
+    ],
+    "kicker": "PLEA AGREEMENT · U.S. v. MAHN, D.N.H.",
+    "title": "THE OFFENSE CONDUCT · STIPULATED FACTS",
+    "src": "U.S. Attorney's Office, D.N.H., plea agreement, Nov. 2023"
+   },
+   "cuts": [
+    {
+     "at": 0.65,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EKQQ2uWdUC0_1.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The F-B-I's affidavit quotes one of the emails. Quote, there is a task awaiting your approval in A-D-P Payroll, e-Time. Subject line, approvals pending. The affidavit says the emails went to thirty-one employees, in four waves.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The FBI's affidavit quotes one of the emails. Quote, There is a task awaiting your approval in ADP Payroll (eTime). Subject line, Approvals Pending. The affidavit says the emails went to 31 employees, in four waves.",
+   "scene": {
+    "type": "doc",
+    "img": "img/cmp_email.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.085,
+     1.0,
+     0.83
+    ],
+    "kicker": "FBI AFFIDAVIT · U.S. v. MAHN, N.D. ILL.",
+    "title": "A SPEAR-PHISHING EMAIL · AUG. 7, 2020",
+    "src": "FBI affidavit, N.D. Ill. complaint, Mar. 17, 2021"
+   },
+   "cuts": [
+    {
+     "at": 0.65,
+     "scene": {
+      "type": "clip",
+      "file": "footage/cRTL3w3K8Mg_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMTW-TV · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "But passwords were not enough. The company used multi-factor authentication, a second code sent to a phone. So, the plea agreement says, Mahn sent text messages over several weeks, telling one employee he had to, quote, confirm, his phone was linked to his account.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/x1kdjGLonJM_1.mp4",
+    "from": 0.0,
+    "label": "Source: NewsNation · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/MKXVEDVYcKw_1.mp4",
+      "from": 0.0,
+      "label": "Source: NEWS CENTER Maine · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/yVcZIKFWwjo_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/TS0w9rZLSZE_1.mp4",
+      "from": 0.0,
+      "label": "Source: Boston 25 News · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On September twenty-eighth, twenty twenty, that employee texted back his code. Mahn then changed the employee's settings so future codes would go to Mahn's own phones.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "On September 28, 2020, that employee texted back his code. Mahn then changed the employee's settings so future codes would go to Mahn's own phones.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/sRyGFRu9sw0_1.mp4",
+    "from": 0.0,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/adatCZOxghI_1.mp4",
+      "from": 0.0,
+      "label": "Source: WCAX Channel 3 News · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Inside, the plea agreement says, he reached servers holding software code capable of unlocking features on an unlimited number of the company's radios. Features that normally cost up to one hundred seventy-five dollars per radio.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Inside, the plea agreement says, he reached servers holding software code capable of unlocking features on an unlimited number of the company's radios. Features that normally cost up to $175 per radio.",
+   "scene": {
+    "type": "doc",
+    "img": "img/plea_feat.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.137,
+     1.0,
+     0.726
+    ],
+    "kicker": "PLEA AGREEMENT · U.S. v. MAHN, D.N.H.",
+    "title": "THE VALUE OF THE FEATURES",
+    "src": "U.S. Attorney's Office, D.N.H., plea agreement, Nov. 2023"
+   },
+   "cuts": [
+    {
+     "at": 0.65,
+     "scene": {
+      "type": "clip",
+      "file": "footage/GZgBl2wb0ms_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutors later said the investigation cost the company about two hundred thousand dollars, the Boston Globe reported. The Globe also reported that records show Mahn maintains the hack was only an, quote, intellectual exercise.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Prosecutors later said the investigation cost the company about $200,000, the Boston Globe reported. The Globe also reported that records show Mahn maintains the hack was only an, quote, intellectual exercise.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/u3eFM1645J4_1.mp4",
+    "from": 0.0,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/LXrWgFanmak_1.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/liX9dxeFJW4_1.mp4",
+      "from": 4.1,
+      "label": "Source: ABC 7 Chicago · video posted Dec 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "What does the plea agreement list as evidence? The fake login page was paid for in bitcoin. His personal email opened the crypto wallet that paid. And his Massport work account visited the company's website from the same internet address, at least thirteen times, from the same internet address that sent the phishing texts.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "What does the plea agreement list as evidence? The fake login page was paid for in bitcoin. His personal email opened the crypto wallet that paid. And his Massport work account visited the company's website from the same internet address, at least 13 times, from the same internet address that sent the phishing texts.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ZlA0bLu0xh0_1.mp4",
+    "from": 4.91,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/VjwxRIfrjQo_1.mp4",
+      "from": 4.91,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/BubEXY8VaXo_1.mp4",
+      "from": 4.91,
+      "label": "Source: CBS Chicago · video posted Dec 17, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/R3387V0WrXI_1.mp4",
+      "from": 4.91,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "A sealed criminal complaint, sworn by an F-B-I agent, was filed in Chicago on March seventeenth, twenty twenty-one. Eleven days later, on March twenty-eighth, agents searched his home and phone. They recovered several of the company's radios, including the one whose serial number matched the radio that had been unlocked.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "A sealed criminal complaint, sworn by an FBI agent, was filed in Chicago on March 17, 2021. Eleven days later, on March 28, agents searched his home and phone. They recovered several of the company's radios, including the one whose serial number matched the radio that had been unlocked.",
+   "scene": {
+    "type": "doc",
+    "img": "img/cmp_sum.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0504,
+     1.0,
+     0.8992
+    ],
+    "kicker": "FBI AFFIDAVIT · U.S. v. MAHN, N.D. ILL.",
+    "title": "THE COMPLAINT · MAR. 17, 2021 · ALLEGATIONS",
+    "src": "FBI affidavit, N.D. Ill. complaint, Mar. 17, 2021"
+   },
+   "cuts": [
+    {
+     "at": 0.65,
+     "scene": {
+      "type": "clip",
+      "file": "footage/exuX6ekhxF0_1.mp4",
+      "from": 3.34,
+      "label": "Source: WMUR-TV · video posted Dec 14, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "A grand jury in the Northern District of Illinois indicted him that October. Mahn was released on conditions while the case went forward.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/Vxgj5bg6gOw_1.mp4",
+    "from": 5.41,
+    "label": "Source: CBS Boston · video posted Dec 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/iLl0m52CxVQ_1.mp4",
+      "from": 4.1,
+      "label": "Source: WMUR-TV · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter three. The Passport.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter III. The Passport",
+   "scene": {
+    "type": "clip",
+    "file": "footage/tFRlpV5QTpo_1.mp4",
+    "from": 5.71,
+    "label": "CHAPTER III · THE PASSPORT · NEWS CENTER Maine · video posted Dec 17, 2026"
+   }
+  },
+  {
+   "say": "While he was out on those conditions, the plea agreement says, on November fifteenth, twenty twenty-two, he went to the Kimball Library in Atkinson, New Hampshire, and applied for a United States passport. In a false name.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "While he was out on those conditions, the plea agreement says, on November 15, 2022, he went to the Kimball Library in Atkinson, New Hampshire, and applied for a United States passport. In a false name.",
+   "scene": {
+    "type": "doc",
+    "img": "img/plea_pass.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0795,
+     1.0,
+     0.841
+    ],
+    "kicker": "PLEA AGREEMENT · U.S. v. MAHN, D.N.H.",
+    "title": "THE PASSPORT APPLICATION · NOV. 15, 2022",
+    "src": "U.S. Attorney's Office, D.N.H., plea agreement, Nov. 2023"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/xUxu49XnF6Q_1.mp4",
+      "from": 4.4,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "He gave a false date of birth. He used his own photograph. He supported the application with a student I-D card from a fictional school, and a New Hampshire I-D card, and a falsely generated New Hampshire birth certificate.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "He gave a false date of birth. He used his own photograph. He supported the application with a student ID card from a fictional school, and a New Hampshire ID card, and a falsely generated New Hampshire birth certificate.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/aEypF9izHbI_1.mp4",
+    "from": 5.1,
+    "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/jwLoHMueNGI_1.mp4",
+      "from": 5.1,
+      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/uOxKEznkj2o_1.mp4",
+      "from": 5.02,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Fingerprint analysis found three of his fingerprints on the birth certificate. A fourth was on a form claiming he had never been issued a Social Security number.",
+   "tone": "hype",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/MhRbsyLye4c_1.mp4",
+    "from": 4.91,
+    "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/pqG9UfTjsik_1.mp4",
+      "from": 4.91,
+      "label": "Source: WMTW-TV · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Then, on December fifteenth, twenty twenty-two, he wrote to the office of U.S. Senator Maggie Hassan, asking for help speeding up the passport. Quote, I have just found out I need to book international travel shortly for family reasons in the coming weeks to Germany.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Then, on December 15, 2022, he wrote to the office of U.S. Senator Maggie Hassan, asking for help speeding up the passport. Quote, I have just found out I need to book international travel shortly for family reasons in the coming weeks to Germany.",
+   "scene": {
+    "type": "doc",
+    "img": "img/plea_letter.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.1193,
+     1.0,
+     0.7614
+    ],
+    "kicker": "PLEA AGREEMENT · U.S. v. MAHN, D.N.H.",
+    "title": "THE LETTER TO A SENATOR'S OFFICE · DEC. 15, 2022",
+    "src": "U.S. Attorney's Office, D.N.H., plea agreement, Nov. 2023"
+   },
+   "cuts": [
+    {
+     "at": 0.65,
+     "scene": {
+      "type": "clip",
+      "file": "footage/0eMfC6pI4yI_1.mp4",
+      "from": 4.02,
+      "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "He was indicted in New Hampshire on February fifteenth, twenty twenty-three, for a false statement in a passport application, false statements, and aggravated identity theft. He was arrested on May second. The Justice Department said these were allegations at the time.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "He was indicted in New Hampshire on February 15, 2023, for a false statement in a passport application, false statements, and aggravated identity theft. He was arrested on May 2. The Justice Department said these were allegations at the time.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_arrest.jpg",
+    "pan": [
+     0.249,
+     0.309
+    ],
+    "hl": [
+     0.0,
+     0.2867,
+     1.0,
+     0.3638
+    ],
+    "kicker": "U.S. ATTORNEY · MAY 3, 2023",
+    "title": "INDICTED FOR PASSPORT FRAUD · ALLEGATIONS",
+    "src": "U.S. Attorney's Office, D.N.H., release, May 3, 2023"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/s9IxjUltfsw_1.mp4",
+      "from": 3.77,
+      "label": "Source: WMTW-TV · video posted Dec 15, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter four. The Plea and the Sentence.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter IV. The Plea and the Sentence",
+   "scene": {
+    "type": "clip",
+    "file": "footage/dCYZ2y43PYY_1.mp4",
+    "from": 5.28,
+    "label": "CHAPTER IV · THE PLEA AND THE SENTENCE · WMUR-TV · video posted Dec 15, 2026"
+   }
+  },
+  {
+   "say": "In November twenty twenty-three, Mahn pleaded guilty to two counts. Wire fraud, for the hack. And making a false statement in a passport application. Judge Landya McCafferty was assigned the case.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In November 2023, Mahn pleaded guilty to two counts. Wire fraud, for the hack. And making a false statement in a passport application. Judge Landya McCafferty was assigned the case.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_plea.jpg",
+    "pan": [
+     0.229,
+     0.289
+    ],
+    "hl": [
+     0.0,
+     0.261,
+     1.0,
+     0.376
+    ],
+    "kicker": "U.S. ATTORNEY · NOV. 28, 2023",
+    "title": "PLEADS GUILTY · PASSPORT FRAUD AND WIRE FRAUD",
+    "src": "U.S. Attorney's Office, D.N.H., release, Nov. 28, 2023"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/dFEX6D8tTYM_2.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Wire fraud carries up to twenty years. Passport fraud, up to ten. The government agreed to dismiss the earlier indictments, in New Hampshire and in Chicago, after sentencing.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Wire fraud carries up to 20 years. Passport fraud, up to 10. The government agreed to dismiss the earlier indictments, in New Hampshire and in Chicago, after sentencing.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/DCTPlFvYzuc_2.mp4",
+    "from": 0.0,
+    "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/njk2LH55rB4_2.mp4",
+      "from": 0.0,
+      "label": "Source: WCAX Channel 3 News · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The deal stipulated a sentence. A total of twelve months and one day.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The deal stipulated a sentence. A total of 12 months and one day.",
+   "scene": {
+    "type": "doc",
+    "img": "img/plea_sent.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0942,
+     1.0,
+     0.8116
+    ],
+    "kicker": "PLEA AGREEMENT · U.S. v. MAHN, D.N.H.",
+    "title": "SECTION 6 · THE STIPULATED SENTENCE",
+    "src": "U.S. Attorney's Office, D.N.H., plea agreement, Nov. 2023"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/qgrGkOt0404_1.mp4",
+      "from": 5.22,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Before sentencing, Fox News reported, prosecutors wrote in a memo, quote, the fact that he was brazen enough to commit passport fraud while on bail showed contempt for the Court.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/JZdGiqGIEoc_1.mp4",
+    "from": 5.22,
+    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/UJsH86gvbxM_1.mp4",
+      "from": 4.19,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/xHvlZFG37Uw_1.mp4",
+      "from": 4.19,
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The sentence: twelve months and a day in prison. Three years of supervised release. Thirty-one thousand, one hundred dollars in restitution.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The sentence: 12 months and a day in prison. Three years of supervised release. $31,100 in restitution.",
+   "scene": {
+    "type": "verdict",
+    "kicker": "UNITED STATES v. MAHN · D.N.H.",
+    "stamp": "SENTENCED · WIRE FRAUD + PASSPORT FRAUD",
+    "big": "12 months + 1 day",
+    "sub": "3 years supervised release · $31,100 restitution",
+    "neutral": true
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/bQIACCBcvcA_1.mp4",
+      "from": 4.63,
+      "label": "Source: KTVN 2 News Nevada · video posted Dec 19, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ykMtxbgen14_1.mp4",
+      "from": 5.28,
+      "label": "Source: CTV News · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "He was released in March twenty twenty-four. Fox News reported he paid off the restitution about five months later.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "He was released in March 2024. Fox News reported he paid off the restitution about five months later.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/GuxkMphUWn0_1.mp4",
+    "from": 5.28,
+    "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/wUD1SeatlCo_1.mp4",
+      "from": 5.28,
+      "label": "Source: CTV News · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "A July twenty twenty-four amended judgment added a condition. He needed court or probation permission before leaving his authorized district.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "A July 2024 amended judgment added a condition. He needed court or probation permission before leaving his authorized district.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Uc4eAdJsGbw_1.mp4",
+    "from": 3.6,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/XuPTrfMOYIg_1.mp4",
+      "from": 3.6,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter five. The Mistake.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter V. The Mistake",
+   "scene": {
+    "type": "clip",
+    "file": "footage/65KkFI6CZvA_1.mp4",
+    "from": 3.6,
+    "label": "CHAPTER V · THE MISTAKE · CTV Your Morning · video posted Dec 18, 2026"
+   }
+  },
+  {
+   "say": "Fast forward to March twenty twenty-six. Mahn was in the third year of his three years of supervision. On March eighteenth, his lawyer, Eric Wolpin, asked the court to end it early.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Fast forward to March 2026. Mahn was in the third year of his three years of supervision. On March 18, his lawyer, Eric Wolpin, asked the court to end it early.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/xQhEayxxQts_1.mp4",
+    "from": 5.28,
+    "label": "Source: CTV News · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/pAeR7ydFNzU_1.mp4",
+      "from": 5.28,
+      "label": "Source: WMTW-TV · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Yy5P6Te4iwE_1.mp4",
+      "from": 5.28,
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The filing, Fox News reported, described him as a low risk to reoffend. Prosecutors and the probation office objected. Wolpin wrote that Mahn, quote, turns down work that requires frequent, and sometimes short-notice, travel over state lines.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/uKvl3jdSPEM_2.mp4",
+    "from": 0.0,
+    "label": "Source: Global News · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/eQzPEa9hKzo_2.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/kNNLpjQyNVA_2.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 15, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Then came March twenty-third. Judge McCafferty granted the request. The government's fourteen days to respond had not run out.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Then came March 23. Judge McCafferty granted the request. The government's 14 days to respond had not run out.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ZsiN2cyub74_2.mp4",
+    "from": 0.0,
+    "label": "Source: CTV News · video posted Dec 19, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Yyj1EXXP2yY_2.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutor Alexander Chen filed an emergency motion to reconsider, calling it a, quote, procedural error, Fox News reported. The next day, the judge vacated her order. Her docket entry, as Fox reported it, said, quote, this was a mistake on my part.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/gEJiAF6Au6Y_1.mp4",
+    "from": 4.71,
+    "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/BHHu2KR3v3c_1.mp4",
+      "from": 4.71,
+      "label": "Source: CBS Boston · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/x1kdjGLonJM_1.mp4",
+      "from": 4.71,
+      "label": "Source: NewsNation · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On March thirty-first, after a forty-one-minute hearing, Fox reported, she denied the request. His restrictions stayed in place. The Boston Globe reported prosecutors had cited his, quote, willingness to violate court-imposed conditions.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On March 31, after a 41-minute hearing, Fox reported, she denied the request. His restrictions stayed in place. The Boston Globe reported prosecutors had cited his, quote, willingness to violate court-imposed conditions.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/MKXVEDVYcKw_1.mp4",
+    "from": 5.41,
+    "label": "Source: NEWS CENTER Maine · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/yVcZIKFWwjo_1.mp4",
+      "from": 5.41,
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/TS0w9rZLSZE_1.mp4",
+      "from": 5.41,
+      "label": "Source: Boston 25 News · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On December first, according to WIRED, Mahn was summoned to appear before a federal grand jury, in a new investigation into computer fraud and aggravated identity theft. WCVB traced that claim to Dougan, and said it could not be independently verified. Such proceedings are normally secret.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On December 1, according to WIRED, Mahn was summoned to appear before a federal grand jury, in a new investigation into computer fraud and aggravated identity theft. WCVB traced that claim to Dougan, and said it could not be independently verified. Such proceedings are normally secret.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/u3eFM1645J4_1.mp4",
+    "from": 5.54,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/LXrWgFanmak_1.mp4",
+      "from": 5.54,
+      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/DpcFhIeMrhw_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC News · video posted Dec 19, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/1v85yp8b2ds_2.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter six. Moscow?.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter VI. Moscow?",
+   "scene": {
+    "type": "clip",
+    "file": "footage/0qkXpcs2YM4_2.mp4",
+    "from": 0.0,
+    "label": "CHAPTER VI · MOSCOW? · WMUR-TV · video posted Dec 18, 2026"
+   }
+  },
+  {
+   "say": "On Thursday, December seventeenth, WIRED published a report. In a video call, Mahn told its reporter he was in Moscow. He apologized for taking the plane and offered to pay for it. Quote, send me a bill.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "On Thursday, December 17, WIRED published a report. In a video call, Mahn told its reporter he was in Moscow. He apologized for taking the plane and offered to pay for it. Quote, Send me a bill.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/4QTYfM4Co4Q_2.mp4",
+    "from": 0.0,
+    "label": "Source: Boston 25 News · video posted Dec 19, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/6HwGInNr3tQ_2.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EKQQ2uWdUC0_2.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The Russia report traced back to another man, WMUR reported. John Mark Dougan, a former Florida sheriff's deputy who fled to Moscow in twenty sixteen while facing criminal charges, as WIRED and Newsweek reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The Russia report traced back to another man, WMUR reported. John Mark Dougan, a former Florida sheriff's deputy who fled to Moscow in 2016 while facing criminal charges, as WIRED and Newsweek reported.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/cRTL3w3K8Mg_2.mp4",
+    "from": 0.0,
+    "label": "Source: WMTW-TV · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/sRyGFRu9sw0_2.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/adatCZOxghI_2.mp4",
+      "from": 0.0,
+      "label": "Source: WCAX Channel 3 News · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Newsweek reported the European Union sanctioned Dougan in December twenty twenty-five over Russian disinformation operations. Dougan told WIRED that Mahn's, quote, intention was only to flee from prosecution.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Newsweek reported the European Union sanctioned Dougan in December 2025 over Russian disinformation operations. Dougan told WIRED that Mahn's, quote, intention was only to flee from prosecution.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/GZgBl2wb0ms_2.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 20, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/gEJiAF6Au6Y_2.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Dougan gave Global News a photo that purportedly shows the two of them together in Russia. Global News said it had not verified it. U.S. officials have not said where Mahn is.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/BHHu2KR3v3c_2.mp4",
+    "from": 0.0,
+    "label": "Source: CBS Boston · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/DpcFhIeMrhw_2.mp4",
+      "from": 5.61,
+      "label": "Source: ABC News · video posted Dec 19, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/1v85yp8b2ds_2.mp4",
+      "from": 5.61,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "One more detail, not shown to be connected. Newsweek reported that on November tenth, twenty twenty-six, a company named Test Pilot L-L-C N-U-F was registered in Norway, with Mahn as the contact person. Its stated activity: software for aviation education. The Norwegian register said a registration does not by itself show business operations.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "One more detail, not shown to be connected. Newsweek reported that on November 10, 2026, a company named Test Pilot LLC NUF was registered in Norway, with Mahn as the contact person. Its stated activity: software for aviation education. The Norwegian register said a registration does not by itself show business operations.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/0qkXpcs2YM4_2.mp4",
+    "from": 4.1,
+    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/cRTL3w3K8Mg_2.mp4",
+      "from": 5.0,
+      "label": "Source: WMTW-TV · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/x1kdjGLonJM_2.mp4",
+      "from": 0.0,
+      "label": "Source: NewsNation · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/MKXVEDVYcKw_2.mp4",
+      "from": 0.0,
+      "label": "Source: NEWS CENTER Maine · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "As of December twenty-first, no new criminal charge over the plane has been reported. The U.S. Attorney's Office in New Hampshire told WCVB it could not comment on the case.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/yVcZIKFWwjo_2.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 19, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/TS0w9rZLSZE_2.mp4",
+      "from": 0.0,
+      "label": "Source: Boston 25 News · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/sRyGFRu9sw0_2.mp4",
+      "from": 5.54,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And on paper, Mahn is still under federal supervision, which would ordinarily run into March twenty twenty-seven, AVweb reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "And on paper, Mahn is still under federal supervision, which would ordinarily run into March 2027, AVweb reported.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/adatCZOxghI_2.mp4",
+    "from": 5.54,
+    "label": "Source: WCAX Channel 3 News · video posted Dec 19, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/u3eFM1645J4_2.mp4",
+      "from": 0.0,
+      "label": "Source: WCVB Channel 5 Boston · video posted Dec 20, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So the numbers. Thirty-four minutes of flight data. Four days to find the plane. Twelve months and a day for the hack. Thirty-one thousand, one hundred dollars in restitution.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "So the numbers. 34 minutes of flight data. 4 days to find the plane. 12 months and a day for the hack. $31,100 in restitution.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/qgrGkOt0404_2.mp4",
+    "from": 0.0,
+    "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/JZdGiqGIEoc_2.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/UJsH86gvbxM_2.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 17, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "A man convicted of hacking and passport fraud, still under supervision, is believed to have flown a rented plane out of New Hampshire. What happens next is not in the record yet. Do you think he will ever stand in front of a judge again? Tell us in the comments.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "end"
+   },
+   "cuts": [
+    {
+     "at": 0.4,
+     "scene": {
+      "type": "clip",
+      "file": "footage/LXrWgFanmak_2.mp4",
+      "from": 0.0,
+      "label": "Source: WMUR-TV · video posted Dec 20, 2026"
+     }
+    }
+   ]
+  }
+ ]
+}

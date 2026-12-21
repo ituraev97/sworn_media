@@ -1,0 +1,5 @@
+[
+ {"out":"thumb_A.jpg","layout":"evidence","plate":"plates/plate_A.png","doc":"img/plea_sent.jpg","doc_top":0,"highlights":[[100,355,1450,100]],"tag":"CONVICTED · WIRE FRAUD","stamp":"1 YEAR + 1 DAY","line1":"HACKER'S PLANE","line2":"VANISHED"},
+ {"out":"thumb_B.jpg","layout":"evidence","plate":"plates/plate_B.png","doc":"img/plea_pass.jpg","doc_top":0,"highlights":[[100,180,1450,80]],"tag":"PLEA AGREEMENT","stamp":"NOV 15, 2022","line1":"WHERE IS HE?","line2":"PLANE FOUND EMPTY"},
+ {"out":"thumb_C.jpg","layout":"evidence","plate":"plates/plate_C.png","doc":"img/plea_feat.jpg","doc_top":0,"highlights":[[100,270,1450,70]],"tag":"UNCONFIRMED CLAIM","stamp":"$175 PER RADIO","line1":"SAYS HE'S IN","line2":"MOSCOW"}
+]

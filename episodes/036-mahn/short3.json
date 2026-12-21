@@ -1,0 +1,58 @@
+{
+ "title": "2022: A Fake-Name Passport. 2026: A Plane Found Empty. #shorts",
+ "template": "document-led trailer (plea agreement)",
+ "lines": [
+  {
+   "say": "November fifteenth, twenty twenty-two. A man free on release applies for a U.S. passport in a false name, the plea agreement says.",
+   "tone": "hype",
+   "show": "November 15, 2022. A man free on release applies for a U.S. passport in a false name, the plea agreement says.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_pass.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "PLEA AGREEMENT · D.N.H.",
+    "number": "NOV 15, 2022",
+    "label": "FALSE-NAME PASSPORT APPLICATION"
+   }
+  },
+  {
+   "say": "A month later, he wrote a senator's office that he needed to book international travel to Germany for family reasons.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/VjwxRIfrjQo_1.mp4",
+    "from": 3.0,
+    "label": "Source: WCVB Channel 5 Boston · video posted Dec 17, 2026"
+   }
+  },
+  {
+   "say": "Years later, a rented plane from Laconia, New Hampshire, turns up empty in Quebec.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/eQzPEa9hKzo_1.mp4",
+    "from": 3.0,
+    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+   }
+  },
+  {
+   "say": "The man, Andrew Mahn, told WIRED he is in Moscow. Officials have not confirmed it.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/0qkXpcs2YM4_1.mp4",
+    "from": 3.0,
+    "label": "Source: WMUR-TV · video posted Dec 18, 2026"
+   }
+  },
+  {
+   "say": "Full case on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

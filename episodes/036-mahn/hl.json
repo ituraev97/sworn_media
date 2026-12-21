@@ -1,0 +1,72 @@
+{
+ "plea_hack": [
+  "plea_hack",
+  0.0467,
+  0.9533
+ ],
+ "plea_feat": [
+  "plea_feat",
+  0.137,
+  0.863
+ ],
+ "plea_pass": [
+  "plea_pass",
+  0.0795,
+  0.9205
+ ],
+ "plea_letter": [
+  "plea_letter",
+  0.1193,
+  0.8807
+ ],
+ "plea_sent": [
+  "plea_sent",
+  0.0942,
+  0.9058
+ ],
+ "cmp_sum": [
+  "cmp_sum",
+  0.0504,
+  0.9496
+ ],
+ "cmp_email": [
+  "cmp_email",
+  0.085,
+  0.915
+ ],
+ "ind_c1": [
+  "ind_c1",
+  0.0664,
+  0.9336
+ ],
+ "pl_h": [
+  "doj_plea",
+  0.0622,
+  0.2307
+ ],
+ "pl_b": [
+  "doj_plea",
+  0.261,
+  0.637
+ ],
+ "pl_c": [
+  "doj_plea",
+  0.6674,
+  0.9089
+ ],
+ "ar_h": [
+  "doj_arrest",
+  0.0683,
+  0.2534
+ ],
+ "ar_b": [
+  "doj_arrest",
+  0.2867,
+  0.6505
+ ],
+ "ar_c": [
+  "doj_arrest",
+  0.6839,
+  0.8999
+ ]
+}
