@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-20)
+# FIX FIRST — automatic health check of this channel (2026-12-21)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
 
@@ -276,18 +276,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 659,814 | 28 min | WARRANT DAY (6,660 subs, 1 mo) | FBI Raid and Busts Baltimore's Elite Gun Squad — The Cops Were the Robbers | Crime News | qT2NpfFap10
-- 614,797 | 13 min | Latens (1,100 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
-- 393,901 | 17 min | Paper Trail Bureau (314 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
-- 387,603 | 28 min | Maroon Originals (21,000 subs, 2 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
-- 305,458 | 68 min | The Real Files (38,300 subs, 14 mo) | 1 Hour of Benefit Cheats Living the Life Of Luxury on the Taxpayer | Saints and Scroungers | MAHCg1fw2yg
-- 293,037 | 30 min | Alpha Bodycam (5,610 subs, 8 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
-- 271,982 | 23 min | Bodycam Rico (15,100 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
-- 258,846 | 23 min | InfoDoc (1,340 subs, 1 mo) | Natwarlal: The Man Who Sold the Taj Mahal Three Times | India's Biggest Thug | CtN0l4SYFKU
-- 240,193 | 8 min | Scam Interceptors (2,340 subs, 13 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
-- 234,105 | 68 min | Twistbound Stories (7,600 subs, 7 mo) | 【GL】Same Bride, Three Names… The Two Women She Robbed Fell in Love | Lesbian Romance Full Movie | LifNpm4O73k
-- 219,519 | 38 min | Alpha Bodycam (5,610 subs, 8 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
-- 213,263 | 46 min | Alpha Bodycam (5,610 subs, 8 mo) | She Hit 3 Banks With Stolen Checks — Friends Fled & Left a Surprise in Her Purse | WqMT8CYl5xc
-- 209,932 | 33 min | Alpha Bodycam (5,610 subs, 8 mo) | Couple Uses Fake IDs at 2 Banks — Then She Ruins Everything by Talking | Z6CdBYUgGbk
-- 195,900 | 26 min | FEDERAL CASE FILES (3,740 subs, 0 mo) | FBI Arrests 7 Baltimore Cops in One Morning in Shocking Corruption Scandal! —  “WE ALL GOT PAID” | CD-y04IB5no
-- 154,024 | 17 min | Shashi Core  (7,950 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
+- 636,244 | 13 min | Latens (1,120 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
+- 396,636 | 17 min | Paper Trail Bureau (315 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
+- 391,355 | 28 min | Maroon Originals (21,100 subs, 2 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
+- 294,570 | 30 min | Alpha Bodycam (5,620 subs, 9 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
+- 281,595 | 23 min | InfoDoc (1,360 subs, 2 mo) | Natwarlal: The Man Who Sold the Taj Mahal Three Times | India's Biggest Thug | CtN0l4SYFKU
+- 273,666 | 23 min | Bodycam Rico (15,200 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
+- 240,806 | 8 min | Scam Interceptors (2,360 subs, 13 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
+- 220,637 | 38 min | Alpha Bodycam (5,620 subs, 9 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
+- 213,833 | 46 min | Alpha Bodycam (5,620 subs, 9 mo) | She Hit 3 Banks With Stolen Checks — Friends Fled & Left a Surprise in Her Purse | WqMT8CYl5xc
+- 196,631 | 26 min | FEDERAL CASE FILES (3,750 subs, 0 mo) | FBI Arrests 7 Baltimore Cops in One Morning in Shocking Corruption Scandal! —  “WE ALL GOT PAID” | CD-y04IB5no
+- 155,456 | 17 min | Shashi Core  (7,970 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
+- 151,984 | 15 min | Cops React (24,200 subs, 3 mo) | Waitress Steals Customer’s Credit Card, Books Herself A Vacation | SU0e5VCvaI0
+- 133,981 | 12 min | Jitendra Insight  (852 subs, 18 mo) | India's Fake Rich People EXPOSED!  | hog3XoQZRcs
+- 125,413 | 225 min | Nagorik Multimedia Group (13,500 subs, 6 mo) | ABC 20/20 New 2026 🍀🍀🍀 His Perfect Lies Destroyed a Family 🍀🍀🍀ABC 20/20 Season 2026 Full Episoade | 3Mne4cZAIa4
+- 122,621 | 27 min | RAID Reports (5,410 subs, 1 mo) | FBI & IRS Raid Florida's Flashiest Lawyer — His $1.2 Billion Law Firm Was a Ponzi Scheme | GKbSGqDhjGw
