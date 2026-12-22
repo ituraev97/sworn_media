@@ -1,5 +1,6 @@
-# FIX FIRST — automatic health check of this channel (2026-12-21)
+# FIX FIRST — automatic health check of this channel (2026-12-22)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
+- Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
 
 # DEMAND FIRST — owner 2026-12-03 (overrides every older topic / title / thumbnail line below)
@@ -276,18 +277,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 636,244 | 13 min | Latens (1,120 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
-- 396,636 | 17 min | Paper Trail Bureau (315 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
-- 391,355 | 28 min | Maroon Originals (21,100 subs, 2 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
-- 294,570 | 30 min | Alpha Bodycam (5,620 subs, 9 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
-- 281,595 | 23 min | InfoDoc (1,360 subs, 2 mo) | Natwarlal: The Man Who Sold the Taj Mahal Three Times | India's Biggest Thug | CtN0l4SYFKU
-- 273,666 | 23 min | Bodycam Rico (15,200 subs, 2 mo) | 5 Scammers Caught Booking Hotel Rooms with 230 Stolen Credit Cards | sWJYE-OQui4
-- 240,806 | 8 min | Scam Interceptors (2,360 subs, 13 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
-- 220,637 | 38 min | Alpha Bodycam (5,620 subs, 9 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
-- 213,833 | 46 min | Alpha Bodycam (5,620 subs, 9 mo) | She Hit 3 Banks With Stolen Checks — Friends Fled & Left a Surprise in Her Purse | WqMT8CYl5xc
-- 196,631 | 26 min | FEDERAL CASE FILES (3,750 subs, 0 mo) | FBI Arrests 7 Baltimore Cops in One Morning in Shocking Corruption Scandal! —  “WE ALL GOT PAID” | CD-y04IB5no
-- 155,456 | 17 min | Shashi Core  (7,970 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
-- 151,984 | 15 min | Cops React (24,200 subs, 3 mo) | Waitress Steals Customer’s Credit Card, Books Herself A Vacation | SU0e5VCvaI0
-- 133,981 | 12 min | Jitendra Insight  (852 subs, 18 mo) | India's Fake Rich People EXPOSED!  | hog3XoQZRcs
-- 125,413 | 225 min | Nagorik Multimedia Group (13,500 subs, 6 mo) | ABC 20/20 New 2026 🍀🍀🍀 His Perfect Lies Destroyed a Family 🍀🍀🍀ABC 20/20 Season 2026 Full Episoade | 3Mne4cZAIa4
-- 122,621 | 27 min | RAID Reports (5,410 subs, 1 mo) | FBI & IRS Raid Florida's Flashiest Lawyer — His $1.2 Billion Law Firm Was a Ponzi Scheme | GKbSGqDhjGw
+- 655,217 | 13 min | Latens (1,140 subs, 1 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
+- 398,904 | 17 min | Paper Trail Bureau (316 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
+- 394,254 | 28 min | Maroon Originals (21,500 subs, 2 mo) | The Vyapam Files: 2000+ Arrests, 34 Mysterious De*ths and Stolen Careers | MslIRsgIxoA
+- 306,695 | 30 min | Alpha Bodycam (5,630 subs, 9 mo) | She Tried Pulling $4,000 With a Fake ID — Until a 19-Year Bank Veteran Set a Trap | nU6KWC7hsbo
+- 306,025 | 23 min | InfoDoc (1,380 subs, 2 mo) | Natwarlal: The Man Who Sold the Taj Mahal Three Times | India's Biggest Thug | CtN0l4SYFKU
+- 296,079 | 30 min | Alpha Bodycam (5,630 subs, 9 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
+- 278,590 | 42 min | Alpha Bodycam (5,630 subs, 9 mo) | She Got Away With $22,000... Came Back For $17,000 More, Horrible Idea | 38LBedPk6V4
+- 241,280 | 8 min | Scam Interceptors (2,380 subs, 13 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
+- 221,328 | 38 min | Alpha Bodycam (5,630 subs, 9 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
+- 214,220 | 46 min | Alpha Bodycam (5,630 subs, 9 mo) | She Hit 3 Banks With Stolen Checks — Friends Fled & Left a Surprise in Her Purse | WqMT8CYl5xc
+- 196,831 | 26 min | FEDERAL CASE FILES (3,750 subs, 0 mo) | FBI Arrests 7 Baltimore Cops in One Morning in Shocking Corruption Scandal! —  “WE ALL GOT PAID” | CD-y04IB5no
+- 163,119 | 15 min | Cops React (25,000 subs, 3 mo) | Waitress Steals Customer’s Credit Card, Books Herself A Vacation | SU0e5VCvaI0
+- 158,447 | 17 min | Shashi Core  (7,980 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
+- 975,000 | 115 min | yifan (42,400 subs, 35 mo) | How One Missing Trading Card Exposed a Grifter | 3o14DZH1yvw
+- 654,973 | 17 min | Neeraj Raghuvanshi (3,770 subs, 180 mo) | The Biggest Fraud in TV History | JJsCloxE5nI
