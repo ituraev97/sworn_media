@@ -137,5 +137,55 @@
   ],
   "line1": "EX-MAYOR",
   "line2": "CONVICTED"
+ },
+ {
+  "out": "thumb_D.jpg",
+  "layout": "split",
+  "blend": true,
+  "split": 0.46,
+  "left": {
+   "plate": "img/face_crop.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  "right": {
+   "doc": "img/doj_verdict.jpg",
+   "doc_top": 373,
+   "zoom": 1.0,
+   "highlights": [
+    [
+     100,
+     453,
+     1500,
+     366
+    ]
+   ]
+  },
+  "overlays": [
+   {
+    "type": "tag",
+    "text": "GUILTY"
+   },
+   {
+    "type": "bignum",
+    "text": "6 OF 6",
+    "sub": "COUNTS",
+    "xy": [
+     690,
+     120
+    ],
+    "size": 200
+   }
+  ],
+  "text_area": [
+   40,
+   500,
+   1200,
+   210
+  ],
+  "line1": "SHENG THAO",
+  "line2": "CONVICTED"
  }
 ]
