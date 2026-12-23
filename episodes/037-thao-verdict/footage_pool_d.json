@@ -1,0 +1,362 @@
+[
+ {
+  "name": "rR3a4hp43o8_3",
+  "src": "rR3a4hp43o8",
+  "start": "2:05",
+  "end": "2:16",
+  "outlet": "KPIX |",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "y907VV5aF78_6",
+  "src": "y907VV5aF78",
+  "start": "9:20",
+  "end": "9:31",
+  "outlet": "KQED News",
+  "date": "2026-10-13",
+  "grp": "TRIAL"
+ },
+ {
+  "name": "U0s-mV9z-BM_3",
+  "src": "U0s-mV9z-BM",
+  "start": "2:13",
+  "end": "2:24",
+  "outlet": "NBC Bay Area",
+  "date": "2025-01-17",
+  "grp": "INDICT"
+ },
+ {
+  "name": "wwBECiPN8wU_3",
+  "src": "wwBECiPN8wU",
+  "start": "2:08",
+  "end": "2:19",
+  "outlet": "ABC7 News Bay Area",
+  "date": "2024-06-22",
+  "grp": "RAID"
+ },
+ {
+  "name": "rR3a4hp43o8_4",
+  "src": "rR3a4hp43o8",
+  "start": "2:54",
+  "end": "3:05",
+  "outlet": "KPIX |",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "y907VV5aF78_7",
+  "src": "y907VV5aF78",
+  "start": "11:01",
+  "end": "11:12",
+  "outlet": "KQED News",
+  "date": "2026-10-13",
+  "grp": "TRIAL"
+ },
+ {
+  "name": "dhhazlPh088_1",
+  "src": "dhhazlPh088",
+  "start": "0:28",
+  "end": "0:39",
+  "outlet": "KTVU",
+  "date": "2025-01-17",
+  "grp": "INDICT"
+ },
+ {
+  "name": "s8YHHmdZcJA_1",
+  "src": "s8YHHmdZcJA",
+  "start": "0:25",
+  "end": "0:36",
+  "outlet": "KTVU",
+  "date": "2024-06-22",
+  "grp": "RAID"
+ },
+ {
+  "name": "9YkovO3fRac_1",
+  "src": "9YkovO3fRac",
+  "start": "1:18",
+  "end": "1:29",
+  "outlet": "KTVU",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "y907VV5aF78_8",
+  "src": "y907VV5aF78",
+  "start": "12:43",
+  "end": "12:54",
+  "outlet": "KQED News",
+  "date": "2026-10-13",
+  "grp": "TRIAL"
+ },
+ {
+  "name": "dhhazlPh088_2",
+  "src": "dhhazlPh088",
+  "start": "1:18",
+  "end": "1:29",
+  "outlet": "KTVU",
+  "date": "2025-01-17",
+  "grp": "INDICT"
+ },
+ {
+  "name": "s8YHHmdZcJA_2",
+  "src": "s8YHHmdZcJA",
+  "start": "1:09",
+  "end": "1:20",
+  "outlet": "KTVU",
+  "date": "2024-06-22",
+  "grp": "RAID"
+ },
+ {
+  "name": "9YkovO3fRac_2",
+  "src": "9YkovO3fRac",
+  "start": "3:48",
+  "end": "3:59",
+  "outlet": "KTVU",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "dhhazlPh088_3",
+  "src": "dhhazlPh088",
+  "start": "2:08",
+  "end": "2:19",
+  "outlet": "KTVU",
+  "date": "2025-01-17",
+  "grp": "INDICT"
+ },
+ {
+  "name": "s8YHHmdZcJA_3",
+  "src": "s8YHHmdZcJA",
+  "start": "1:54",
+  "end": "2:05",
+  "outlet": "KTVU",
+  "date": "2024-06-22",
+  "grp": "RAID"
+ },
+ {
+  "name": "9YkovO3fRac_3",
+  "src": "9YkovO3fRac",
+  "start": "6:18",
+  "end": "6:29",
+  "outlet": "KTVU",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "5FcHAUqYUkQ_1",
+  "src": "5FcHAUqYUkQ",
+  "start": "0:25",
+  "end": "0:36",
+  "outlet": "LiveNOW from FOX",
+  "date": "2025-01-18",
+  "grp": "INDICT"
+ },
+ {
+  "name": "s8YHHmdZcJA_4",
+  "src": "s8YHHmdZcJA",
+  "start": "2:39",
+  "end": "2:50",
+  "outlet": "KTVU",
+  "date": "2024-06-22",
+  "grp": "RAID"
+ },
+ {
+  "name": "9YkovO3fRac_4",
+  "src": "9YkovO3fRac",
+  "start": "8:48",
+  "end": "8:59",
+  "outlet": "KTVU",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "5FcHAUqYUkQ_2",
+  "src": "5FcHAUqYUkQ",
+  "start": "1:11",
+  "end": "1:22",
+  "outlet": "LiveNOW from FOX",
+  "date": "2025-01-18",
+  "grp": "INDICT"
+ },
+ {
+  "name": "s8YHHmdZcJA_5",
+  "src": "s8YHHmdZcJA",
+  "start": "3:23",
+  "end": "3:34",
+  "outlet": "KTVU",
+  "date": "2024-06-22",
+  "grp": "RAID"
+ },
+ {
+  "name": "9YkovO3fRac_5",
+  "src": "9YkovO3fRac",
+  "start": "11:19",
+  "end": "11:30",
+  "outlet": "KTVU",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "5FcHAUqYUkQ_3",
+  "src": "5FcHAUqYUkQ",
+  "start": "1:57",
+  "end": "2:08",
+  "outlet": "LiveNOW from FOX",
+  "date": "2025-01-18",
+  "grp": "INDICT"
+ },
+ {
+  "name": "yX_z6BUsLJQ_1",
+  "src": "yX_z6BUsLJQ",
+  "start": "0:28",
+  "end": "0:39",
+  "outlet": "KPIX |",
+  "date": "2024-06-25",
+  "grp": "RAID"
+ },
+ {
+  "name": "9YkovO3fRac_6",
+  "src": "9YkovO3fRac",
+  "start": "13:49",
+  "end": "14:00",
+  "outlet": "KTVU",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "5FcHAUqYUkQ_4",
+  "src": "5FcHAUqYUkQ",
+  "start": "2:43",
+  "end": "2:54",
+  "outlet": "LiveNOW from FOX",
+  "date": "2025-01-18",
+  "grp": "INDICT"
+ },
+ {
+  "name": "yX_z6BUsLJQ_2",
+  "src": "yX_z6BUsLJQ",
+  "start": "1:20",
+  "end": "1:31",
+  "outlet": "KPIX |",
+  "date": "2024-06-25",
+  "grp": "RAID"
+ },
+ {
+  "name": "9YkovO3fRac_7",
+  "src": "9YkovO3fRac",
+  "start": "16:19",
+  "end": "16:30",
+  "outlet": "KTVU",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "5FcHAUqYUkQ_5",
+  "src": "5FcHAUqYUkQ",
+  "start": "3:29",
+  "end": "3:40",
+  "outlet": "LiveNOW from FOX",
+  "date": "2025-01-18",
+  "grp": "INDICT"
+ },
+ {
+  "name": "yX_z6BUsLJQ_3",
+  "src": "yX_z6BUsLJQ",
+  "start": "2:12",
+  "end": "2:23",
+  "outlet": "KPIX |",
+  "date": "2024-06-25",
+  "grp": "RAID"
+ },
+ {
+  "name": "9YkovO3fRac_8",
+  "src": "9YkovO3fRac",
+  "start": "18:49",
+  "end": "19:00",
+  "outlet": "KTVU",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "5FcHAUqYUkQ_6",
+  "src": "5FcHAUqYUkQ",
+  "start": "4:15",
+  "end": "4:26",
+  "outlet": "LiveNOW from FOX",
+  "date": "2025-01-18",
+  "grp": "INDICT"
+ },
+ {
+  "name": "yX_z6BUsLJQ_4",
+  "src": "yX_z6BUsLJQ",
+  "start": "3:03",
+  "end": "3:14",
+  "outlet": "KPIX |",
+  "date": "2024-06-25",
+  "grp": "RAID"
+ },
+ {
+  "name": "9LiAtZPvmnQ_1",
+  "src": "9LiAtZPvmnQ",
+  "start": "1:06",
+  "end": "1:17",
+  "outlet": "LiveNOW from FOX",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "5FcHAUqYUkQ_7",
+  "src": "5FcHAUqYUkQ",
+  "start": "5:01",
+  "end": "5:12",
+  "outlet": "LiveNOW from FOX",
+  "date": "2025-01-18",
+  "grp": "INDICT"
+ },
+ {
+  "name": "yX_z6BUsLJQ_5",
+  "src": "yX_z6BUsLJQ",
+  "start": "3:55",
+  "end": "4:06",
+  "outlet": "KPIX |",
+  "date": "2024-06-25",
+  "grp": "RAID"
+ },
+ {
+  "name": "9LiAtZPvmnQ_2",
+  "src": "9LiAtZPvmnQ",
+  "start": "3:14",
+  "end": "3:25",
+  "outlet": "LiveNOW from FOX",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ },
+ {
+  "name": "5FcHAUqYUkQ_8",
+  "src": "5FcHAUqYUkQ",
+  "start": "5:47",
+  "end": "5:58",
+  "outlet": "LiveNOW from FOX",
+  "date": "2025-01-18",
+  "grp": "INDICT"
+ },
+ {
+  "name": "Ja_LThZxwi0_1",
+  "src": "Ja_LThZxwi0",
+  "start": "0:39",
+  "end": "0:50",
+  "outlet": "KPIX |",
+  "date": "2024-06-25",
+  "grp": "RAID"
+ },
+ {
+  "name": "9LiAtZPvmnQ_3",
+  "src": "9LiAtZPvmnQ",
+  "start": "5:22",
+  "end": "5:33",
+  "outlet": "LiveNOW from FOX",
+  "date": "2026-12-23",
+  "grp": "VERDICT"
+ }
+]

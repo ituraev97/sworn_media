@@ -1,0 +1,61 @@
+{
+ "title": "Oakland's Ex-Mayor Sheng Thao: Guilty on 6 of 6 Counts #shorts",
+ "template": "number reveal (DOJ verdict release, trailer)",
+ "lines": [
+  {
+   "say": "Six counts. Six guilty verdicts. Oakland's former mayor, Sheng Thao.",
+   "tone": "hype",
+   "show": "6 counts. 6 guilty verdicts. Oakland's former mayor, Sheng Thao.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_over.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "GUILTY · DEC. 22, 2026",
+    "number": "6 OF 6",
+    "label": "U.S. v. THAO · N.D. CAL."
+   }
+  },
+  {
+   "say": "The Justice Department says the evidence showed she promised official help in exchange for a seventy-five-thousand-dollar negative mailer campaign, and ninety-five thousand dollars in payments to her partner for a no-show job.",
+   "tone": "normal",
+   "show": "The Justice Department says the evidence showed she promised official help in exchange for a $75,000 negative mailer campaign, and $95,000 in payments to her partner for a no-show job.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/yZ7CXQXjRto_2.mp4",
+    "from": 0.0,
+    "label": "Source: KRON 4 · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fXnxSPvDDHg_5.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The maximums on her six counts add up to ninety-five years, KTVU reported. The sentence has not been set.",
+   "tone": "normal",
+   "show": "The maximums on her 6 counts add up to 95 years, KTVU reported. The sentence has not been set.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/yZ7CXQXjRto_3.mp4",
+    "from": 0.0,
+    "label": "Source: KRON 4 · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "Full story on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

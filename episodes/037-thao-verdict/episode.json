@@ -1,0 +1,1697 @@
+{
+ "label": "SWORN 037 · SHENG THAO, THE MAYOR AND THE VERDICT",
+ "lines": [
+  {
+   "say": "Tuesday, December twenty-second, twenty twenty-six. A federal jury in Oakland, California, returns its verdict in the corruption trial of the city's former mayor.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Tuesday, December 22, 2026. A federal jury in Oakland, California, returns its verdict in the corruption trial of the city's former mayor.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fXnxSPvDDHg_1.mp4",
+    "from": 0.0,
+    "label": "Source: KTVU · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/qNvG4KtLhI4_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Sheng Thao. Guilty. On all six counts.",
+   "tone": "hype",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/98GqdCuBP-E_1.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "The Justice Department says the evidence at trial showed that Thao promised official action as mayor in exchange for a seventy-five-thousand-dollar negative mailer campaign, and ninety-five thousand dollars in payments to her partner for a no-show job.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The Justice Department says the evidence at trial showed that Thao promised official action as mayor in exchange for a $75,000 negative mailer campaign, and $95,000 in payments to her partner for a no-show job.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/XviWVflBCmY_1.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/yZ7CXQXjRto_1.mp4",
+      "from": 0.0,
+      "label": "Source: KRON 4 · video posted Dec 23, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/rR3a4hp43o8_1.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "This is the case file. The indictment. The Justice Department's releases. The trial coverage. Who paid whom, what the messages say, and what the jury decided.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "title",
+    "kicker": "SWORN · CASE 037 · THE VERDICT",
+    "title": "The Mayor and the Verdict",
+    "sub": "United States v. Thao et al. · Northern District of California"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/sBa-2nF_bmE_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Oct 10, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/R2wYLwfJ-Xk_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Sep 26, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter one. The Verdict.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter I. The Verdict",
+   "scene": {
+    "type": "clip",
+    "file": "footage/9YkovO3fRac_1.mp4",
+    "from": 0.0,
+    "label": "CHAPTER I · THE VERDICT · KTVU · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "The jury had been deliberating since December third. Courthouse News counted twelve days. The trial before Chief U.S. District Judge Yvonne Gonzalez Rogers had run about two months.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The jury had been deliberating since December 3. Courthouse News counted 12 days. The trial before Chief U.S. District Judge Yvonne Gonzalez Rogers had run about two months.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/9LiAtZPvmnQ_1.mp4",
+    "from": 0.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Mqs2iVWkw6o_1.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Dec 2, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Seven women and five men. Any verdict had to be unanimous, KTVU reported. And it was. Guilty, on every count Thao faced.",
+   "tone": "hype",
+   "pause": 0.5,
+   "scene": {
+    "type": "verdict",
+    "kicker": "UNITED STATES v. THAO · N.D. CAL.",
+    "stamp": "GUILTY",
+    "big": "6 of 6 counts",
+    "sub": "Sheng Thao · verdict Dec. 22, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/jwHUlOXfQ8Y_1.mp4",
+      "from": 0.0,
+      "label": "Source: KRON 4 · video posted Dec 8, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/GUklVDUI-DQ_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jul 29, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Conspiracy to commit bribery. Bribery involving programs that receive federal funds. Conspiracy to commit honest services mail and wire fraud. Honest services mail fraud. And two counts of honest services wire fraud.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_verdict.jpg",
+    "pan": [
+     0.335,
+     0.395
+    ],
+    "hl": [
+     0.0,
+     0.4727,
+     1.0,
+     0.1654
+    ],
+    "kicker": "U.S. ATTORNEY · DEC. 22, 2026",
+    "title": "THE COUNTS",
+    "src": "U.S. Attorney's Office, N.D. Cal., release, Dec. 22, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/y907VV5aF78_1.mp4",
+      "from": 0.0,
+      "label": "Source: KQED News · video posted Oct 13, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Three others were convicted with her. Andre Jones, her longtime romantic partner. David Duong, who ran a recycling company that served Oakland households. And his son, Andy Duong.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/c197sggCYNc_1.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Jan 17, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/4nuqEQ7lyTM_1.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "KTVU reported that Jones and David Duong were found not guilty of honest services mail fraud, and convicted on the other counts. Andy Duong was convicted on all seven, including making false statements to federal agents.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "KTVU reported that Jones and David Duong were found not guilty of honest services mail fraud, and convicted on the other counts. Andy Duong was convicted on all 7, including making false statements to federal agents.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/LWdZPQqof1A_1.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Jan 17, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/dhhazlPh088_1.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Jan 17, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/5FcHAUqYUkQ_6.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Jan 18, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "United States Attorney Craig Missakian said, quote, public service is a public trust. And the hardworking families of the City of Oakland deserve elected officials who put the interests of the people above their own. The former mayor betrayed that trust and, today, a jury held her accountable. End quote.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_verdict.jpg",
+    "pan": [
+     0.494,
+     0.554
+    ],
+    "hl": [
+     0.0,
+     0.6533,
+     1.0,
+     0.1206
+    ],
+    "kicker": "U.S. ATTORNEY CRAIG MISSAKIAN",
+    "title": "THE STATEMENT AFTER THE VERDICT",
+    "src": "U.S. Attorney's Office, N.D. Cal., release, Dec. 22, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/NDa2g68M1Cg_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "How much prison? The Justice Department lists the maximums. Twenty years for each fraud count, including the fraud conspiracy. Ten years for the bribery count. Five years for the bribery conspiracy. Add up the six counts against Thao and the ceiling is ninety-five years, KTVU reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "How much prison? The Justice Department lists the maximums. 20 years for each fraud count, including the fraud conspiracy. 10 years for the bribery count. 5 years for the bribery conspiracy. Add up the six counts against Thao and the ceiling is 95 years, KTVU reported.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_verdict.jpg",
+    "pan": [
+     0.652,
+     0.712
+    ],
+    "hl": [
+     0.0,
+     0.7891,
+     1.0,
+     0.1654
+    ],
+    "kicker": "U.S. ATTORNEY · DEC. 22, 2026",
+    "title": "MAXIMUM PENALTIES",
+    "src": "U.S. Attorney's Office, N.D. Cal., release, Dec. 22, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/hpBJN5yt4Kk_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "That is a ceiling, not a prediction. The judge sets the sentence after considering the federal sentencing guidelines. No sentencing date has been announced. KTVU reported that a post-trial motion is expected in January, when a sentencing date will likely be announced.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/6ZZxKfaDmnI_1.mp4",
+    "from": 0.0,
+    "label": "Source: KTVU · video posted Jun 21, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Thm7BLiMAyE_1.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jun 23, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/s8YHHmdZcJA_1.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Jun 22, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "KTVU reported the defendants were allowed to go home. Thao's attorney, Jeffrey Tsai, said the defense was disappointed and would evaluate its options, CBS reported. Thao had no statement at that time.",
+   "tone": "hype",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/Ja_LThZxwi0_1.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Jun 25, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/RSjD4Bk8aYs_2.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Jun 21, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/yX_z6BUsLJQ_4.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jun 25, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The investigation was run by the FBI, the Postal Inspection Service, and IRS Criminal Investigation. IRS Criminal Investigation's John Abram said, quote, public corruption schemes may be built on promises and influence, but following the money often tells the clearest and most accurate story.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/fXnxSPvDDHg_2.mp4",
+    "from": 0.0,
+    "label": "Source: KTVU · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/qNvG4KtLhI4_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Dec 23, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/98GqdCuBP-E_2.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Dec 23, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/XviWVflBCmY_2.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter two. The Mayor and the Raid.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter II. The Mayor and the Raid",
+   "scene": {
+    "type": "clip",
+    "file": "footage/NDa2g68M1Cg_2.mp4",
+    "from": 0.0,
+    "label": "CHAPTER II · THE MAYOR AND THE RAID · ABC7 News Bay Area · video posted Jun 20, 2024"
+   }
+  },
+  {
+   "say": "Thao served on the Oakland City Council from twenty nineteen. She was elected mayor in November twenty twenty-two, and took office on January ninth, twenty twenty-three, the indictment says.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Thao served on the Oakland City Council from 2019. She was elected mayor in November 2022, and took office on January 9, 2023, the indictment says.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/hpBJN5yt4Kk_2.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Thm7BLiMAyE_2.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jun 23, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/s8YHHmdZcJA_2.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Jun 22, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Then, on June twentieth, twenty twenty-four, federal agents raided her home and other locations around the Bay Area, ABC7 reported. She said she had done nothing wrong.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Then, on June 20, 2024, federal agents raided her home and other locations around the Bay Area, ABC7 reported. She said she had done nothing wrong.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/yX_z6BUsLJQ_5.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Jun 25, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/yZ7CXQXjRto_2.mp4",
+      "from": 0.0,
+      "label": "Source: KRON 4 · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Voters recalled her that November. She left office. And on January seventeenth, twenty twenty-five, federal prosecutors unsealed an indictment.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Voters recalled her that November. She left office. And on January 17, 2025, federal prosecutors unsealed an indictment.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/rR3a4hp43o8_2.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/9YkovO3fRac_2.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Eight counts, against four people. Sheng Thao. Andre Jones. David Duong. Andy Duong. The release carried the standard warning. An indictment merely alleges that crimes have been committed. All defendants are presumed innocent until proven guilty beyond a reasonable doubt.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_indict.jpg",
+    "pan": [
+     0.303,
+     0.363
+    ],
+    "hl": [
+     0.0,
+     0.3587,
+     1.0,
+     0.3281
+    ],
+    "kicker": "U.S. ATTORNEY · JAN. 17, 2025",
+    "title": "THE INDICTMENT IS UNSEALED",
+    "src": "U.S. Attorney's Office, N.D. Cal., release, Jan. 17, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/c197sggCYNc_2.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/LWdZPQqof1A_2.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Thao pleaded not guilty. So did the others. What follows is what prosecutors alleged in that indictment, and what the Justice Department says the evidence at trial established.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/dhhazlPh088_2.mp4",
+    "from": 0.0,
+    "label": "Source: KTVU · video posted Jan 17, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/4nuqEQ7lyTM_5.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter three. The Deal.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter III. The Deal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/5FcHAUqYUkQ_7.mp4",
+    "from": 0.0,
+    "label": "CHAPTER III · THE DEAL · LiveNOW from FOX · video posted Jan 18, 2025"
+   }
+  },
+  {
+   "say": "The indictment opens with an overview of the arrangement. Thao, it says, promised to take official actions as mayor. To buy housing units from the Duongs' housing company. To extend the contract for their recycling company. And to appoint senior city officials they selected.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_over.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0686,
+     1.0,
+     0.8628
+    ],
+    "kicker": "INDICTMENT · U.S. v. THAO ET AL.",
+    "title": "PARAGRAPH 1 · THE ARRANGEMENT",
+    "src": "Indictment, U.S. v. Thao et al., N.D. Cal. (filed Jan. 9, 2025)"
+   },
+   "cuts": [
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/9LiAtZPvmnQ_2.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In exchange, the indictment says, the Duongs and a local businessman promised seventy-five thousand dollars for negative mailers aimed at her opponents. And three hundred thousand dollars, for a no-show job for Thao's partner, Andre Jones.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In exchange, the indictment says, the Duongs and a local businessman promised $75,000 for negative mailers aimed at her opponents. And $300,000, for a no-show job for Thao's partner, Andre Jones.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/sBa-2nF_bmE_2.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 News Bay Area · video posted Oct 10, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/R2wYLwfJ-Xk_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Sep 26, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Mqs2iVWkw6o_2.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Dec 2, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "It starts with a text. On October seventh, twenty twenty-two, one month before the election, the indictment says a businessman it calls Co-Conspirator One met with Thao. Then he messaged Andy Duong. Quote, she will buy one hundred units. If mayor. Quote, thirty million dollar contract for one hundred units.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "It starts with a text. On October 7, 2022, one month before the election, the indictment says a businessman it calls Co-Conspirator 1 met with Thao. Then he messaged Andy Duong. Quote, She will buy 100 units. If mayor. Quote, $30 million contract for 100 units.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_text.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0784,
+     1.0,
+     0.8432
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 17",
+    "title": "THE TEXT MESSAGES · AFTER THE OCT. 7, 2022 MEETING",
+    "src": "Indictment, U.S. v. Thao et al., N.D. Cal. (filed Jan. 9, 2025)"
+   },
+   "cuts": [
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/GUklVDUI-DQ_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jul 29, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Four days later, the indictment says, Thao, Andy Duong and that businessman met at a fundraiser. On October seventeenth, a seventy-five-thousand-dollar check from the recycling company was deposited into the businessman's account, to pay for the mailers.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Four days later, the indictment says, Thao, Andy Duong and that businessman met at a fundraiser. On October 17, a $75,000 check from the recycling company was deposited into the businessman's account, to pay for the mailers.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/y907VV5aF78_2.mp4",
+    "from": 0.0,
+    "label": "Source: KQED News · video posted Oct 13, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/c197sggCYNc_3.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/LWdZPQqof1A_3.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says the mailers went out to Oakland voters on November first. The election was held on November eighth. Thao was declared the winner on or about November twenty-first.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment says the mailers went out to Oakland voters on November 1. The election was held on November 8. Thao was declared the winner on or about November 21.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/4nuqEQ7lyTM_6.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Jan 17, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/5FcHAUqYUkQ_8.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Jan 18, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fXnxSPvDDHg_3.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Ten days after the election, the indictment says, the businessman texted Andy Duong. Quote, so we may go to jail. But we are one hundred million dollars richer. Andy Duong replied, quote, money buys everything.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Ten days after the election, the indictment says, the businessman texted Andy Duong. Quote, So we may go to jail... But we are $100 million dollars richer. Andy Duong replied, quote, Money buys everything.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_jail.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.1182,
+     1.0,
+     0.7636
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 25",
+    "title": "A TEXT AFTER THE ELECTION · NOV. 18, 2022",
+    "src": "Indictment, U.S. v. Thao et al., N.D. Cal. (filed Jan. 9, 2025)"
+   },
+   "cuts": [
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/qNvG4KtLhI4_3.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On December seventh, the indictment says, Thao, Jones, Andy Duong and the businessman met at a restaurant in San Leandro. Thao and Jones asked that payments to Jones begin. Within days, checks started going to Jones.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On December 7, the indictment says, Thao, Jones, Andy Duong and the businessman met at a restaurant in San Leandro. Thao and Jones asked that payments to Jones begin. Within days, checks started going to Jones.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/98GqdCuBP-E_3.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/XviWVflBCmY_3.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Dec 23, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/yZ7CXQXjRto_3.mp4",
+      "from": 0.0,
+      "label": "Source: KRON 4 · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "A week later, on December fourteenth, the businessman messaged Andy Duong, the indictment says. Quote, I gave the twenty k to Andre Jones as a loan. FYI.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "A week later, on December 14, the businessman messaged Andy Duong, the indictment says. Quote, I gave the $20 k to Andre Jones as a loan— FYI.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/rR3a4hp43o8_3.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/9LiAtZPvmnQ_3.mp4",
+      "from": 0.0,
+      "label": "Source: LiveNOW from FOX · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Between December twenty twenty-two and November twenty twenty-three, Jones received a total of ninety-five thousand dollars, the indictment says. Two of the checks, for thirty-five thousand dollars each, came from the housing company.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Between December 2022 and November 2023, Jones received a total of $95,000, the indictment says. Two of the checks, for $35,000 each, came from the housing company.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/9YkovO3fRac_8.mp4",
+    "from": 0.0,
+    "label": "Source: KTVU · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/sBa-2nF_bmE_3.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Oct 10, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/R2wYLwfJ-Xk_3.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Sep 26, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On March ninth, twenty twenty-three, the indictment says, Thao, Jones, both Duongs and the businessman had dinner in Berkeley. The deal was updated. Jones could receive up to three million dollars, instead of three hundred thousand, if Oakland bought three hundred housing units.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On March 9, 2023, the indictment says, Thao, Jones, both Duongs and the businessman had dinner in Berkeley. The deal was updated. Jones could receive up to $3 million, instead of $300,000, if Oakland bought 300 housing units.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_deal.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.082,
+     1.0,
+     0.836
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 30",
+    "title": "THE DINNER · MARCH 9, 2023",
+    "src": "Indictment, U.S. v. Thao et al., N.D. Cal. (filed Jan. 9, 2025)"
+   },
+   "cuts": [
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Mqs2iVWkw6o_3.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Dec 2, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Weeks later, the businessman sent Andy Duong a summary titled, quote, Deal Points for Sheng Thao. It listed mailers for sixty-eight thousand households. A ten-year extension for the recycling company. And appointments to city departments. Andy Duong confirmed it, the indictment says.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Weeks later, the businessman sent Andy Duong a summary titled, quote, Deal Points for Sheng Thao. It listed mailers for 68,000 households. A 10-year extension for the recycling company. And appointments to city departments. Andy Duong confirmed it, the indictment says.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_pts.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0727,
+     1.0,
+     0.8546
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 31",
+    "title": "THE \"DEAL POINTS\" · MARCH 26, 2023",
+    "src": "Indictment, U.S. v. Thao et al., N.D. Cal. (filed Jan. 9, 2025)"
+   },
+   "cuts": [
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/GUklVDUI-DQ_3.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jul 29, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And on November twenty-eighth, twenty twenty-three, at a housing company board meeting that was recorded, the indictment says David Duong said, quote, the deal is the deal.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "And on November 28, 2023, at a housing company board meeting that was recorded, the indictment says David Duong said, quote, the deal is the deal.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_dealis.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0838,
+     1.0,
+     0.8324
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 49",
+    "title": "A RECORDED BOARD MEETING · NOV. 28, 2023",
+    "src": "Indictment, U.S. v. Thao et al., N.D. Cal. (filed Jan. 9, 2025)"
+   },
+   "cuts": [
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/y907VV5aF78_3.mp4",
+      "from": 0.0,
+      "label": "Source: KQED News · video posted Oct 13, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter four. The Appointment and the Rent.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter IV. The Appointment and the Rent",
+   "scene": {
+    "type": "clip",
+    "file": "footage/NDa2g68M1Cg_3.mp4",
+    "from": 0.0,
+    "label": "CHAPTER IV · THE APPOINTMENT AND THE RENT · ABC7 News Bay Area · video posted Jun 20, 2024"
+   }
+  },
+  {
+   "say": "What did the mayor do in office? The indictment says she took steps. At the March ninth dinner, it says, Thao discussed making a person the Duongs and the businessman favored the director of the city's housing department.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "What did the mayor do in office? The indictment says she took steps. At the March 9 dinner, it says, Thao discussed making a person the Duongs and the businessman favored the director of the city's housing department.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/hpBJN5yt4Kk_3.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Thm7BLiMAyE_3.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jun 23, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/NDa2g68M1Cg_4.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The next day, March tenth, the indictment says, the interim city administrator appointed that person interim deputy director. The administrator did not think the person's experience qualified for a director-level job. But based on Thao's influence and direction, the indictment says, the administrator made the appointment.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The next day, March 10, the indictment says, the interim city administrator appointed that person interim deputy director. The administrator did not think the person's experience qualified for a director-level job. But based on Thao's influence and direction, the indictment says, the administrator made the appointment.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/hpBJN5yt4Kk_4.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Thm7BLiMAyE_4.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jun 23, 2024"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fXnxSPvDDHg_4.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Dec 23, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/qNvG4KtLhI4_4.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In January twenty twenty-four, the indictment says, Thao told the city administrator to set up a visit to the housing company. He toured it on January seventh, with David Duong and the businessman present.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In January 2024, the indictment says, Thao told the city administrator to set up a visit to the housing company. He toured it on January 7, with David Duong and the businessman present.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/98GqdCuBP-E_4.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/XviWVflBCmY_4.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Dec 23, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/yZ7CXQXjRto_4.mp4",
+      "from": 0.0,
+      "label": "Source: KRON 4 · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Then there is the rent. Financial records indicate, the indictment says, that from about December twenty twenty-one, Thao paid the rent on the home she shared with Jones. Later, they both contributed. Starting in January twenty twenty-three, soon after the payments to Jones began, Jones paid all of it.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Then there is the rent. Financial records indicate, the indictment says, that from about December 2021, Thao paid the rent on the home she shared with Jones. Later, they both contributed. Starting in January 2023, soon after the payments to Jones began, Jones paid all of it.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_rent.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0736,
+     1.0,
+     0.8528
+    ],
+    "kicker": "INDICTMENT · PARAGRAPHS 54–55",
+    "title": "THE MONEY TRAIL · RENT AND BILLS",
+    "src": "Indictment, U.S. v. Thao et al., N.D. Cal. (filed Jan. 9, 2025)"
+   },
+   "cuts": [
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/rR3a4hp43o8_4.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "There was also a trip. In late July and early August twenty twenty-three, the indictment says, Thao, Jones, both Duongs and other Bay Area officials joined a trade delegation to Vietnam, hosted by a business association closely tied to the Duongs. The Port of Oakland reimbursed the association for part of the cost of Thao's trip. Sponsors paid for Jones, too.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "There was also a trip. In late July and early August 2023, the indictment says, Thao, Jones, both Duongs and other Bay Area officials joined a trade delegation to Vietnam, hosted by a business association closely tied to the Duongs. The Port of Oakland reimbursed the association for part of the cost of Thao's trip. Sponsors paid for Jones, too.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/LWdZPQqof1A_4.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Jan 17, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.2,
+     "scene": {
+      "type": "clip",
+      "file": "footage/c197sggCYNc_5.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    },
+    {
+     "at": 0.4,
+     "scene": {
+      "type": "clip",
+      "file": "footage/4nuqEQ7lyTM_7.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    },
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/sBa-2nF_bmE_4.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Oct 10, 2026"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/R2wYLwfJ-Xk_4.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Sep 26, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "On May fourteenth, twenty twenty-four, David Duong signed a letter asking the city for a ten-year extension of the recycling contract, the indictment says. Five weeks later, agents raided.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "On May 14, 2024, David Duong signed a letter asking the city for a 10-year extension of the recycling contract, the indictment says. Five weeks later, agents raided.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/y907VV5aF78_4.mp4",
+    "from": 0.0,
+    "label": "Source: KQED News · video posted Oct 13, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/c197sggCYNc_6.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/4nuqEQ7lyTM_8.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says the defendants hid the scheme. Payments went to Jones, at Thao's direction, to avoid a paper trail to her. Jones was presented as having a real job. Invoices were false. And benefits were left off California disclosure forms.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/fXnxSPvDDHg_5.mp4",
+    "from": 0.0,
+    "label": "Source: KTVU · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/qNvG4KtLhI4_5.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Dec 23, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/sBa-2nF_bmE_5.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Oct 10, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The last count was Andy Duong's alone. The indictment says that on June twentieth, twenty twenty-four, the day of the raids, agents interviewed him for about three hours. Three times, it says, they asked whether he knew of payments to Jones from the housing company or people tied to it. Each time, it says, he answered that he knew of none. The jury convicted him of making false statements.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The last count was Andy Duong's alone. The indictment says that on June 20, 2024, the day of the raids, agents interviewed him for about three hours. Three times, it says, they asked whether he knew of payments to Jones from the housing company or people tied to it. Each time, it says, he answered that he knew of none. The jury convicted him of making false statements.",
+   "scene": {
+    "type": "doc",
+    "img": "img/ind_lie.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0667,
+     1.0,
+     0.8666
+    ],
+    "kicker": "INDICTMENT · PARAGRAPHS 56–57",
+    "title": "FALSE STATEMENTS TO THE FBI · JUNE 20, 2024",
+    "src": "Indictment, U.S. v. Thao et al., N.D. Cal. (filed Jan. 9, 2025)"
+   },
+   "cuts": [
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/NDa2g68M1Cg_5.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter five. The Trial.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter V. The Trial",
+   "scene": {
+    "type": "clip",
+    "file": "footage/R2wYLwfJ-Xk_5.mp4",
+    "from": 0.0,
+    "label": "CHAPTER V · THE TRIAL · ABC7 News Bay Area · video posted Sep 26, 2026"
+   }
+  },
+  {
+   "say": "The trial opened in mid-October. Its central witness was Mario Juarez, a former business partner of David Duong, CBS reported. Juarez had already pleaded guilty to conspiracy to commit bribery, and agreed to cooperate.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/y907VV5aF78_5.mp4",
+    "from": 0.0,
+    "label": "Source: KQED News · video posted Oct 13, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/hpBJN5yt4Kk_5.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Thm7BLiMAyE_5.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jun 23, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutors told jurors they did not have to rely on him alone. Assistant U.S. Attorney Abraham Fine pointed to text messages, secret audio recordings, photographs, and electronic notes, KTVU reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/jwHUlOXfQ8Y_1.mp4",
+    "from": 3.6,
+    "label": "Source: KRON 4 · video posted Dec 8, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/sBa-2nF_bmE_6.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Oct 10, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/R2wYLwfJ-Xk_6.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Sep 26, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Fine told the jury, quote, no doubt Mario Juarez is a criminal. He pled guilty to engaging in a bribery conspiracy with these defendants, but Mario Juarez is not on trial here. End quote. KTVU reported.",
+   "tone": "hype",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/y907VV5aF78_6.mp4",
+    "from": 0.0,
+    "label": "Source: KQED News · video posted Oct 13, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fXnxSPvDDHg_6.mp4",
+      "from": 0.0,
+      "label": "Source: KTVU · video posted Dec 23, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/qNvG4KtLhI4_6.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In rebuttal on December third, Courthouse News reported, Fine said, quote, it doesn't make sense to bribe a public official without having the public official onboard.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "In rebuttal on December 3, Courthouse News reported, Fine said, quote, It doesn't make sense to bribe a public official without having the public official onboard.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/c197sggCYNc_7.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Jan 17, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Ja_LThZxwi0_1.mp4",
+      "from": 5.11,
+      "label": "Source: KPIX | · video posted Jun 25, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The defense went after Juarez. KTVU reported the defense said he was a liar who invented a corruption story to get revenge on enemies. Thao's lawyer, Jeffrey Tsai, called Juarez's story, quote, pure fiction.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/RSjD4Bk8aYs_2.mp4",
+    "from": 5.28,
+    "label": "Source: KTVU · video posted Jun 21, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/NDa2g68M1Cg_6.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/hpBJN5yt4Kk_6.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Tsai described Thao as a hard worker who had survived homelessness and domestic violence, and rose to lead Oakland through crises, KTVU reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/Thm7BLiMAyE_6.mp4",
+    "from": 0.0,
+    "label": "Source: KPIX | · video posted Jun 23, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/y907VV5aF78_7.mp4",
+      "from": 0.0,
+      "label": "Source: KQED News · video posted Oct 13, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Before the jury deliberated, the defense moved to dismiss the case over alleged prosecutorial misconduct. It argued prosecutors let Juarez lie on the stand without correcting him. Prosecutors answered that the lies were not material, and that the evidence was overwhelming anyway, CBS reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/fXnxSPvDDHg_7.mp4",
+    "from": 0.0,
+    "label": "Source: KTVU · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/dhhazlPh088_1.mp4",
+      "from": 5.81,
+      "label": "Source: KTVU · video posted Jan 17, 2025"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/c197sggCYNc_8.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jan 17, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/s8YHHmdZcJA_2.mp4",
+      "from": 4.89,
+      "label": "Source: KTVU · video posted Jun 22, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "In closing arguments, KTVU reported, Tsai told jurors Thao had committed no crimes.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/yX_z6BUsLJQ_4.mp4",
+    "from": 5.11,
+    "label": "Source: KPIX | · video posted Jun 25, 2024"
+   }
+  },
+  {
+   "say": "Fine argued that David Duong was, quote, the director, of the scheme, ABC7 reported. Then the jury went out. Courthouse News counted twelve days of deliberation before the verdict.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Fine argued that David Duong was \"the director\" of the scheme, ABC7 reported. Then the jury went out. Courthouse News counted 12 days of deliberation before the verdict.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/NDa2g68M1Cg_7.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/hpBJN5yt4Kk_7.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Thm7BLiMAyE_7.mp4",
+      "from": 0.0,
+      "label": "Source: KPIX | · video posted Jun 23, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter six. What Comes Next.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter VI. What Comes Next",
+   "scene": {
+    "type": "clip",
+    "file": "footage/9YkovO3fRac_1.mp4",
+    "from": 4.1,
+    "label": "CHAPTER VI · WHAT COMES NEXT · KTVU · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "Sentencing has not been scheduled. A post-trial motion is expected in January, KTVU reported. And Thao's lawyer says the defense is weighing its options, which in federal court can include an appeal.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/fXnxSPvDDHg_8.mp4",
+    "from": 0.0,
+    "label": "Source: KTVU · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/GUklVDUI-DQ_1.mp4",
+      "from": 3.6,
+      "label": "Source: ABC7 News Bay Area · video posted Jul 29, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Mqs2iVWkw6o_2.mp4",
+      "from": 5.81,
+      "label": "Source: KTVU · video posted Dec 2, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Attorneys for David Duong said they were very frustrated and believe it is a wrongful conviction, CBS reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/y907VV5aF78_8.mp4",
+    "from": 0.0,
+    "label": "Source: KQED News · video posted Oct 13, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/5FcHAUqYUkQ_6.mp4",
+      "from": 5.81,
+      "label": "Source: LiveNOW from FOX · video posted Jan 18, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The FBI's special agent in charge, Scott Schelble, called it, quote, a scheme in which public power was traded for private benefit.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/NDa2g68M1Cg_8.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/hpBJN5yt4Kk_8.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 News Bay Area · video posted Jun 20, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Oakland's current mayor, Barbara Lee, said no one is above the law, CBS reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/98GqdCuBP-E_1.mp4",
+    "from": 3.85,
+    "label": "Source: KPIX | · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "So, the numbers. Six counts, six guilty verdicts. Seventy-five thousand dollars in mailers. Ninety-five thousand dollars in payments to Jones. Twelve days of deliberation, by Courthouse News's count. And a ceiling of ninety-five years that no one can yet say will matter.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "So, the numbers. 6 counts, 6 guilty verdicts. $75,000 in mailers. $95,000 in payments to Jones. 12 days of deliberation, by Courthouse News's count. And a ceiling of 95 years that no one can yet say will matter.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/XviWVflBCmY_2.mp4",
+    "from": 4.72,
+    "label": "Source: KPIX | · video posted Dec 23, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/rR3a4hp43o8_2.mp4",
+      "from": 4.72,
+      "label": "Source: KPIX | · video posted Dec 23, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/9YkovO3fRac_2.mp4",
+      "from": 4.75,
+      "label": "Source: KTVU · video posted Dec 23, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "A jury has convicted Oakland's former mayor of bribery and fraud offenses. What her sentence will be is not in the record yet. Was this verdict the right call? Tell us in the comments.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "end"
+   },
+   "cuts": [
+    {
+     "at": 0.2,
+     "scene": {
+      "type": "clip",
+      "file": "footage/yZ7CXQXjRto_3.mp4",
+      "from": 4.91,
+      "label": "Source: KRON 4 · video posted Dec 23, 2026"
+     }
+    },
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/GUklVDUI-DQ_3.mp4",
+      "from": 4.88,
+      "label": "Source: ABC7 News Bay Area · video posted Jul 29, 2026"
+     }
+    }
+   ]
+  }
+ ]
+}

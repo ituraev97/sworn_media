@@ -1,0 +1,141 @@
+[
+ {
+  "out": "thumb_A.jpg",
+  "layout": "split",
+  "blend": true,
+  "split": 0.46,
+  "left": {
+   "plate": "img/face_crop.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  "right": {
+   "doc": "img/doj_verdict.jpg",
+   "doc_top": 373,
+   "zoom": 1.0,
+   "highlights": [
+    [
+     100,
+     453,
+     1500,
+     366
+    ]
+   ]
+  },
+  "overlays": [
+   {
+    "type": "tag",
+    "text": "GUILTY"
+   },
+   {
+    "type": "stamp",
+    "text": "6 OF 6 COUNTS",
+    "style": "outline",
+    "xy": [
+     700,
+     150
+    ]
+   }
+  ],
+  "text_area": [
+   40,
+   500,
+   1200,
+   210
+  ],
+  "line1": "OAKLAND EX-MAYOR",
+  "line2": "CONVICTED"
+ },
+ {
+  "out": "thumb_B.jpg",
+  "layout": "split",
+  "split": 0.42,
+  "left": {
+   "color": "#0E1A33"
+  },
+  "right": {
+   "doc": "img/doj_verdict.jpg",
+   "doc_top": 831,
+   "zoom": 1.0,
+   "highlights": [
+    [
+     100,
+     1061,
+     1500,
+     150
+    ]
+   ]
+  },
+  "overlays": [
+   {
+    "type": "bignum",
+    "text": "$95K",
+    "sub": "PAID TO HER PARTNER",
+    "xy": [
+     40,
+     110
+    ],
+    "size": 200
+   },
+   {
+    "type": "tag",
+    "text": "DOJ: \"NO-SHOW JOB\""
+   }
+  ],
+  "text_area": [
+   40,
+   520,
+   1200,
+   190
+  ],
+  "line1": "EX-MAYOR",
+  "line2": "GUILTY"
+ },
+ {
+  "out": "thumb_C.jpg",
+  "layout": "split",
+  "split": 0.42,
+  "left": {
+   "color": "#3A0B12"
+  },
+  "right": {
+   "doc": "img/doj_verdict.jpg",
+   "doc_top": 831,
+   "zoom": 1.0,
+   "highlights": [
+    [
+     100,
+     931,
+     1500,
+     150
+    ]
+   ]
+  },
+  "overlays": [
+   {
+    "type": "bignum",
+    "text": "$75K",
+    "sub": "NEGATIVE MAILERS",
+    "xy": [
+     40,
+     110
+    ],
+    "size": 200
+   },
+   {
+    "type": "tag",
+    "text": "PER DOJ"
+   }
+  ],
+  "text_area": [
+   40,
+   520,
+   1200,
+   190
+  ],
+  "line1": "EX-MAYOR",
+  "line2": "CONVICTED"
+ }
+]

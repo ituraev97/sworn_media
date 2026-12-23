@@ -293,3 +293,11 @@
 - Verdict card stamp must be short (long stamp text overlaps big text): "SENTENCED".
 - qa_gate: Short with a doc-hook line > ~8 s fails `picture` (<55 %): replace static anchor/doc scenes by moving B-roll; `cuts` with clip scenes inside a hook line break clips.py (ffmpeg trim error).
 - footage_share: 85.8 % (655.3 of 763.8 s), 135 clip blocks, 0 missing.
+
+## 2026-12-23 (Wed) — LONG run, episode 037 Sheng Thao verdict
+- Case: Thao CONVICTED 6/6 Dec 22 (N.D. Cal.). Backlog 042 → built. Title "Sheng Thao: Oakland's Ex-Mayor CONVICTED, $95K Paid to Her Partner" (66). Fact-check: 32 fixes applied (23 script / 5 Shorts / 4 packaging).
+- Relays: TTS long ≈ 2 h 10 min (voice sworn, no Kokoro; build needs `pip install soundfile numpy pillow scipy` even when vo/ exists). Footage waves A–C ~1.5 h, wave D ~5 h (late). IMG relay FAILED twice (sd-cli RAM) → no AI plates; thumbs from PD portrait + DOJ docs.
+- Build lesson: clips pool must only contain files on disk — add missing files to skip.json (footage still arriving) or Shorts get dark clip frames. Never `pkill make.sh` while another make.sh run starts; leftovers broke a Shorts build (video.clips.mp4 re-open error). Wipe sN/* files (keep vo/) before rebuilding Shorts.
+- QA: 1st long build (93 clips for 130 blocks) FAILED finalize: repeat_share 28.9 % (>15) + frame 0 black → rebuilt with 114 clips; timeline.py first block now starts at t=0 (frame 0 = hook). finalize 1440p ≈ 90 min on this sandbox.
+- Shorts: S2 trailer failed variety (one 11-s clip held under a 13-s line; fixed with `cuts` mid-line second clip, clip from=0). S1/S3 WARN only.
+- Thumbnails: face is a calm/smiling PD official headshot (EMOTION FIRST not met; no lawful emotional photo).

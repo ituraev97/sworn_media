@@ -1,0 +1,59 @@
+{
+ "title": "\"$100 Million Dollars Richer\": Text in Ex-Mayor's Indictment #shorts",
+ "template": "document-led (indictment text)",
+ "lines": [
+  {
+   "say": "“So we may go to jail. But we are one hundred million dollars richer.” A text quoted in the indictment of Oakland's former mayor, Sheng Thao.",
+   "tone": "hype",
+   "show": "“So we may go to jail... But we are $100 million dollars richer.” A text quoted in the indictment of Oakland's former mayor, Sheng Thao.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_jail.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · PARAGRAPH 25",
+    "number": "$100 MILLION",
+    "label": "TEXT QUOTED BY PROSECUTORS"
+   }
+  },
+  {
+   "say": "Ten days after the election, the indictment says, a businessman sent it to Andy Duong.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/4nuqEQ7lyTM_1.mp4",
+    "from": 3.0,
+    "label": "Source: KPIX | · video posted Jan 17, 2025"
+   }
+  },
+  {
+   "say": "Duong replied, the indictment says: “Money buys everything.”",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/LWdZPQqof1A_1.mp4",
+    "from": 3.0,
+    "label": "Source: KPIX | · video posted Jan 17, 2025"
+   }
+  },
+  {
+   "say": "On December twenty-second, a federal jury convicted Thao on all six counts. Andy Duong was convicted on all seven.",
+   "tone": "normal",
+   "show": "On December 22, a federal jury convicted Thao on all 6 counts. Andy Duong was convicted on all 7.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/98GqdCuBP-E_1.mp4",
+    "from": 3.0,
+    "label": "Source: KPIX | · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "Full case on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

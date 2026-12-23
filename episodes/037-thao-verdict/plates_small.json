@@ -1,0 +1,25 @@
+[
+ {
+  "name": "plate_A.png",
+  "prompt": "same person, keep the exact same face and the exact same facial expression, re-lit with harsh red and blue police light rim on both sides, dark federal courthouse corridor behind, deep shadows, gritty high contrast, cinematic photo, sharp",
+  "w": 768,
+  "h": 432,
+  "seed": 31,
+  "ref": "img/face_thao_pd.jpg"
+ },
+ {
+  "name": "plate_B.png",
+  "prompt": "cinematic photo, plain brown envelope stuffed with hundred-dollar bills on a dark wooden desk, single harsh spotlight, cold blue shadows, smoke haze, no text, no people, high detail",
+  "w": 768,
+  "h": 432,
+  "seed": 32
+ },
+ {
+  "name": "plate_C.png",
+  "prompt": "same person, keep the exact same face and the exact same facial expression, cold cyan rim light from the left, dark smoky background, half of the face in deep shadow, tight crop, cinematic photo, sharp",
+  "w": 768,
+  "h": 432,
+  "seed": 33,
+  "ref": "img/face_thao_pd.jpg"
+ }
+]

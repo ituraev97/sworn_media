@@ -1,0 +1,49 @@
+{
+ "title": "\"The Deal Is the Deal\": Quoted in Oakland Indictment #shorts",
+ "template": "quote-led (indictment paragraph 49)",
+ "lines": [
+  {
+   "say": "“The deal is the deal.” That is what the indictment says David Duong said at a recorded meeting, on November twenty-eighth, twenty twenty-three.",
+   "tone": "hype",
+   "show": "“The deal is the deal.” That is what the indictment says David Duong said at a recorded meeting, on November 28, 2023.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_deal.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · PARAGRAPH 49",
+    "number": "\"THE DEAL IS THE DEAL\"",
+    "label": "RECORDED BOARD MEETING"
+   }
+  },
+  {
+   "say": "The indictment describes the deal as official help from Oakland's mayor in exchange for payments to her partner and a negative mailer campaign.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/c197sggCYNc_1.mp4",
+    "from": 3.0,
+    "label": "Source: KPIX | · video posted Jan 17, 2025"
+   }
+  },
+  {
+   "say": "Federal agents raided in June twenty twenty-four. On December twenty-second, a jury convicted all four defendants.",
+   "tone": "normal",
+   "show": "Federal agents raided in June 2024. On December 22, a jury convicted all 4 defendants.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/6ZZxKfaDmnI_1.mp4",
+    "from": 3.0,
+    "label": "Source: KTVU · video posted Jun 21, 2024"
+   }
+  },
+  {
+   "say": "Was the verdict the right call? Tell us in the comments.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}
