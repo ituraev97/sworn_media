@@ -1,4 +1,4 @@
-# Ideas for today — 2026-12-22
+# Ideas for today — 2026-12-23
 
 Written automatically by the analytics dashboard. Verdict: Лонги с крупной суммой и беглецом выстреливают (aJHMXNa4Jp4 Emylee Thai 1 019 просм., score 19.98; TwKwSIpXuT8 Backward Hat 309, 6.06), остальные 10–125 при медиане 51; Shorts с «запросили vs дали» — до 1 151.
 
