@@ -1,0 +1,50 @@
+{
+ "title": "Henyard Indicted: 11 Counts, a \"Glam Squad,\" a Vegas Trip #shorts",
+ "template": "number reveal (DOJ release, trailer)",
+ "lines": [
+  {
+   "say": "Eleven counts. A former Illinois mayor, arrested in Atlanta.",
+   "tone": "hype",
+   "show": "11 counts. A former Illinois mayor, arrested in Atlanta.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_rel.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT UNSEALED · DEC. 15, 2026",
+    "number": "11 COUNTS",
+    "label": "U.S. v. HENYARD · N.D. ILL."
+   }
+  },
+  {
+   "say": "Tiffany Henyard, the former mayor of Dolton, is charged with conspiracy and theft of government funds. The indictment alleges public money went to trips to Las Vegas, Portland, and New York. A Glam Squad. Car payments. And a ten-thousand-dollar donation to her foundation.",
+   "tone": "normal",
+   "show": "Tiffany Henyard, the former mayor of Dolton, is charged with conspiracy and theft of government funds. The indictment alleges public money went to trips to Las Vegas, Portland, and New York. A Glam Squad. Car payments. And a $10,000 donation to her foundation.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/91vnfbv3DPg_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 Chicago · video posted Dec 18, 2026"
+   }
+  },
+  {
+   "say": "The maximums on paper add up to one hundred five years. Any sentence would be set by a judge. She is presumed innocent. Next court date, Chicago, January fifth.",
+   "tone": "normal",
+   "show": "The maximums on paper add up to 105 years. Any sentence would be set by a judge. She is presumed innocent. Next court date, Chicago, January 5.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/NFNMllUgpe4_1.mp4",
+    "from": 0.0,
+    "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+   }
+  },
+  {
+   "say": "Full story on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

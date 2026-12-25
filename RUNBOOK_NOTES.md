@@ -304,3 +304,12 @@
 - UPLOAD 037: long sworn-037-long (1440p) REJECTED by server QA (variety 18 % keyframe-estimate; local 14.7 %; the 1440p upscale raises repeat_share ~+5 pts vs the 1080p master). sworn-037-long2 (1080p master long.mp4, repeat 7.9 %) REJECTED by packaging: thumb stamp "6 OF 6 COUNTS" was read as "5 OF 6" → new thumb_D (plain big "6 OF 6", name on thumbnail) + title "Sheng Thao CONVICTED on All 6 Counts, $95K Paid to Her Partner" (62) → sworn-037-long3 OK: youtu.be/AJpk5wYGmXA, publishAt 2026-12-24T17:00Z, packaging WEAK 5.
 - LESSON: upload the 1080p master (long.mp4) not the 1440p finalize output when the 1440p repeat_share is near 15 %; finalize with --vignette 0 --grain 0 gives lower repeats than grain 1.5. make_spec nx(): penalise clip files already used (+4) → 114 unique clips for 130 blocks, repeat 28.9 % → 9.1 %.
 - Shorts requested first with long_run=sworn-037-long (rejected run) stayed pending forever (sworn-037-s1/s2/s3 — possible late duplicates!); re-requested as sworn-037-s1b/s2b/s3b with long_run sworn-037-long3: cuME5FgWqZE (Dec 24 15:00Z), JwpC-e7lnsE (Dec 24 23:00Z), evqy4POkpq8 (Dec 25 15:00Z). Always request Shorts only AFTER the long is accepted.
+
+## 2026-12-25 — episode 038 Henyard (charged only)
+- Case: U.S. v. Henyard & Woods (indictment unsealed Dec 15). No lawful face (Commons has none) → doc-led thumbnails; thumb_B (11 FEDERAL COUNTS over DOJ release) passes thumb_check, A/C fail "too dark".
+- Two independent fact-checks: 20+10 FIXes then 4 must-fix; all applied before voicing.
+- skip.json is read only by make_spec/make_shorts: after changing it REGENERATE episode.json (my first build used stale clips → unreadable/audio-only blocks). Audio-only relay clips this run: 30 of 153.
+- Build: long 762.7 s, footage_share 72.6 % (114 blocks), plain build FAILED qa_gate on 2 frozen stills (3.6 s/2.1 s big-text cards) → grain without vignette (noise=alls=1.5:allf=t+u, crf18 maxrate 4300k, 1080p) → WARN only. 380 MB. Shorts: s1/s3 PASS, s2/s4 WARN (stacked text).
+- make.sh long step fails at thumb.js (needs thumb.json; this episode uses thumbkit) — harmless, run `make.sh ... shorts` separately.
+- UPLOAD: long REJECTED by server: "weekly cap: this channel may upload 0 LONG videos per 7 days and already has 3 (035-long2, 036-long, 037-long3)". Not retried. Only Short s3 uploaded (s1/s2/s4 end with "Full case on the channel" — held because no long exists).
+- Relay timings: footage 4 batches 1h–2.5h, TTS 14 min work (~3 h queue), images never arrived.

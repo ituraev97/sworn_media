@@ -1,0 +1,50 @@
+{
+ "title": "Township Car AND Car Checks? $40,891, Indictment Says #shorts",
+ "template": "document-led (indictment paragraph 31)",
+ "lines": [
+  {
+   "say": "Forty thousand eight hundred ninety-one dollars, for car expenses she never had. That is what the indictment says.",
+   "tone": "hype",
+   "show": "$40,891, for car expenses she never had. That is what the indictment says.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_car.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · PARAGRAPH 31",
+    "number": "$40,891",
+    "label": "VEHICLE PAYMENTS · ALLEGED"
+   }
+  },
+  {
+   "say": "Thornton Township bought two SUVs for former supervisor Tiffany Henyard, the indictment says. And paid her about eleven hundred dollars a month for vehicle expenses she never incurred.",
+   "tone": "normal",
+   "show": "Thornton Township bought two SUVs for former supervisor Tiffany Henyard, the indictment says. And paid her about $1,100 a month for vehicle expenses she never incurred.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Esqu1h3gQ4g_1.mp4",
+    "from": 3.0,
+    "label": "Source: FOX 32 Chicago · video posted Jun 4, 2024"
+   }
+  },
+  {
+   "say": "The indictment says township policy allowed a township car or a stipend, not both. Three theft counts cover the payments from twenty twenty-two through twenty twenty-four. She is presumed innocent.",
+   "tone": "normal",
+   "show": "The indictment says township policy allowed a township car or a stipend, not both. Three theft counts cover the payments from 2022 through 2024. She is presumed innocent.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/KQ3JLCJHJrw_1.mp4",
+    "from": 3.0,
+    "label": "Source: ABC7 Chicago · video posted Jan 29, 2025"
+   }
+  },
+  {
+   "say": "Full case on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

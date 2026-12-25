@@ -1,0 +1,362 @@
+[
+ {
+  "name": "O_ldQ6kK_YQ_2",
+  "src": "O_ldQ6kK_YQ",
+  "start": "3:36",
+  "end": "3:47",
+  "outlet": "NBC Chicago",
+  "date": "2024-08-08",
+  "grp": "MAYOR"
+ },
+ {
+  "name": "kIPWMig4XJ4_2",
+  "src": "kIPWMig4XJ4",
+  "start": "1:09",
+  "end": "1:20",
+  "outlet": "NBC Chicago",
+  "date": "2024-11-07",
+  "grp": "MAYOR"
+ },
+ {
+  "name": "r4JmjsBSFOE_2",
+  "src": "r4JmjsBSFOE",
+  "start": "1:10",
+  "end": "1:21",
+  "outlet": "NBC Chicago",
+  "date": "2024-10-08",
+  "grp": "MAYOR"
+ },
+ {
+  "name": "KQ3JLCJHJrw_2",
+  "src": "KQ3JLCJHJrw",
+  "start": "1:19",
+  "end": "1:30",
+  "outlet": "ABC7 Chicago",
+  "date": "2025-01-29",
+  "grp": "MAYOR"
+ },
+ {
+  "name": "FHiVvogZ6nE_2",
+  "src": "FHiVvogZ6nE",
+  "start": "1:26",
+  "end": "1:37",
+  "outlet": "NBC News",
+  "date": "2025-01-30",
+  "grp": "MAYOR"
+ },
+ {
+  "name": "X-OxnQ4fqHA_2",
+  "src": "X-OxnQ4fqHA",
+  "start": "1:06",
+  "end": "1:17",
+  "outlet": "ABC7 Chicago",
+  "date": "2024-12-18",
+  "grp": "MAYOR"
+ },
+ {
+  "name": "E3SyfbsfThk_2",
+  "src": "E3SyfbsfThk",
+  "start": "1:09",
+  "end": "1:20",
+  "outlet": "ABC7 Chicago",
+  "date": "2024-05-31",
+  "grp": "MAYOR"
+ },
+ {
+  "name": "Ay4dFQPWxoY_2",
+  "src": "Ay4dFQPWxoY",
+  "start": "2:02",
+  "end": "2:13",
+  "outlet": "NBC Chicago",
+  "date": "2024-06-01",
+  "grp": "MAYOR"
+ },
+ {
+  "name": "E69NDgIVbNI_2",
+  "src": "E69NDgIVbNI",
+  "start": "2:04",
+  "end": "2:15",
+  "outlet": "NBC Chicago",
+  "date": "2024-05-30",
+  "grp": "MAYOR"
+ },
+ {
+  "name": "iM04_LCkpYU_2",
+  "src": "iM04_LCkpYU",
+  "start": "1:06",
+  "end": "1:17",
+  "outlet": "FOX 32 Chicago",
+  "date": "2024-12-03",
+  "grp": "MAYOR"
+ },
+ {
+  "name": "GVhvjB1Y1qc_1",
+  "src": "GVhvjB1Y1qc",
+  "start": "0:29",
+  "end": "0:40",
+  "outlet": "CBS Chicago",
+  "date": "2025-03-04",
+  "grp": "PROBE"
+ },
+ {
+  "name": "O_bdOPzg_bc_1",
+  "src": "O_bdOPzg_bc",
+  "start": "0:30",
+  "end": "0:41",
+  "outlet": "CBS Chicago",
+  "date": "2024-08-09",
+  "grp": "PROBE"
+ },
+ {
+  "name": "jV1_FnOTUGU_1",
+  "src": "jV1_FnOTUGU",
+  "start": "0:34",
+  "end": "0:45",
+  "outlet": "CBS Chicago",
+  "date": "2025-04-23",
+  "grp": "PROBE"
+ },
+ {
+  "name": "7uDJLGQI1RA_1",
+  "src": "7uDJLGQI1RA",
+  "start": "0:24",
+  "end": "0:35",
+  "outlet": "FOX 32 Chicago",
+  "date": "2024-04-19",
+  "grp": "PROBE"
+ },
+ {
+  "name": "J_RGInpWK0k_1",
+  "src": "J_RGInpWK0k",
+  "start": "0:34",
+  "end": "0:45",
+  "outlet": "FOX 32 Chicago",
+  "date": "2024-05-02",
+  "grp": "PROBE"
+ },
+ {
+  "name": "-bWJrDM1OIM_1",
+  "src": "-bWJrDM1OIM",
+  "start": "0:34",
+  "end": "0:45",
+  "outlet": "WGN News",
+  "date": "2025-03-01",
+  "grp": "PROBE"
+ },
+ {
+  "name": "HYK2W3h_hms_1",
+  "src": "HYK2W3h_hms",
+  "start": "0:31",
+  "end": "0:42",
+  "outlet": "FOX 32 Chicago",
+  "date": "2025-01-28",
+  "grp": "PROBE"
+ },
+ {
+  "name": "PVBH0sFgksw_1",
+  "src": "PVBH0sFgksw",
+  "start": "0:31",
+  "end": "0:42",
+  "outlet": "ABC7 Chicago",
+  "date": "2025-01-28",
+  "grp": "PROBE"
+ },
+ {
+  "name": "QSW9poxTCz4_1",
+  "src": "QSW9poxTCz4",
+  "start": "0:36",
+  "end": "0:47",
+  "outlet": "WGN News",
+  "date": "2025-01-28",
+  "grp": "PROBE"
+ },
+ {
+  "name": "Xchmmlo7KI4_1",
+  "src": "Xchmmlo7KI4",
+  "start": "0:50",
+  "end": "1:01",
+  "outlet": "NBC Chicago",
+  "date": "2025-01-28",
+  "grp": "PROBE"
+ },
+ {
+  "name": "IOsww_BtcxU_1",
+  "src": "IOsww_BtcxU",
+  "start": "0:49",
+  "end": "1:00",
+  "outlet": "NBC Chicago",
+  "date": "2024-08-09",
+  "grp": "PROBE"
+ },
+ {
+  "name": "zRSpztHS-jY_1",
+  "src": "zRSpztHS-jY",
+  "start": "0:31",
+  "end": "0:42",
+  "outlet": "ABC7 Chicago",
+  "date": "2024-04-09",
+  "grp": "PROBE"
+ },
+ {
+  "name": "aaprqrKKsvs_1",
+  "src": "aaprqrKKsvs",
+  "start": "0:32",
+  "end": "0:43",
+  "outlet": "ABC7 Chicago",
+  "date": "2024-04-09",
+  "grp": "PROBE"
+ },
+ {
+  "name": "EVhV8aLpjQ4_1",
+  "src": "EVhV8aLpjQ4",
+  "start": "0:31",
+  "end": "0:42",
+  "outlet": "ABC7 Chicago",
+  "date": "2024-02-23",
+  "grp": "PROBE"
+ },
+ {
+  "name": "Od7I_8LlOnI_1",
+  "src": "Od7I_8LlOnI",
+  "start": "0:36",
+  "end": "0:47",
+  "outlet": "FOX 32 Chicago",
+  "date": "2024-02-23",
+  "grp": "PROBE"
+ },
+ {
+  "name": "m1IhbEx4CBA_1",
+  "src": "m1IhbEx4CBA",
+  "start": "0:32",
+  "end": "0:43",
+  "outlet": "ABC7 Chicago",
+  "date": "2024-02-23",
+  "grp": "PROBE"
+ },
+ {
+  "name": "tLPJHyQjzKs_1",
+  "src": "tLPJHyQjzKs",
+  "start": "0:33",
+  "end": "0:44",
+  "outlet": "NBC Chicago",
+  "date": "2024-04-10",
+  "grp": "PROBE"
+ },
+ {
+  "name": "LC47ai0X9jI_1",
+  "src": "LC47ai0X9jI",
+  "start": "0:32",
+  "end": "0:43",
+  "outlet": "WGN News",
+  "date": "2026-02-11",
+  "grp": "PROBE"
+ },
+ {
+  "name": "aVjVSEGpkY4_1",
+  "src": "aVjVSEGpkY4",
+  "start": "0:26",
+  "end": "0:37",
+  "outlet": "NBC Chicago",
+  "date": "2025-01-27",
+  "grp": "PROBE"
+ },
+ {
+  "name": "vYWhLrllUJA_1",
+  "src": "vYWhLrllUJA",
+  "start": "0:31",
+  "end": "0:42",
+  "outlet": "FOX 32 Chicago",
+  "date": "2024-10-24",
+  "grp": "PROBE"
+ },
+ {
+  "name": "NnpxqVB_BrI_1",
+  "src": "NnpxqVB_BrI",
+  "start": "0:30",
+  "end": "0:41",
+  "outlet": "One America News Network",
+  "date": "2025-01-28",
+  "grp": "PROBE"
+ },
+ {
+  "name": "GVhvjB1Y1qc_2",
+  "src": "GVhvjB1Y1qc",
+  "start": "1:12",
+  "end": "1:23",
+  "outlet": "CBS Chicago",
+  "date": "2025-03-04",
+  "grp": "PROBE"
+ },
+ {
+  "name": "O_bdOPzg_bc_2",
+  "src": "O_bdOPzg_bc",
+  "start": "1:15",
+  "end": "1:26",
+  "outlet": "CBS Chicago",
+  "date": "2024-08-09",
+  "grp": "PROBE"
+ },
+ {
+  "name": "jV1_FnOTUGU_2",
+  "src": "jV1_FnOTUGU",
+  "start": "1:24",
+  "end": "1:35",
+  "outlet": "CBS Chicago",
+  "date": "2025-04-23",
+  "grp": "PROBE"
+ },
+ {
+  "name": "7uDJLGQI1RA_2",
+  "src": "7uDJLGQI1RA",
+  "start": "0:55",
+  "end": "1:06",
+  "outlet": "FOX 32 Chicago",
+  "date": "2024-04-19",
+  "grp": "PROBE"
+ },
+ {
+  "name": "J_RGInpWK0k_2",
+  "src": "J_RGInpWK0k",
+  "start": "1:24",
+  "end": "1:35",
+  "outlet": "FOX 32 Chicago",
+  "date": "2024-05-02",
+  "grp": "PROBE"
+ },
+ {
+  "name": "-bWJrDM1OIM_2",
+  "src": "-bWJrDM1OIM",
+  "start": "1:26",
+  "end": "1:37",
+  "outlet": "WGN News",
+  "date": "2025-03-01",
+  "grp": "PROBE"
+ },
+ {
+  "name": "HYK2W3h_hms_2",
+  "src": "HYK2W3h_hms",
+  "start": "1:17",
+  "end": "1:28",
+  "outlet": "FOX 32 Chicago",
+  "date": "2025-01-28",
+  "grp": "PROBE"
+ },
+ {
+  "name": "PVBH0sFgksw_2",
+  "src": "PVBH0sFgksw",
+  "start": "1:18",
+  "end": "1:29",
+  "outlet": "ABC7 Chicago",
+  "date": "2025-01-28",
+  "grp": "PROBE"
+ },
+ {
+  "name": "QSW9poxTCz4_2",
+  "src": "QSW9poxTCz4",
+  "start": "1:32",
+  "end": "1:43",
+  "outlet": "WGN News",
+  "date": "2025-01-28",
+  "grp": "PROBE"
+ }
+]

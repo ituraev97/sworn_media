@@ -1,0 +1,49 @@
+{
+ "title": "Indictment: $1,205 in Show Tickets on a Dolton Card #shorts",
+ "template": "document-led (indictment paragraph 14)",
+ "lines": [
+  {
+   "say": "One thousand two hundred five dollars. For Jabba-wokeez tickets, on a village credit card, the indictment says.",
+   "tone": "hype",
+   "show": "$1,205. For Jabbawockeez tickets, on a village credit card, the indictment says.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_vegas.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · PARAGRAPHS 14, 41(c)",
+    "number": "$1,205",
+    "label": "DOLTON CREDIT CARD · ALLEGED"
+   }
+  },
+  {
+   "say": "It says former Dolton mayor Tiffany Henyard had her assistant buy ten tickets to a dance show in Las Vegas in May twenty twenty-three. The next day, about nine tickets to a magic show.",
+   "tone": "normal",
+   "show": "It says former Dolton mayor Tiffany Henyard had her assistant buy 10 tickets to a dance show in Las Vegas in May 2023. The next day, about 9 tickets to a magic show.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Yutagqj821g_1.mp4",
+    "from": 3.0,
+    "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+   }
+  },
+  {
+   "say": "She was there for a shopping center conference. The indictment says it served no legitimate purpose for Thornton Township. Those are allegations. She is presumed innocent.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/_zod4B79XZ0_1.mp4",
+    "from": 3.0,
+    "label": "Source: Atlanta News First · video posted Dec 16, 2026"
+   }
+  },
+  {
+   "say": "What do you think a jury should hear? Tell us in the comments.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}

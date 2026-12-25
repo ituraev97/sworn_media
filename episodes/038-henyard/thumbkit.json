@@ -1,0 +1,137 @@
+[
+ {
+  "out": "thumb_A.jpg",
+  "layout": "split",
+  "split": 0.42,
+  "left": {
+   "color": "#0E1A33"
+  },
+  "right": {
+   "doc": "img/i_glam.jpg",
+   "doc_top": 150,
+   "zoom": 1.0,
+   "highlights": [
+    [
+     100,
+     500,
+     1500,
+     70
+    ]
+   ]
+  },
+  "overlays": [
+   {
+    "type": "tag",
+    "text": "INDICTED"
+   },
+   {
+    "type": "bignum",
+    "text": "$8,822",
+    "sub": "ALLEGED \"GLAM SQUAD\"",
+    "xy": [
+     40,
+     110
+    ],
+    "size": 200
+   }
+  ],
+  "text_area": [
+   40,
+   520,
+   1200,
+   190
+  ],
+  "line1": "EX-MAYOR HENYARD",
+  "line2": "NOT CONVICTED"
+ },
+ {
+  "out": "thumb_B.jpg",
+  "layout": "split",
+  "split": 0.42,
+  "left": {
+   "color": "#3A0B12"
+  },
+  "right": {
+   "doc": "img/doj_release.jpg",
+   "doc_top": 60,
+   "zoom": 1.0,
+   "highlights": [
+    [
+     100,
+     100,
+     1500,
+     300
+    ]
+   ]
+  },
+  "overlays": [
+   {
+    "type": "tag",
+    "text": "FEDS: INDICTED"
+   },
+   {
+    "type": "bignum",
+    "text": "11",
+    "sub": "FEDERAL COUNTS",
+    "xy": [
+     40,
+     100
+    ],
+    "size": 200
+   }
+  ],
+  "text_area": [
+   40,
+   560,
+   1200,
+   150
+  ],
+  "line1": "TIFFANY HENYARD",
+  "line2": "INDICTED"
+ },
+ {
+  "out": "thumb_C.jpg",
+  "layout": "split",
+  "split": 0.42,
+  "left": {
+   "color": "#0E1A33"
+  },
+  "right": {
+   "doc": "img/i_tix.jpg",
+   "doc_top": 100,
+   "zoom": 1.0,
+   "highlights": [
+    [
+     100,
+     235,
+     1500,
+     110
+    ]
+   ]
+  },
+  "overlays": [
+   {
+    "type": "tag",
+    "text": "INDICTMENT SAYS"
+   },
+   {
+    "type": "bignum",
+    "text": "$1,205",
+    "sub": "SHOW TICKETS",
+    "xy": [
+     40,
+     110
+    ],
+    "size": 200
+   }
+  ],
+  "text_area": [
+   40,
+   520,
+   1200,
+   190
+  ],
+  "line1": "HENYARD: VEGAS",
+  "line2": "ALLEGED"
+ }
+]

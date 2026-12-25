@@ -1,0 +1,362 @@
+[
+ {
+  "name": "91vnfbv3DPg_1",
+  "src": "91vnfbv3DPg",
+  "start": "0:31",
+  "end": "0:42",
+  "outlet": "ABC7 Chicago",
+  "date": "2026-12-18",
+  "grp": "ARREST"
+ },
+ {
+  "name": "tjJ21662d4Q_1",
+  "src": "tjJ21662d4Q",
+  "start": "0:26",
+  "end": "0:37",
+  "outlet": "ABC7 Chicago",
+  "date": "2026-12-22",
+  "grp": "ARREST"
+ },
+ {
+  "name": "OpzJavRNTng_1",
+  "src": "OpzJavRNTng",
+  "start": "0:25",
+  "end": "0:36",
+  "outlet": "CBS Chicago",
+  "date": "2026-12-15",
+  "grp": "ARREST"
+ },
+ {
+  "name": "70S7pes-Zlg_1",
+  "src": "70S7pes-Zlg",
+  "start": "0:30",
+  "end": "0:41",
+  "outlet": "FOX 32 Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "NFNMllUgpe4_1",
+  "src": "NFNMllUgpe4",
+  "start": "0:30",
+  "end": "0:41",
+  "outlet": "FOX 32 Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "Yutagqj821g_1",
+  "src": "Yutagqj821g",
+  "start": "1:00",
+  "end": "1:11",
+  "outlet": "FOX 32 Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "ptSX_IQQGmE_1",
+  "src": "ptSX_IQQGmE",
+  "start": "0:48",
+  "end": "0:59",
+  "outlet": "FOX 32 Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "2f00EfN7L84_1",
+  "src": "2f00EfN7L84",
+  "start": "0:30",
+  "end": "0:41",
+  "outlet": "NBC Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "OXzvP3n2d8o_1",
+  "src": "OXzvP3n2d8o",
+  "start": "0:27",
+  "end": "0:38",
+  "outlet": "NBC Chicago",
+  "date": "2026-12-17",
+  "grp": "ARREST"
+ },
+ {
+  "name": "baooUWrFRvA_1",
+  "src": "baooUWrFRvA",
+  "start": "0:29",
+  "end": "0:40",
+  "outlet": "CBS Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "-NZ53uT1FWw_1",
+  "src": "-NZ53uT1FWw",
+  "start": "0:30",
+  "end": "0:41",
+  "outlet": "WGN News",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "-WFjCND61Sw_1",
+  "src": "-WFjCND61Sw",
+  "start": "0:26",
+  "end": "0:37",
+  "outlet": "WGN News",
+  "date": "2026-12-15",
+  "grp": "ARREST"
+ },
+ {
+  "name": "S3Sqk-q6gO8_1",
+  "src": "S3Sqk-q6gO8",
+  "start": "0:29",
+  "end": "0:40",
+  "outlet": "WGN News",
+  "date": "2026-12-15",
+  "grp": "ARREST"
+ },
+ {
+  "name": "VKoEBtBBdSU_1",
+  "src": "VKoEBtBBdSU",
+  "start": "0:30",
+  "end": "0:41",
+  "outlet": "WGN News",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "fkF6GQUWdkU_1",
+  "src": "fkF6GQUWdkU",
+  "start": "0:26",
+  "end": "0:37",
+  "outlet": "WGN News",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "H8gmInfFF38_1",
+  "src": "H8gmInfFF38",
+  "start": "0:34",
+  "end": "0:45",
+  "outlet": "WGN News",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "8TDJK_JQ1D0_1",
+  "src": "8TDJK_JQ1D0",
+  "start": "0:27",
+  "end": "0:38",
+  "outlet": "The Root",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "_0zyJVQ_ahk_1",
+  "src": "_0zyJVQ_ahk",
+  "start": "0:30",
+  "end": "0:41",
+  "outlet": "Atlanta News First",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "_zod4B79XZ0_1",
+  "src": "_zod4B79XZ0",
+  "start": "0:29",
+  "end": "0:40",
+  "outlet": "Atlanta News First",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "4heK7G2g2VM_1",
+  "src": "4heK7G2g2VM",
+  "start": "0:27",
+  "end": "0:38",
+  "outlet": "Courier Georgia",
+  "date": "2026-12-24",
+  "grp": "ARREST"
+ },
+ {
+  "name": "CujnUFtE7DI_1",
+  "src": "CujnUFtE7DI",
+  "start": "0:33",
+  "end": "0:44",
+  "outlet": "HOTSPOTATL",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "91vnfbv3DPg_2",
+  "src": "91vnfbv3DPg",
+  "start": "1:18",
+  "end": "1:29",
+  "outlet": "ABC7 Chicago",
+  "date": "2026-12-18",
+  "grp": "ARREST"
+ },
+ {
+  "name": "tjJ21662d4Q_2",
+  "src": "tjJ21662d4Q",
+  "start": "1:01",
+  "end": "1:12",
+  "outlet": "ABC7 Chicago",
+  "date": "2026-12-22",
+  "grp": "ARREST"
+ },
+ {
+  "name": "OpzJavRNTng_2",
+  "src": "OpzJavRNTng",
+  "start": "1:00",
+  "end": "1:11",
+  "outlet": "CBS Chicago",
+  "date": "2026-12-15",
+  "grp": "ARREST"
+ },
+ {
+  "name": "70S7pes-Zlg_2",
+  "src": "70S7pes-Zlg",
+  "start": "1:14",
+  "end": "1:25",
+  "outlet": "FOX 32 Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "NFNMllUgpe4_2",
+  "src": "NFNMllUgpe4",
+  "start": "1:13",
+  "end": "1:24",
+  "outlet": "FOX 32 Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "Yutagqj821g_2",
+  "src": "Yutagqj821g",
+  "start": "2:45",
+  "end": "2:56",
+  "outlet": "FOX 32 Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "ptSX_IQQGmE_2",
+  "src": "ptSX_IQQGmE",
+  "start": "2:08",
+  "end": "2:19",
+  "outlet": "FOX 32 Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "2f00EfN7L84_2",
+  "src": "2f00EfN7L84",
+  "start": "1:14",
+  "end": "1:25",
+  "outlet": "NBC Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "OXzvP3n2d8o_2",
+  "src": "OXzvP3n2d8o",
+  "start": "1:04",
+  "end": "1:15",
+  "outlet": "NBC Chicago",
+  "date": "2026-12-17",
+  "grp": "ARREST"
+ },
+ {
+  "name": "baooUWrFRvA_2",
+  "src": "baooUWrFRvA",
+  "start": "1:10",
+  "end": "1:21",
+  "outlet": "CBS Chicago",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "-NZ53uT1FWw_2",
+  "src": "-NZ53uT1FWw",
+  "start": "1:16",
+  "end": "1:27",
+  "outlet": "WGN News",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "-WFjCND61Sw_2",
+  "src": "-WFjCND61Sw",
+  "start": "1:00",
+  "end": "1:11",
+  "outlet": "WGN News",
+  "date": "2026-12-15",
+  "grp": "ARREST"
+ },
+ {
+  "name": "S3Sqk-q6gO8_2",
+  "src": "S3Sqk-q6gO8",
+  "start": "1:10",
+  "end": "1:21",
+  "outlet": "WGN News",
+  "date": "2026-12-15",
+  "grp": "ARREST"
+ },
+ {
+  "name": "VKoEBtBBdSU_2",
+  "src": "VKoEBtBBdSU",
+  "start": "1:12",
+  "end": "1:23",
+  "outlet": "WGN News",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "fkF6GQUWdkU_2",
+  "src": "fkF6GQUWdkU",
+  "start": "1:01",
+  "end": "1:12",
+  "outlet": "WGN News",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "H8gmInfFF38_2",
+  "src": "H8gmInfFF38",
+  "start": "1:24",
+  "end": "1:35",
+  "outlet": "WGN News",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "8TDJK_JQ1D0_2",
+  "src": "8TDJK_JQ1D0",
+  "start": "1:06",
+  "end": "1:17",
+  "outlet": "The Root",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "_0zyJVQ_ahk_2",
+  "src": "_0zyJVQ_ahk",
+  "start": "1:13",
+  "end": "1:24",
+  "outlet": "Atlanta News First",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ },
+ {
+  "name": "_zod4B79XZ0_2",
+  "src": "_zod4B79XZ0",
+  "start": "1:10",
+  "end": "1:21",
+  "outlet": "Atlanta News First",
+  "date": "2026-12-16",
+  "grp": "ARREST"
+ }
+]

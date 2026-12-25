@@ -1,0 +1,1627 @@
+{
+ "label": "SWORN 038 · TIFFANY HENYARD, THE INDICTMENT",
+ "lines": [
+  {
+   "say": "Tuesday, December fifteenth, twenty twenty-six. Federal agents arrest a former mayor in Atlanta, Georgia.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Tuesday, December 15, 2026. Federal agents arrest a former mayor in Atlanta, Georgia.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/91vnfbv3DPg_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 Chicago · video posted Dec 18, 2026"
+   }
+  },
+  {
+   "say": "Tiffany Henyard. Until twenty twenty-five, the mayor of Dolton, Illinois, a village south of Chicago. Now she is charged, in federal court in Chicago, with conspiracy and theft of government funds.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Tiffany Henyard. Until 2025, the mayor of Dolton, Illinois, a village south of Chicago. Now she is charged, in federal court in Chicago, with conspiracy and theft of government funds.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/tjJ21662d4Q_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 Chicago · video posted Dec 22, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/70S7pes-Zlg_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/NFNMllUgpe4_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment accuses her of embezzling public money. Out-of-state trips. Monthly car payments. And three people it says she called the Glam Squad.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/Yutagqj821g_1.mp4",
+    "from": 0.0,
+    "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ptSX_IQQGmE_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "She has not been convicted of anything. The Justice Department says she is presumed innocent. Her lawyer says she looks forward to proving her innocence in court. This is what the indictment actually says.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/VKoEBtBBdSU_1.mp4",
+    "from": 0.0,
+    "label": "Source: WGN News · video posted Dec 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/8TDJK_JQ1D0_1.mp4",
+      "from": 0.0,
+      "label": "Source: The Root · video posted Dec 16, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/_0zyJVQ_ahk_1.mp4",
+      "from": 0.0,
+      "label": "Source: Atlanta News First · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "This is the case file. The indictment, line by line. The Justice Department's release. And the years of news coverage that came before it.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "title",
+    "kicker": "SWORN · CASE 038 · THE INDICTMENT",
+    "title": "The Mayor and the Glam Squad",
+    "sub": "United States v. Henyard and Woods · Northern District of Illinois · Charged, not convicted"
+   }
+  },
+  {
+   "say": "Chapter one. The Indictment.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter I. The Indictment",
+   "scene": {
+    "type": "clip",
+    "file": "footage/_zod4B79XZ0_1.mp4",
+    "from": 0.0,
+    "label": "CHAPTER I · THE INDICTMENT · Atlanta News First · video posted Dec 16, 2026"
+   }
+  },
+  {
+   "say": "The U.S. Attorney's Office in Chicago announced it on December fifteenth. Tiffany Henyard, who served as Mayor of Dolton and Supervisor of Thornton Township, has been indicted on federal criminal charges for allegedly embezzling government funds for her personal benefit.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The U.S. Attorney's Office in Chicago announced it on December 15. Tiffany Henyard, who served as Mayor of Dolton and Supervisor of Thornton Township, has been indicted on federal criminal charges for allegedly embezzling government funds for her personal benefit.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_release.jpg",
+    "pan": [
+     0.07,
+     0.13
+    ],
+    "hl": [
+     0.0,
+     0.2206,
+     1.0,
+     0.1385
+    ],
+    "kicker": "U.S. ATTORNEY · DEC. 15, 2026",
+    "title": "THE ANNOUNCEMENT",
+    "src": "U.S. Attorney's Office, N.D. Ill., release, Dec. 15, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/4heK7G2g2VM_1.mp4",
+      "from": 0.0,
+      "label": "Source: Courier Georgia · video posted Dec 24, 2026"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/CujnUFtE7DI_1.mp4",
+      "from": 0.0,
+      "label": "Source: HOTSPOTATL · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Henyard served as Dolton's elected mayor from twenty twenty-one to twenty twenty-five. She was the appointed supervisor of Thornton Township from twenty twenty-two to twenty twenty-five.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Henyard served as Dolton's elected mayor from 2021 to 2025. She was the appointed supervisor of Thornton Township from 2022 to 2025.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ZN5TKu22x9I_1.mp4",
+    "from": 0.0,
+    "label": "Source: FOX 32 Chicago · video posted Apr 3, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/kU96p98Mpt8_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Apr 2, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "She is charged with conspiracy and theft of government funds. So is her boyfriend, Kamal Woods, who was hired as a Thornton Township employee in twenty twenty-two. A separate indictment charges Woods alone with tax offenses.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "She is charged with conspiracy and theft of government funds. So is her boyfriend, Kamal Woods, who was hired as a Thornton Township employee in 2022. A separate indictment charges Woods alone with tax offenses.",
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_release.jpg",
+    "pan": [
+     0.246,
+     0.306
+    ],
+    "hl": [
+     0.0,
+     0.3805,
+     1.0,
+     0.1702
+    ],
+    "kicker": "U.S. ATTORNEY · DEC. 15, 2026",
+    "title": "THE CHARGES",
+    "src": "U.S. Attorney's Office, N.D. Ill., release, Dec. 15, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ogbuBcli_zY_1.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Apr 3, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment was filed on December tenth, under seal, before Judge Lindsay Jenkins. Eleven counts. Count one is a conspiracy, against both of them. Counts two through eleven are theft, and Henyard is named in every one. Woods is named in count five.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment was filed on December 10, under seal, before Judge Lindsay Jenkins. Eleven counts. Count one is a conspiracy, against both of them. Counts two through eleven are theft, and Henyard is named in every one. Woods is named in count five.",
+   "scene": {
+    "type": "doc",
+    "img": "img/i_cap.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0574,
+     1.0,
+     0.8852
+    ],
+    "kicker": "INDICTMENT · CASE 1:26-CR-00641",
+    "title": "THE CAPTION",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.7,
+     "scene": {
+      "type": "clip",
+      "file": "footage/f7-2QFyHsfI_1.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Apr 2, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The agencies behind it are the FBI, the Postal Inspection Service, IRS Criminal Investigation, and the Illinois Attorney General. U.S. Attorney Andrew Boo-tros said, quote, public funds exist to serve the people, not to enrich those entrusted to manage them. End quote.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The agencies behind it are the FBI, the Postal Inspection Service, IRS Criminal Investigation, and the Illinois Attorney General. U.S. Attorney Andrew Boutros said, quote, \"Public funds exist to serve the people, not to enrich those entrusted to manage them.\" End quote.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ardw64jM7DU_1.mp4",
+    "from": 0.0,
+    "label": "Source: NBC Chicago · video posted Jun 5, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Esqu1h3gQ4g_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Jun 4, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/kIPWMig4XJ4_1.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Nov 7, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The release carries the standard warning. An indictment is not evidence of guilt. The defendants are presumed innocent, and the government has the burden of proving guilt beyond a reasonable doubt.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/doj_release.jpg",
+    "pan": [
+     0.647,
+     0.707
+    ],
+    "hl": [
+     0.0,
+     0.7972,
+     1.0,
+     0.1386
+    ],
+    "kicker": "U.S. ATTORNEY · DEC. 15, 2026",
+    "title": "PRESUMED INNOCENT",
+    "src": "U.S. Attorney's Office, N.D. Ill., release, Dec. 15, 2026"
+   }
+  },
+  {
+   "say": "Here is the ceiling on paper. The conspiracy count carries up to five years. Each of the ten theft counts carries up to ten. Add them up, and the statutory maximum is one hundred five years. That is a legal limit, not a prediction. If there were a conviction, a judge would set the sentence, under federal law and advisory guidelines.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Here is the ceiling on paper. The conspiracy count carries up to 5 years. Each of the 10 theft counts carries up to 10. Add them up, and the statutory maximum is 105 years. That is a legal limit, not a prediction. If there were a conviction, a judge would set the sentence, under federal law and advisory guidelines.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/KQ3JLCJHJrw_1.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 Chicago · video posted Jan 29, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.2,
+     "scene": {
+      "type": "clip",
+      "file": "footage/X-OxnQ4fqHA_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Dec 18, 2024"
+     }
+    },
+    {
+     "at": 0.4,
+     "scene": {
+      "type": "clip",
+      "file": "footage/E3SyfbsfThk_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted May 31, 2024"
+     }
+    },
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Ay4dFQPWxoY_1.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Jun 1, 2024"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/iM04_LCkpYU_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Dec 3, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter two. The Glam Squad.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter II. The Glam Squad",
+   "scene": {
+    "type": "clip",
+    "file": "footage/5BZ5k1cvMvg_1.mp4",
+    "from": 0.0,
+    "label": "CHAPTER II · THE GLAM SQUAD · ABC7 Chicago · video posted Feb 1, 2025"
+   }
+  },
+  {
+   "say": "The indictment says Henyard referred to three people as, quote, the Glam Squad. Individual B did her hair. Individual C did her makeup. Individual D styled her wardrobe. The indictment does not name them.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The indictment says Henyard referred to three people as \"the Glam Squad.\" Individual B did her hair. Individual C did her makeup. Individual D styled her wardrobe. The indictment does not name them.",
+   "scene": {
+    "type": "doc",
+    "img": "img/i_ids.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.1166,
+     1.0,
+     0.7668
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 1(g)–(j)",
+    "title": "WHO WAS WHO",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/mgc3cZugFog_1.mp4",
+      "from": 0.0,
+      "label": "Source: WGN News · video posted Jul 12, 2024"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/8ONYuSjqFFA_1.mp4",
+      "from": 0.0,
+      "label": "Source: WGN News · video posted Mar 5, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Between November twenty twenty-two and March twenty twenty-three, the indictment says, Henyard told Keith Freeman to pay them with Thornton Township funds. The total, about eight thousand eight hundred twenty-two dollars. About six thousand nine hundred twenty-seven of it in January and February twenty twenty-three alone.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Between November 2022 and March 2023, the indictment says, Henyard told Keith Freeman to pay them with Thornton Township funds. The total, about $8,822. About $6,927 of it in January and February 2023 alone.",
+   "scene": {
+    "type": "doc",
+    "img": "img/i_glam.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0998,
+     1.0,
+     0.8004
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 33",
+    "title": "THE GLAM SQUAD PAYMENTS",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/FRR0E3kW_dY_1.mp4",
+      "from": 0.0,
+      "label": "Source: WGN News · video posted Apr 2, 2024"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/L5uz6-fo9fg_1.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Mar 14, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Eight thousand eight hundred twenty-two dollars. That is the number the indictment puts on the Glam Squad.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "$8,822. That is the number the indictment puts on the Glam Squad.",
+   "scene": {
+    "type": "stat",
+    "kicker": "INDICTMENT · PARAGRAPH 33",
+    "value": "$8,822",
+    "label": "paid to the \"Glam Squad\" from Thornton Township funds, Nov. 2022 – Mar. 2023, the indictment alleges",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   }
+  },
+  {
+   "say": "How was it paid? The indictment says Henyard had Freeman tell the three to invoice the township for, quote, professional services. It says that was to conceal what the money was for.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "How was it paid? The indictment says Henyard had Freeman tell the three to invoice the township for \"professional services.\" It says that was to conceal what the money was for.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/eBSTi_wUaV8_1.mp4",
+    "from": 0.0,
+    "label": "Source: NBC Chicago · video posted Nov 14, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/R988F2F4r7c_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Sep 13, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/PBKFzN1-iL8_1.mp4",
+      "from": 0.0,
+      "label": "Source: WGN News · video posted Apr 21, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And in April twenty twenty-three, the indictment says, Henyard caused her hairstylist to be hired by Thornton Township as an administrative assistant, and paid by the township, despite performing no work other than hair styling services for Henyard.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "And in April 2023, the indictment says, Henyard caused her hairstylist to be hired by Thornton Township as an administrative assistant, and paid by the township, despite performing no work other than hair styling services for Henyard.",
+   "scene": {
+    "type": "doc",
+    "img": "img/i_hair.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.1136,
+     1.0,
+     0.7728
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 35",
+    "title": "THE HIRE",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/u9mSXgeXtXg_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Apr 2, 2024"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/r4JmjsBSFOE_2.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Oct 8, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Count six covers it. The charge is that she embezzled, stole, or misapplied five thousand dollars or more of Thornton Township money, namely, public funds spent on her personal hair, makeup, and wardrobe styling.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Count six covers it. The charge is that she embezzled, stole, or misapplied $5,000 or more of Thornton Township money, namely, public funds spent on her personal hair, makeup, and wardrobe styling.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/GVhvjB1Y1qc_1.mp4",
+    "from": 0.0,
+    "label": "Source: CBS Chicago · video posted Mar 4, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/O_bdOPzg_bc_1.mp4",
+      "from": 0.0,
+      "label": "Source: CBS Chicago · video posted Aug 9, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/jV1_FnOTUGU_1.mp4",
+      "from": 0.0,
+      "label": "Source: CBS Chicago · video posted Apr 23, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter three. Vegas, Portland, New York.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter III. Vegas, Portland, New York",
+   "scene": {
+    "type": "clip",
+    "file": "footage/7uDJLGQI1RA_1.mp4",
+    "from": 0.0,
+    "label": "CHAPTER III · VEGAS, PORTLAND, NEW YORK · FOX 32 Chicago · video posted Apr 19, 2024"
+   }
+  },
+  {
+   "say": "The biggest part of the indictment is travel. Henyard, it says, had staff plan trips to out-of-state conferences that were not related to her duties. It says public funds paid for her first-class airfare, her hotel rooms, and her meals. And for airfare, hotels, and meals for her security detail and other officials.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/i_means.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0492,
+     1.0,
+     0.9016
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 3",
+    "title": "FOUR WAYS, THE INDICTMENT ALLEGES",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/J_RGInpWK0k_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted May 2, 2024"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/HYK2W3h_hms_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Jan 28, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And on top of the paid trips, the indictment says, Henyard and other officials collected a pre-tax per diem of six hundred dollars a day.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "And on top of the paid trips, the indictment says, Henyard and other officials collected a pre-tax per diem of $600 a day.",
+   "scene": {
+    "type": "doc",
+    "img": "img/i_perdiem.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0931,
+     1.0,
+     0.8138
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 6",
+    "title": "THE PER DIEM",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/PVBH0sFgksw_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Jan 28, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Trip one. Las Vegas, May twenty twenty-three, for a shopping center industry conference. The indictment says she did not attend significant portions of it. It says she appeared briefly, and had photographs taken, quote, to have proof that she attended.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Trip one. Las Vegas, May 2023, for a shopping center industry conference. The indictment says she did not attend significant portions of it. It says she appeared briefly, and had photographs taken, quote, \"to have proof that she attended.\"",
+   "scene": {
+    "type": "clip",
+    "file": "footage/QSW9poxTCz4_1.mp4",
+    "from": 0.0,
+    "label": "Source: WGN News · video posted Jan 28, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Xchmmlo7KI4_1.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Jan 28, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/IOsww_BtcxU_1.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Aug 9, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says on or about May twenty-second, Henyard had her assistant buy ten tickets to a Jabba-wokeez dance show with a Dolton credit card. Cost, about one thousand two hundred five dollars.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "The indictment says on or about May 22, Henyard had her assistant buy 10 tickets to a Jabbawockeez dance show with a Dolton credit card. Cost, about $1,205.",
+   "scene": {
+    "type": "doc",
+    "img": "img/i_tix.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.1022,
+     1.0,
+     0.7956
+    ],
+    "kicker": "INDICTMENT · PARAGRAPHS 14 AND 41(c)–(d)",
+    "title": "THE SHOW TICKETS",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/zRSpztHS-jY_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Apr 9, 2024"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/aaprqrKKsvs_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Apr 9, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The next day, it says, about nine tickets to a comedy, magic, and mind-reading show called The Mentalist. Same Dolton credit card. About six hundred seven dollars.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The next day, it says, about 9 tickets to a comedy, magic, and mind-reading show called The Mentalist. Same Dolton credit card. About $607.",
+   "scene": {
+    "type": "doc",
+    "img": "img/i_tix.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.1022,
+     1.0,
+     0.7956
+    ],
+    "kicker": "INDICTMENT · PARAGRAPHS 15 AND 41(c)–(d)",
+    "title": "THE MENTALIST TICKETS",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/EVhV8aLpjQ4_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Feb 23, 2024"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/m1IhbEx4CBA_1.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Feb 23, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Trip two. Portland, Oregon, in July twenty twenty-three. A conference called Her Voice. The indictment describes it as a prayer and revival conference. It says the group did not attend significant portions of it, and that Henyard had photographs taken during her brief appearances.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Trip two. Portland, Oregon, in July 2023. A conference called Her Voice. The indictment describes it as a prayer and revival conference. It says the group did not attend significant portions of it, and that Henyard had photographs taken during her brief appearances.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/aVjVSEGpkY4_1.mp4",
+    "from": 0.0,
+    "label": "Source: NBC Chicago · video posted Jan 27, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/vYWhLrllUJA_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Oct 24, 2024"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/NnpxqVB_BrI_1.mp4",
+      "from": 0.0,
+      "label": "Source: One America News Network · video posted Jan 28, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ZN5TKu22x9I_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Apr 3, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Trip three. New York City, October twenty twenty-three. A Tax Executives Institute conference. The indictment says that after the group arrived, they were told it was an exclusive event for tax professionals, and that Henyard was not eligible to attend.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Trip three. New York City, October 2023. A Tax Executives Institute conference. The indictment says that after the group arrived, they were told it was an exclusive event for tax professionals, and that Henyard was not eligible to attend.",
+   "scene": {
+    "type": "doc",
+    "img": "img/i_conf.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0597,
+     1.0,
+     0.8806
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 25",
+    "title": "THE TAX CONFERENCE",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/kU96p98Mpt8_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Apr 2, 2024"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ogbuBcli_zY_2.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Apr 3, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Then, the indictment says, Henyard and Freeman consulted a lawyer. The lawyer told them they could return to Illinois and repay the expenses, or attend another conference tied to municipal business. Instead, the indictment says, they caused the group to stay in New York City and complete the trip without any municipal purpose.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/i_conf.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0597,
+     1.0,
+     0.8806
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 25",
+    "title": "THE LAWYER'S ADVICE",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/f7-2QFyHsfI_2.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Apr 2, 2024"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ardw64jM7DU_2.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Jun 5, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The indictment says staff then searched the internet for other conferences in the area, and registered the group for one on quantum technology, with sessions on post-quantum cryptography.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "doc",
+    "img": "img/i_search.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0675,
+     1.0,
+     0.865
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 26",
+    "title": "A NEW CONFERENCE",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/kIPWMig4XJ4_2.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Nov 7, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Counts seven through eleven are the trips. Las Vegas. Portland, charged once for Dolton money and once for Thornton money. New York, charged the same two ways.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/KQ3JLCJHJrw_2.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 Chicago · video posted Jan 29, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/X-OxnQ4fqHA_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Dec 18, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter four. The Car and the Foundation.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter IV. The Car and the Foundation",
+   "scene": {
+    "type": "clip",
+    "file": "footage/E3SyfbsfThk_2.mp4",
+    "from": 0.0,
+    "label": "CHAPTER IV · THE CAR AND THE FOUNDATION · ABC7 Chicago · video posted May 31, 2024"
+   }
+  },
+  {
+   "say": "Then there is the car. The indictment says Thornton Township bought two SUVs on or about March twenty-third, twenty twenty-two. A Chevy Tahoe and a Ford Expedition. They were for Henyard's transportation as supervisor, and for her personal use, it says.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Then there is the car. The indictment says Thornton Township bought two SUVs on or about March 23, 2022. A Chevy Tahoe and a Ford Expedition. They were for Henyard's transportation as supervisor, and for her personal use, it says.",
+   "scene": {
+    "type": "doc",
+    "img": "img/i_suv.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.0891,
+     1.0,
+     0.8218
+    ],
+    "kicker": "INDICTMENT · PARAGRAPHS 30 AND 41(p)–(q)",
+    "title": "THE SUVs",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Ay4dFQPWxoY_2.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Jun 1, 2024"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/iM04_LCkpYU_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Dec 3, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And at the same time, the indictment says, she received a monthly stipend of about one thousand one hundred five dollars for vehicle expenses she never incurred. It says township policy let a supervisor choose a township car or a stipend for her own vehicle, not both.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "And at the same time, the indictment says, she received a monthly stipend of about $1,105 for vehicle expenses she never incurred. It says township policy let a supervisor choose a township car or a stipend for her own vehicle, not both.",
+   "scene": {
+    "type": "big",
+    "kicker": "INDICTMENT · PARAGRAPHS 1(r), 30",
+    "lines": [
+     "The indictment alleges:|a township car,|and a monthly stipend|for expenses she never incurred."
+    ],
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   }
+  },
+  {
+   "say": "The total, the indictment says, from April twenty twenty-two to April twenty twenty-five, was about forty thousand eight hundred ninety-one dollars. Counts two, three, and four cover the payments in twenty twenty-two, twenty twenty-three, and twenty twenty-four.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "The total, the indictment says, from April 2022 to April 2025, was about $40,891. Counts two, three, and four cover the payments in 2022, 2023, and 2024.",
+   "scene": {
+    "type": "stat",
+    "kicker": "INDICTMENT · PARAGRAPH 31",
+    "value": "$40,891",
+    "label": "in vehicle reimbursement payments, Apr. 2022 – Apr. 2025, the indictment alleges",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   }
+  },
+  {
+   "say": "The last set of allegations is about a charity. The Justice Department says Henyard and Woods operated a nonprofit called the Tiffany Henyard Cares Foundation. The Illinois Attorney General's charity bureau told it in April twenty twenty-four to stop soliciting donations, according to the Tribune, as quoted by Capitol Fax.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "The last set of allegations is about a charity. The Justice Department says Henyard and Woods operated a nonprofit called the Tiffany Henyard Cares Foundation. The Illinois Attorney General's charity bureau told it in April 2024 to stop soliciting donations, according to the Tribune, as quoted by Capitol Fax.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/91vnfbv3DPg_2.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 Chicago · video posted Dec 18, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/tjJ21662d4Q_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Dec 22, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/70S7pes-Zlg_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/NFNMllUgpe4_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Back in September twenty twenty-two, the indictment says, Henyard caused the Thornton Township board to approve a ten-thousand-dollar donation to that foundation. The indictment says she and Woods never intended to use it on foundation expenses, but to misappropriate it for personal purposes.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "Back in September 2022, the indictment says, Henyard caused the Thornton Township board to approve a $10,000 donation to that foundation. The indictment says she and Woods never intended to use it on foundation expenses, but to misappropriate it for personal purposes.",
+   "scene": {
+    "type": "doc",
+    "img": "img/i_found.jpg",
+    "pan": [
+     0.28,
+     0.34
+    ],
+    "hl": [
+     0.0,
+     0.1,
+     1.0,
+     0.8
+    ],
+    "kicker": "INDICTMENT · PARAGRAPH 39",
+    "title": "THE $10,000 DONATION",
+    "src": "Indictment, U.S. v. Henyard & Woods, N.D. Ill. 1:26-cr-00641 (filed Dec. 10, 2026)"
+   },
+   "cuts": [
+    {
+     "at": 0.55,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Yutagqj821g_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+     }
+    },
+    {
+     "at": 0.775,
+     "scene": {
+      "type": "clip",
+      "file": "footage/ptSX_IQQGmE_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "It says she and Freeman ignored legal advice, and left the donation off the meeting agenda, listing it only as a line item on the monthly bill list. The indictment says the check was issued on or about September twenty-eighth, and deposited on or about October third. That is count five, and Woods is charged in it too.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "It says she and Freeman ignored legal advice, and left the donation off the meeting agenda, listing it only as a line item on the monthly bill list. The indictment says the check was issued on or about September 28, and deposited on or about October 3. That is count five, and Woods is charged in it too.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/VKoEBtBBdSU_2.mp4",
+    "from": 0.0,
+    "label": "Source: WGN News · video posted Dec 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/8TDJK_JQ1D0_2.mp4",
+      "from": 0.0,
+      "label": "Source: The Root · video posted Dec 16, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/_0zyJVQ_ahk_2.mp4",
+      "from": 0.0,
+      "label": "Source: Atlanta News First · video posted Dec 16, 2026"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/_zod4B79XZ0_2.mp4",
+      "from": 0.0,
+      "label": "Source: Atlanta News First · video posted Dec 16, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Woods faces separate charges, too. His own indictment has four counts. It accuses him of filing a false twenty twenty-one tax return that reported eighty-five thousand dollars of income, when he received substantially more. Of attempting to evade tax for twenty twenty-three. And of failing to file returns for twenty twenty-three and twenty twenty-four. Woods is presumed innocent.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Woods faces separate charges, too. His own indictment has 4 counts. It accuses him of filing a false 2021 tax return that reported $85,000 of income, when he received substantially more. Of attempting to evade tax for 2023. And of failing to file returns for 2023 and 2024. Woods is presumed innocent.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/4heK7G2g2VM_2.mp4",
+    "from": 0.0,
+    "label": "Source: Courier Georgia · video posted Dec 24, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/CujnUFtE7DI_2.mp4",
+      "from": 0.0,
+      "label": "Source: HOTSPOTATL · video posted Dec 16, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/GVhvjB1Y1qc_2.mp4",
+      "from": 0.0,
+      "label": "Source: CBS Chicago · video posted Mar 4, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/O_bdOPzg_bc_2.mp4",
+      "from": 0.0,
+      "label": "Source: CBS Chicago · video posted Aug 9, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter five. The Years Before.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter V. The Years Before",
+   "scene": {
+    "type": "clip",
+    "file": "footage/jV1_FnOTUGU_2.mp4",
+    "from": 0.0,
+    "label": "CHAPTER V · THE YEARS BEFORE · CBS Chicago · video posted Apr 23, 2025"
+   }
+  },
+  {
+   "say": "Henyard won the Dolton mayor's race in April twenty twenty-one with about eighty-two percent of the vote, CBS reported. In March twenty twenty-two she was also named supervisor of Thornton Township.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Henyard won the Dolton mayor's race in April 2021 with about 82 percent of the vote, CBS reported. In March 2022 she was also named supervisor of Thornton Township.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/7uDJLGQI1RA_2.mp4",
+    "from": 0.0,
+    "label": "Source: FOX 32 Chicago · video posted Apr 19, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/J_RGInpWK0k_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted May 2, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/HYK2W3h_hms_2.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 32 Chicago · video posted Jan 28, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "By twenty twenty-four, the village's finances were under scrutiny. On April nineteenth, FBI agents were at Dolton Village Hall, ABC7 reported, with subpoenas for personnel and business records. An FBI spokesperson said agents were conducting court-authorized law enforcement activity.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "By 2024, the village's finances were under scrutiny. On April 19, FBI agents were at Dolton Village Hall, ABC7 reported, with subpoenas for personnel and business records. An FBI spokesperson said agents were conducting court-authorized law enforcement activity.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/PVBH0sFgksw_2.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 Chicago · video posted Jan 28, 2025"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/QSW9poxTCz4_2.mp4",
+      "from": 0.0,
+      "label": "Source: WGN News · video posted Jan 28, 2025"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/Xchmmlo7KI4_2.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Jan 28, 2025"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Earlier that month, Dolton's trustees had hired former Chicago mayor Lori Lightfoot to investigate how the village spent its money. Lightfoot said, quote, I will follow the facts where they lead, without bias. End quote.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Earlier that month, Dolton's trustees had hired former Chicago mayor Lori Lightfoot to investigate how the village spent its money. Lightfoot said, quote, \"I will follow the facts where they lead, without bias.\" End quote.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/IOsww_BtcxU_2.mp4",
+    "from": 0.0,
+    "label": "Source: NBC Chicago · video posted Aug 9, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/zRSpztHS-jY_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Apr 9, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/aaprqrKKsvs_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Apr 9, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Her initial findings came out on August eighth, twenty twenty-four. Lightfoot said Dolton's general fund was about three point six five million dollars in the red, and that five hundred eighty-nine checks worth more than six million dollars had been approved but not sent, ABC7 reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Her initial findings came out on August 8, 2024. Lightfoot said Dolton's general fund was about $3.65 million in the red, and that 589 checks worth more than $6 million had been approved but not sent, ABC7 reported.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/EVhV8aLpjQ4_2.mp4",
+    "from": 0.0,
+    "label": "Source: ABC7 Chicago · video posted Feb 23, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/m1IhbEx4CBA_2.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Feb 23, 2024"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/aVjVSEGpkY4_2.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Jan 27, 2025"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/91vnfbv3DPg_3.mp4",
+      "from": 0.0,
+      "label": "Source: ABC7 Chicago · video posted Dec 18, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Henyard lost the Democratic primary for mayor in February twenty twenty-five. Jason House beat her, about eighty-eight percent to twelve percent.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Henyard lost the Democratic primary for mayor in February 2025. Jason House beat her, about 88 percent to 12 percent.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/70S7pes-Zlg_3.mp4",
+    "from": 0.0,
+    "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/vYWhLrllUJA_1.mp4",
+      "from": 5.41,
+      "label": "Source: FOX 32 Chicago · video posted Oct 24, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "By twenty twenty-six she was living in the Atlanta area, and running as a Republican for the Fulton County Commission. She was unopposed in the May primary, the Washington Examiner reported. In November, the AJC reported, she lost to Democrat Helen Willis.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "By 2026 she was living in the Atlanta area, and running as a Republican for the Fulton County Commission. She was unopposed in the May primary, the Washington Examiner reported. In November, the AJC reported, she lost to Democrat Helen Willis.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/NdZDb01Sbz4_1.mp4",
+    "from": 0.0,
+    "label": "Source: Atlanta News First · video posted Apr 20, 2026"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/fpndd9LrBvI_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 5 Atlanta · video posted Apr 20, 2026"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/BynNWbPvlmE_1.mp4",
+      "from": 0.0,
+      "label": "Source: FOX 5 Atlanta · video posted Apr 1, 2026"
+     }
+    }
+   ]
+  },
+  {
+   "say": "And the man the indictment keeps naming is Keith Freeman, Dolton's former village administrator. The indictment calls him her de facto chief of staff. In March twenty twenty-six he pleaded guilty in a separate case, to bankruptcy fraud and filing a false tax return, the Tribune reported. His plea indicates he is cooperating with authorities, Patch reported, citing WGN.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "And the man the indictment keeps naming is Keith Freeman, Dolton's former village administrator. The indictment calls him her de facto chief of staff. In March 2026 he pleaded guilty in a separate case, to bankruptcy fraud and filing a false tax return, the Tribune reported. His plea indicates he is cooperating with authorities, Patch reported, citing WGN.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/M-mfyaqtwVo_1.mp4",
+    "from": 0.0,
+    "label": "Source: NBC Chicago · video posted Apr 27, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.2,
+     "scene": {
+      "type": "clip",
+      "file": "footage/GEtG9OOCygQ_1.mp4",
+      "from": 0.0,
+      "label": "Source: WGN News · video posted Apr 25, 2024"
+     }
+    },
+    {
+     "at": 0.4,
+     "scene": {
+      "type": "clip",
+      "file": "footage/JNjFysA66jI_1.mp4",
+      "from": 0.0,
+      "label": "Source: WGN News · video posted Apr 24, 2024"
+     }
+    },
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/M-mfyaqtwVo_2.mp4",
+      "from": 0.0,
+      "label": "Source: NBC Chicago · video posted Apr 27, 2024"
+     }
+    },
+    {
+     "at": 0.8,
+     "scene": {
+      "type": "clip",
+      "file": "footage/GEtG9OOCygQ_2.mp4",
+      "from": 0.0,
+      "label": "Source: WGN News · video posted Apr 25, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "The Henyard indictment alleges that Freeman was part of the conspiracy. WTTW reported he is not charged in this case.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/JNjFysA66jI_2.mp4",
+    "from": 0.0,
+    "label": "Source: WGN News · video posted Apr 24, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/M-mfyaqtwVo_1.mp4",
+      "from": 5.73,
+      "label": "Source: NBC Chicago · video posted Apr 27, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Chapter six. What Comes Next.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Chapter VI. What Comes Next",
+   "scene": {
+    "type": "clip",
+    "file": "footage/5BZ5k1cvMvg_1.mp4",
+    "from": 4.1,
+    "label": "CHAPTER VI · WHAT COMES NEXT · ABC7 Chicago · video posted Feb 1, 2025"
+   }
+  },
+  {
+   "say": "Henyard and Woods made their first court appearance in Atlanta the day of the arrest. NBC Chicago reported that her attorney, Beau Brindley, said both were granted bond.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "clip",
+    "file": "footage/mgc3cZugFog_1.mp4",
+    "from": 4.1,
+    "label": "Source: WGN News · video posted Jul 12, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/8ONYuSjqFFA_1.mp4",
+      "from": 4.1,
+      "label": "Source: WGN News · video posted Mar 5, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Brindley said, quote, Tiffany Henyard looks forward to challenging these charges and proving her innocence in court. End quote. Their next appearance is in Chicago on January fifth, ABC7 reported.",
+   "tone": "normal",
+   "pause": 0.5,
+   "show": "Brindley said, quote, \"Tiffany Henyard looks forward to challenging these charges and proving her innocence in court.\" End quote. Their next appearance is in Chicago on January 5, ABC7 reported.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/FRR0E3kW_dY_1.mp4",
+    "from": 4.71,
+    "label": "Source: WGN News · video posted Apr 2, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.333,
+     "scene": {
+      "type": "clip",
+      "file": "footage/L5uz6-fo9fg_1.mp4",
+      "from": 4.71,
+      "label": "Source: NBC Chicago · video posted Mar 14, 2024"
+     }
+    },
+    {
+     "at": 0.667,
+     "scene": {
+      "type": "clip",
+      "file": "footage/eBSTi_wUaV8_1.mp4",
+      "from": 5.28,
+      "label": "Source: NBC Chicago · video posted Nov 14, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "So, the numbers. Eleven counts. The indictment alleges about eight thousand eight hundred dollars for the Glam Squad. About forty thousand nine hundred in car payments. A ten-thousand-dollar donation. Three trips. By our math, the maximums on paper add up to one hundred five years.",
+   "tone": "hype",
+   "pause": 0.5,
+   "show": "So, the numbers. 11 counts. The indictment alleges about $8,800 for the Glam Squad. About $40,900 in car payments. A $10,000 donation. 3 trips. By our math, the maximums on paper add up to 105 years.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/R988F2F4r7c_1.mp4",
+    "from": 5.28,
+    "label": "Source: ABC7 Chicago · video posted Sep 13, 2024"
+   },
+   "cuts": [
+    {
+     "at": 0.25,
+     "scene": {
+      "type": "clip",
+      "file": "footage/PBKFzN1-iL8_1.mp4",
+      "from": 5.28,
+      "label": "Source: WGN News · video posted Apr 21, 2026"
+     }
+    },
+    {
+     "at": 0.5,
+     "scene": {
+      "type": "clip",
+      "file": "footage/u9mSXgeXtXg_2.mp4",
+      "from": 4.08,
+      "label": "Source: ABC7 Chicago · video posted Apr 2, 2024"
+     }
+    },
+    {
+     "at": 0.75,
+     "scene": {
+      "type": "clip",
+      "file": "footage/r4JmjsBSFOE_2.mp4",
+      "from": 4.08,
+      "label": "Source: NBC Chicago · video posted Oct 8, 2024"
+     }
+    }
+   ]
+  },
+  {
+   "say": "Prosecutors have put their allegations on paper. None of them has been proven in court. Her lawyer says she will challenge them. Does this indictment change how you see her? Tell us in the comments.",
+   "tone": "normal",
+   "pause": 0.5,
+   "scene": {
+    "type": "end"
+   },
+   "cuts": [
+    {
+     "at": 0.2,
+     "scene": {
+      "type": "clip",
+      "file": "footage/NnpxqVB_BrI_1.mp4",
+      "from": 4.75,
+      "label": "Source: One America News Network · video posted Jan 28, 2025"
+     }
+    },
+    {
+     "at": 0.6,
+     "scene": {
+      "type": "clip",
+      "file": "footage/tjJ21662d4Q_1.mp4",
+      "from": 4.75,
+      "label": "Source: ABC7 Chicago · video posted Dec 22, 2026"
+     }
+    }
+   ]
+  }
+ ]
+}

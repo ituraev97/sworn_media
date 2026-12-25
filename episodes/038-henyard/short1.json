@@ -1,0 +1,58 @@
+{
+ "title": "$8,822 \"Glam Squad\" Paid by Township, Indictment Says #shorts",
+ "template": "document-led (indictment paragraph 33)",
+ "lines": [
+  {
+   "say": "Eight thousand eight hundred twenty-two dollars. That is what the indictment says a mayor's Glam Squad cost a township.",
+   "tone": "hype",
+   "show": "$8,822. That is what the indictment says a mayor's Glam Squad cost a township.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_glam.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · PARAGRAPH 33",
+    "number": "$8,822",
+    "label": "THORNTON TOWNSHIP FUNDS · ALLEGED"
+   }
+  },
+  {
+   "say": "Tiffany Henyard, former mayor of Dolton, Illinois, is charged with theft of government funds. She is presumed innocent.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/4heK7G2g2VM_1.mp4",
+    "from": 3.0,
+    "label": "Source: Courier Georgia · video posted Dec 24, 2026"
+   }
+  },
+  {
+   "say": "The indictment says the township paid three people for her hair, makeup, and wardrobe, and that they were told to invoice for, quote, professional services.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/5BZ5k1cvMvg_1.mp4",
+    "from": 3.0,
+    "label": "Source: ABC7 Chicago · video posted Feb 1, 2025"
+   }
+  },
+  {
+   "say": "It says her hairstylist was then hired as an administrative assistant, and did no work other than styling her hair. Prosecutors allege.",
+   "tone": "normal",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Ay4dFQPWxoY_1.mp4",
+    "from": 3.0,
+    "label": "Source: NBC Chicago · video posted Jun 1, 2024"
+   }
+  },
+  {
+   "say": "Full case on the channel.",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "FULL CASE ON THE CHANNEL"
+   }
+  }
+ ]
+}
