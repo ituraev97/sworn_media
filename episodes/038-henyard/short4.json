@@ -33,17 +33,9 @@
    "show": "The indictment says township policy allowed a township car or a stipend, not both. Three theft counts cover the payments from 2022 through 2024. She is presumed innocent.",
    "scene": {
     "type": "clip",
-    "file": "footage/KQ3JLCJHJrw_1.mp4",
-    "from": 3.0,
-    "label": "Source: ABC7 Chicago · video posted Jan 29, 2025"
-   }
-  },
-  {
-   "say": "Full case on the channel.",
-   "tone": "normal",
-   "scene": {
-    "type": "end",
-    "cta": "FULL CASE ON THE CHANNEL"
+    "file": "footage/R988F2F4r7c_1.mp4",
+    "from": 0.5,
+    "label": "Source: ABC7 Chicago · video posted Sep 13, 2024"
    }
   }
  ]

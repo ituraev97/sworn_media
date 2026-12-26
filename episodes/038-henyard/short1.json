@@ -21,9 +21,9 @@
    "tone": "normal",
    "scene": {
     "type": "clip",
-    "file": "footage/4heK7G2g2VM_1.mp4",
+    "file": "footage/7uDJLGQI1RA_1.mp4",
     "from": 3.0,
-    "label": "Source: Courier Georgia · video posted Dec 24, 2026"
+    "label": "Source: FOX 32 Chicago · video posted Apr 19, 2024"
    }
   },
   {
@@ -44,14 +44,6 @@
     "file": "footage/Ay4dFQPWxoY_1.mp4",
     "from": 3.0,
     "label": "Source: NBC Chicago · video posted Jun 1, 2024"
-   }
-  },
-  {
-   "say": "Full case on the channel.",
-   "tone": "normal",
-   "scene": {
-    "type": "end",
-    "cta": "FULL CASE ON THE CHANNEL"
    }
   }
  ]

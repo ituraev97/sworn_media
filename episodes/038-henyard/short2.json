@@ -37,14 +37,6 @@
     "from": 0.0,
     "label": "Source: FOX 32 Chicago · video posted Dec 16, 2026"
    }
-  },
-  {
-   "say": "Full story on the channel.",
-   "tone": "normal",
-   "scene": {
-    "type": "end",
-    "cta": "FULL CASE ON THE CHANNEL"
-   }
   }
  ]
 }

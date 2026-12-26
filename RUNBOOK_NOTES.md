@@ -313,3 +313,7 @@
 - make.sh long step fails at thumb.js (needs thumb.json; this episode uses thumbkit) — harmless, run `make.sh ... shorts` separately.
 - UPLOAD: long REJECTED by server: "weekly cap: this channel may upload 0 LONG videos per 7 days and already has 3 (035-long2, 036-long, 037-long3)". Not retried. Only Short s3 uploaded (s1/s2/s4 end with "Full case on the channel" — held because no long exists).
 - Relay timings: footage 4 batches 1h–2.5h, TTS 14 min work (~3 h queue), images never arrived.
+
+## 2026-12-26 — Shorts-only run (Henyard re-ship)
+- Long videos are banned (owner 2026-12-24) — prompt's "long every 2nd day" ignored. Schedule had no Short for Dec 26: shipped 038 s2/s1/s4 (pr5S68kl9Gg, HU_Jzz9_O8g, tzM4sud28Fg). TTS 038 stays fetchable (`tts_client.py fetch 038`), footage relay still held clips (waits 038a–d returned instantly). Dropping the last "end" line needs no re-voice. Reused clips included a creator vlog (Courier Georgia) and private residents — replaced; check every clip contact sheet before upload.
+- WebSearch gives stale/undated DOJ items; fresh-case discovery needs Playwright on justice.gov/news.
