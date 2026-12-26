@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-25)
+# FIX FIRST — automatic health check of this channel (2026-12-26)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -278,18 +278,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 708,039 | 13 min | Latens (1,210 subs, 2 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
-- 435,563 | 34 min | Maroon Originals (23,100 subs, 2 mo) | How a Naga Sadhu Exposed the Biggest Royal Scandal of British India | 1i6QJy1Zjg0
-- 401,155 | 17 min | Paper Trail Bureau (321 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
-- 362,370 | 23 min | InfoDoc (1,440 subs, 2 mo) | Natwarlal: The Man Who Sold the Taj Mahal Three Times | India's Biggest Thug | CtN0l4SYFKU
-- 299,757 | 30 min | Alpha Bodycam (5,850 subs, 9 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
-- 278,975 | 42 min | Alpha Bodycam (5,850 subs, 9 mo) | She Got Away With $22,000... Came Back For $17,000 More, Horrible Idea | 38LBedPk6V4
-- 242,769 | 8 min | Scam Interceptors (2,510 subs, 13 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
-- 233,883 | 20 min | Fourth & Felony (2,040 subs, 1 mo) | How an NBA Sharpshooter Became an FBI Gambling Case | nvAVC0ZYxko
-- 223,186 | 38 min | Alpha Bodycam (5,850 subs, 9 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
-- 169,687 | 17 min | Shashi Core  (8,000 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
-- 134,751 | 34 min | The State Archive (18,000 subs, 7 mo) | Why Everyone Who Worked for Warren Buffet Hated Him | XHgMjBc0qME
-- 123,000 | 27 min | RAID Reports (5,430 subs, 1 mo) | FBI & IRS Raid Florida's Flashiest Lawyer — His $1.2 Billion Law Firm Was a Ponzi Scheme | GKbSGqDhjGw
-- 1,012,832 | 115 min | yifan (42,500 subs, 35 mo) | How One Missing Trading Card Exposed a Grifter | 3o14DZH1yvw
-- 923,362 | 275 min | Garrett Adelstein (40,800 subs, 212 mo) | Did Robbi CHEAT?! [NEW EVIDENCE From Poker's BIGGEST SCANDAL] | tLR3nNz70w8
-- 393,168 | 15 min | Puratan Bharat Ke Rahasya (6,830 subs, 20 mo) | Gujarat's Fake Toll Plaza: How 5 Men Allegedly Looted ₹75 Crore Beside a Real Highway?| 2D ANIMATION | ql39EpQD-1w
+- 728,337 | 13 min | Latens (1,300 subs, 2 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
+- 476,306 | 34 min | Maroon Originals (23,400 subs, 2 mo) | How a Naga Sadhu Exposed the Biggest Royal Scandal of British India | 1i6QJy1Zjg0
+- 401,899 | 17 min | Paper Trail Bureau (320 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
+- 377,324 | 23 min | InfoDoc (1,460 subs, 2 mo) | Natwarlal: The Man Who Sold the Taj Mahal Three Times | India's Biggest Thug | CtN0l4SYFKU
+- 300,464 | 30 min | Alpha Bodycam (5,880 subs, 9 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
+- 279,067 | 42 min | Alpha Bodycam (5,880 subs, 9 mo) | She Got Away With $22,000... Came Back For $17,000 More, Horrible Idea | 38LBedPk6V4
+- 246,630 | 23 min | Amritva Explains (9,990 subs, 2 mo) | How Adani Became So Rich || The Rise of Adani | 7LCagTqWgKQ
+- 243,727 | 8 min | Scam Interceptors (2,550 subs, 13 mo) | We found the fake Amanda Holden scammer! | BBC Scam Interceptors | M1BH-THgFDY
+- 223,721 | 38 min | Alpha Bodycam (5,880 subs, 9 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
+- 173,902 | 17 min | Shashi Core  (8,020 subs, 6 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
+- 134,973 | 34 min | The State Archive (18,100 subs, 7 mo) | Why Everyone Who Worked for Warren Buffet Hated Him | XHgMjBc0qME
+- 123,054 | 27 min | RAID Reports (5,440 subs, 1 mo) | FBI & IRS Raid Florida's Flashiest Lawyer — His $1.2 Billion Law Firm Was a Ponzi Scheme | GKbSGqDhjGw
+- 1,025,132 | 115 min | yifan (42,500 subs, 35 mo) | How One Missing Trading Card Exposed a Grifter | 3o14DZH1yvw
+- 977,027 | 275 min | Garrett Adelstein (41,100 subs, 212 mo) | Did Robbi CHEAT?! [NEW EVIDENCE From Poker's BIGGEST SCANDAL] | tLR3nNz70w8
+- 395,694 | 15 min | Puratan Bharat Ke Rahasya (6,840 subs, 20 mo) | Gujarat's Fake Toll Plaza: How 5 Men Allegedly Looted ₹75 Crore Beside a Real Highway?| 2D ANIMATION | ql39EpQD-1w
