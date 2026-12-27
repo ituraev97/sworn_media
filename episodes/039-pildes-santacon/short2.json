@@ -1,0 +1,61 @@
+{
+ "title": "Indictment: More Than $1.4M of SantaCon Money Went to an Entity Pildes Controlled #shorts",
+ "template": "allegation + footage (April indictment)",
+ "lines": [
+  {
+   "say": "More than one point four million dollars. The indictment says it went into an account of an entity he controlled.",
+   "tone": "hype",
+   "show": "More than $1.4 million. The indictment says it went into an account of an entity he controlled.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_alleg.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "INDICTMENT · APRIL 15, 2026",
+    "number": "$1.4M+",
+    "label": "ALLEGED IN THE INDICTMENT"
+   }
+  },
+  {
+   "say": "SantaCon raised about two point seven million dollars from twenty nineteen to twenty twenty-four, prosecutors say.",
+   "tone": "normal",
+   "show": "SantaCon raised about $2.7 million from 2019 to 2024, prosecutors say.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/1PYPtAJg53M_1.mp4",
+    "from": 1.0,
+    "label": "Source: ABC News · video posted Apr 15, 2026"
+   }
+  },
+  {
+   "say": "Prosecutors cite a three hundred sixty-five thousand dollar lakefront renovation and a hundred thousand dollar investment in a friend's Costa Rica resort.",
+   "tone": "normal",
+   "show": "Prosecutors cite a $365,000 lakefront renovation and a $100,000 investment in a friend's Costa Rica resort.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/49WnKx3JtbM_1.mp4",
+    "from": 1.0,
+    "label": "Source: CBS New York · video posted Apr 16, 2026"
+   }
+  },
+  {
+   "say": "In December he pleaded guilty only to a tax charge. His lawyer says the plea confirms he did not defraud attendees or participating bars.",
+   "tone": "normal",
+   "show": "In December he pleaded guilty only to a tax charge. His lawyer says the plea confirms he did not defraud attendees or participating bars.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/UHeYyT01neo_2.mp4",
+    "from": 1.0,
+    "label": "Source: ABC News · video posted Dec 22, 2026"
+   }
+  },
+  {
+   "say": "What do you think?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}

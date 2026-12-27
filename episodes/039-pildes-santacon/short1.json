@@ -1,0 +1,72 @@
+{
+ "title": "SantaCon Founder Pleads Guilty to Tax Charge: $790K in Personal Expenses, Feds Say #shorts",
+ "template": "number + plea (release card)",
+ "lines": [
+  {
+   "say": "At least about seven hundred ninety thousand dollars in personal expenses went unreported as income, prosecutors say.",
+   "tone": "hype",
+   "show": "At least about $790,000 in personal expenses went unreported as income, prosecutors say.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_plea.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "GUILTY PLEA · DEC. 22, 2026",
+    "number": "$790,000+",
+    "label": "PERSONAL EXPENSES NOT REPORTED AS INCOME · PROSECUTORS SAY"
+   }
+  },
+  {
+   "say": "Stefan Pildes pleaded guilty in federal court in New York to filing a false tax return.",
+   "tone": "normal",
+   "show": "Stefan Pildes pleaded guilty in federal court in New York to filing a false tax return.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/5t6gb-tlWM0_1.mp4",
+    "from": 1.0,
+    "label": "Source: ABC7 New York · video posted Dec 22, 2026"
+   }
+  },
+  {
+   "say": "The tax loss to the IRS, the release says, was more than two hundred ten thousand dollars.",
+   "tone": "normal",
+   "show": "Tax loss to the IRS: more than $210,000, per the U.S. Attorney's release.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/UHeYyT01neo_1.mp4",
+    "from": 1.0,
+    "label": "Source: ABC News · video posted Dec 22, 2026"
+   }
+  },
+  {
+   "say": "In court he said, as quoted by ABC News, I understood at the time it was wrong to underreport my income.",
+   "tone": "calm",
+   "show": "In court he said, as quoted by ABC News: “I understood at the time it was wrong to underreport my income.”",
+   "scene": {
+    "type": "clip",
+    "file": "footage/d_zYcvNXDAc_1.mp4",
+    "from": 1.0,
+    "label": "Source: ABC7 New York · video posted Dec 22, 2026"
+   }
+  },
+  {
+   "say": "Maximum, three years in prison. Sentencing, March thirtieth, twenty twenty-seven.",
+   "tone": "normal",
+   "show": "Maximum: 3 years in prison. Sentencing: March 30, 2027.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/5t6gb-tlWM0_2.mp4",
+    "from": 1.0,
+    "label": "Source: ABC7 New York · video posted Dec 22, 2026"
+   }
+  },
+  {
+   "say": "Was a tax plea enough?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}

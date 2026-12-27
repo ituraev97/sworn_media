@@ -317,3 +317,11 @@
 ## 2026-12-26 — Shorts-only run (Henyard re-ship)
 - Long videos are banned (owner 2026-12-24) — prompt's "long every 2nd day" ignored. Schedule had no Short for Dec 26: shipped 038 s2/s1/s4 (pr5S68kl9Gg, HU_Jzz9_O8g, tzM4sud28Fg). TTS 038 stays fetchable (`tts_client.py fetch 038`), footage relay still held clips (waits 038a–d returned instantly). Dropping the last "end" line needs no re-voice. Reused clips included a creator vlog (Courier Georgia) and private residents — replaced; check every clip contact sheet before upload.
 - WebSearch gives stale/undated DOJ items; fresh-case discovery needs Playwright on justice.gov/news.
+
+## 2026-12-27 — Shorts-only run, episode 039 Pildes (SantaCon)
+- Case: Stefan Pildes pleaded guilty Dec 22 (false tax return, SDNY); April wire-fraud indictment = allegation only. 3 Shorts (sworn-039-s1..s3: Dec 28 15:00Z, Dec 28 23:00Z, Dec 29 15:00Z). Fact-check: 17 FIX (8 must-fix) all applied.
+- justice.gov/news and /news/press-releases return 404 in headless today (also earlier pages worked) — found the case via WebSearch + YouTube Data API; IRS.gov hosts the SDNY/IRS-CI releases (irs.gov/node/<id>) and WebFetch reads them.
+- request-spec TTS: relay cache keys are md5(say|speed) with speed 1.0 when the spec has only "tempo"; make.sh calls tts.py with 1.15 -> rewrite vo/cache.json keys to |1.15 after fetch (else it loads Kokoro and fails).
+- Hook card images: card must sit at img y 520–1000 (hook number/label overlay starts ~y 780 in the rendered frame).
+- footage: 39 windows ordered, 37 received, all with video; burned-in-caption clips skipped. footage_share s1 68.7 %, s2 70.8 %, s3 69.6 %.
+- No thumbnails for Shorts. No weekly review (Sunday).

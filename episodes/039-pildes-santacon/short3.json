@@ -1,0 +1,61 @@
+{
+ "title": "U.S. Attorney on SantaCon Founder's Tax Plea: \"Fraud Disguised as a Holiday Charity\" #shorts",
+ "template": "quote card (U.S. Attorney)",
+ "lines": [
+  {
+   "say": "Fraud disguised as a holiday charity. That is what Manhattan's top federal prosecutor said.",
+   "tone": "hype",
+   "show": "“Fraud disguised as a holiday charity.” That is what Manhattan's top federal prosecutor said.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_quote.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "U.S. ATTORNEY · DEC. 22, 2026",
+    "number": "“FRAUD DISGUISED AS A HOLIDAY CHARITY”",
+    "label": "SAID THE U.S. ATTORNEY · THE PLEA WAS TO A TAX COUNT"
+   }
+  },
+  {
+   "say": "U.S. Attorney Jamie McDonald said it when SantaCon founder Stefan Pildes pleaded guilty to filing a false tax return.",
+   "tone": "normal",
+   "show": "U.S. Attorney Jamie McDonald said it when SantaCon founder Stefan Pildes pleaded guilty to filing a false tax return.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/d_zYcvNXDAc_2.mp4",
+    "from": 1.0,
+    "label": "Source: ABC7 New York · video posted Dec 22, 2026"
+   }
+  },
+  {
+   "say": "The plea was a tax charge. The April indictment charged wire fraud, and he pleaded not guilty to that.",
+   "tone": "normal",
+   "show": "The plea was a tax charge. The April indictment charged wire fraud, and he pleaded not guilty to that.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/8uVhGg1ClIw_1.mp4",
+    "from": 1.0,
+    "label": "Source: NBC News · video posted Apr 16, 2026"
+   }
+  },
+  {
+   "say": "His lawyer says the plea confirms he did not defraud attendees and participating bars.",
+   "tone": "normal",
+   "show": "His lawyer says the plea confirms he did not defraud attendees and participating bars.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/d_zYcvNXDAc_3.mp4",
+    "from": 1.0,
+    "label": "Source: ABC7 New York · video posted Dec 22, 2026"
+   }
+  },
+  {
+   "say": "Who is right?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}
