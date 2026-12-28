@@ -1,0 +1,72 @@
+{
+ "title": "Holmes Motion: Prosecutors Say “Untimely,” Want Until Feb. 19 #shorts",
+ "template": "quote card (government filing) + footage",
+ "lines": [
+  {
+   "say": "Untimely. That is what prosecutors call Elizabeth Holmes's new motion to vacate her conviction.",
+   "tone": "hype",
+   "show": "“Untimely.” That is what prosecutors call Holmes's new motion to vacate her conviction.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_untimely.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "GOVERNMENT FILING · DEC. 18, 2026",
+    "number": "“UNTIMELY”",
+    "label": "PROSECUTORS ON HOLMES'S § 2255 MOTION"
+   }
+  },
+  {
+   "say": "In a December eighteenth filing, they note it comes with more than sixty exhibits, over five hundred pages.",
+   "tone": "normal",
+   "show": "Dec. 18 filing: more than 60 exhibits, totaling more than 500 pages.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/ML_m9MoJ1DU_1.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: NBC Bay Area · video posted Sep 23, 2021"
+   }
+  },
+  {
+   "say": "Holmes's motion argues it is timely, with a deadline of March twenty-third, twenty twenty-seven.",
+   "tone": "normal",
+   "show": "Holmes's motion argues it is timely: deadline March 23, 2027.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/cNY7jAjJYIo_1.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: AP Archive · video posted Jan 9, 2022"
+   }
+  },
+  {
+   "say": "Prosecutors asked for until February nineteenth to respond.",
+   "tone": "hype",
+   "show": "Prosecutors asked for until Feb. 19, 2027 to respond.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/5FEMqAcjl0U_2.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC News · video posted Jan 4, 2022"
+   }
+  },
+  {
+   "say": "The judge stayed the briefing deadlines until a status conference on December twenty-ninth.",
+   "tone": "calm",
+   "show": "The judge stayed the briefing deadlines pending a Dec. 29 status conference.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/8eN9fEiA0CE_2.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC News · video posted Dec 17, 2021"
+   }
+  },
+  {
+   "say": "Do you think her motion is timely?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}

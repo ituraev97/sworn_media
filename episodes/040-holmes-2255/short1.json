@@ -1,0 +1,72 @@
+{
+ "title": "28M+ Files: Holmes Asks Court to Vacate Conviction #shorts",
+ "template": "number + defense motion (card) + news footage",
+ "lines": [
+  {
+   "say": "Seventeen point nine terabytes. More than twenty-eight million files. Elizabeth Holmes says the jury never saw them.",
+   "tone": "hype",
+   "show": "17.9 terabytes. More than 28 million files. Holmes's motion says the jury never saw them.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_files.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "§ 2255 MOTION · DEC. 17, 2026",
+    "number": "28 MILLION+ FILES",
+    "label": "HOLMES'S MOTION SAYS · 17.9 TERABYTES · DEFENSE ALLEGATION"
+   }
+  },
+  {
+   "say": "On December seventeenth, her lawyers asked a federal judge to vacate her conviction, or at least hold an evidentiary hearing.",
+   "tone": "normal",
+   "show": "Dec. 17: her lawyers asked a federal judge to vacate her conviction or hold an evidentiary hearing.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/9KFMcHmUZMY_2.mp4",
+    "from": 1.0,
+    "label": "Source: Good Morning America · video posted Dec 27, 2026"
+   }
+  },
+  {
+   "say": "The motion says prosecutors offered testimony about seven failed tests, while Theranos had conducted eight million during the relevant period.",
+   "tone": "hype",
+   "show": "The motion says prosecutors offered testimony about 7 failed tests, while Theranos had conducted 8 million during the relevant period.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/5FEMqAcjl0U_1.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC News · video posted Jan 4, 2022"
+   }
+  },
+  {
+   "say": "In a December eighteenth request for more time, prosecutors call it untimely.",
+   "tone": "normal",
+   "show": "Dec. 18, in a request for more time, prosecutors call it “untimely.”",
+   "scene": {
+    "type": "clip",
+    "file": "footage/8eN9fEiA0CE_1.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC News · video posted Dec 17, 2021"
+   }
+  },
+  {
+   "say": "Status conference: December twenty-ninth.",
+   "tone": "calm",
+   "show": "Status conference: Dec. 29, San Jose.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/qdywfPM7byI_1.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: AP Archive · video posted Jun 4, 2023"
+   }
+  },
+  {
+   "say": "Should a judge grant her motion?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}

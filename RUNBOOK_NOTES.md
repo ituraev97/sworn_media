@@ -325,3 +325,9 @@
 - Hook card images: card must sit at img y 520–1000 (hook number/label overlay starts ~y 780 in the rendered frame).
 - footage: 39 windows ordered, 37 received, all with video; burned-in-caption clips skipped. footage_share s1 68.7 %, s2 70.8 %, s3 69.6 %.
 - No thumbnails for Shorts. No weekly review (Sunday).
+
+## 2026-12-28 — Shorts-only run, episode 040 Holmes § 2255 (Monday: weekly review done)
+- Case: U.S. v. Holmes, § 2255 motion (Dkt 1819, Dec 17), US extension motion calling it "untimely" (Dkt 1826), status conference Dec 29 (Dkt 1825/1828) — all from RECAP (archive.org gov.uscourts.cand.327949; latest dockets were there within 10 days). 2 Shorts: sworn-040-s1 (publishAt Dec 29 16:00Z, before the 10:00 PT hearing), sworn-040-s2 (Dec 30 15:00Z). Fact-check: 5 must-fix (alt. relief "or evidentiary hearing", attribute "eight million", "first filing" unsupported, "undo"→"vacate", judge vs clerk) applied before voicing.
+- Weekly review: rule 5 replaced (one headline Short per case). Test & Compare winner still unknown.
+- request-spec with "speed":1.15 + tones works; after fetch rewrite vo/cache.json keys to md5(say|1.15). Footage 30/30 in ~4 min, TTS ready ~25 min. GMA Dec 27 clip _1 shows another (child-related) case panel — skipped via skip.json.
+- footage_share: s1 67.8 %, s2 67.6 %. qa_gate WARN only (stacked text).
