@@ -1,0 +1,75 @@
+{
+ "title": "50 Years and 35 Years: Both Got Clemency, $205M Case #shorts",
+ "template": "sentence math + grant document card + archive news footage",
+ "lines": [
+  {
+   "say": "Fifty years. Thirty-five years. Two of the defendants in one two hundred and five million dollar Medicare billing case. Both got clemency.",
+   "tone": "hype",
+   "show": "50 years. 35 years. Two of the defendants in one $205 million Medicare billing case. Both got clemency.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_duran.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "SAME CASE · 1:10-CR-20767",
+    "number": "50 AND 35 YEARS",
+    "label": "DURAN AND NEGRON · BOTH GOT CLEMENCY"
+   }
+  },
+  {
+   "say": "Lawrence Duran was sentenced to fifty years. Judith Negron, to thirty-five.",
+   "tone": "normal",
+   "show": "Lawrence Duran: 50 years. Judith Negron: 35 years.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/4aUAT5mORKg_4.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: CBS Miami · video posted Feb 19, 2020"
+   }
+  },
+  {
+   "say": "The Justice Department said the company they co-owned billed Medicare over two hundred and five million dollars.",
+   "tone": "hype",
+   "show": "DOJ: the company billed Medicare over $205 million.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Aq7D3g20Pk8_4.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: WPLG Local 10 · video posted Feb 19, 2020"
+   }
+  },
+  {
+   "say": "In twenty twenty-five, Duran's entire sentence was commuted to time served, with no further fines, restitution, probation, or other conditions.",
+   "tone": "normal",
+   "show": "2025: Duran's entire sentence commuted to time served, “no further fines, restitution, probation, or other conditions”.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_duran.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOJ CLEMENCY RECORD · 2025",
+    "number": "TIME SERVED",
+    "label": "DURAN COMMUTATION · NO FURTHER RESTITUTION"
+   }
+  },
+  {
+   "say": "Negron was pardoned in December twenty twenty-six, after a twenty twenty commutation.",
+   "tone": "normal",
+   "show": "Negron: commuted in 2020, pardoned in December 2026.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/4aUAT5mORKg_5.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: CBS Miami · video posted Feb 19, 2020"
+   }
+  },
+  {
+   "say": "What do you make of these clemency grants?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}

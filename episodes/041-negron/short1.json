@@ -1,0 +1,72 @@
+{
+ "title": "Judith Negron: 35 Years, $205M Fraud, Then a Pardon #shorts",
+ "template": "number + grant document card + archive news footage",
+ "lines": [
+  {
+   "say": "Thirty-five years in a two hundred and five million dollar Medicare billing fraud. In December, President Trump pardoned her.",
+   "tone": "hype",
+   "show": "35 years in a $205 million Medicare billing fraud. In December, President Trump pardoned her.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_pardon.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOJ CLEMENCY RECORD · DEC. 2026",
+    "number": "35 YEARS → PARDON",
+    "label": "UNITED STATES v. NEGRON · $205M MEDICARE BILLING FRAUD"
+   }
+  },
+  {
+   "say": "Judith Negron owned a Miami mental health company. A jury convicted her on twenty-four felony counts.",
+   "tone": "normal",
+   "show": "Judith Negron owned a Miami mental health company. A jury convicted her on 24 felony counts.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/4aUAT5mORKg_1.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: CBS Miami · video posted Feb 19, 2020"
+   }
+  },
+  {
+   "say": "The Justice Department said the company billed Medicare more than two hundred and five million dollars for unnecessary or illegitimate services.",
+   "tone": "hype",
+   "show": "DOJ: the company billed Medicare more than $205 million for unnecessary or illegitimate services.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Aq7D3g20Pk8_1.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: WPLG Local 10 · video posted Feb 19, 2020"
+   }
+  },
+  {
+   "say": "In twenty twenty, Trump commuted her sentence after she served eight years, then the rest of her supervised release.",
+   "tone": "normal",
+   "show": "2020: Trump commuted her sentence after she served 8 years, then the rest of her supervised release.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Aq7D3g20Pk8_2.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: WPLG Local 10 · video posted Feb 19, 2020"
+   }
+  },
+  {
+   "say": "December twenty twenty-six: a full and unconditional pardon.",
+   "tone": "hype",
+   "show": "December 2026: “a full and unconditional pardon”.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Aq7D3g20Pk8_3.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: WPLG Local 10 · video posted Feb 19, 2020"
+   }
+  },
+  {
+   "say": "Does a pardon change what the jury found?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}

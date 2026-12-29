@@ -331,3 +331,9 @@
 - Weekly review: rule 5 replaced (one headline Short per case). Test & Compare winner still unknown.
 - request-spec with "speed":1.15 + tones works; after fetch rewrite vo/cache.json keys to md5(say|1.15). Footage 30/30 in ~4 min, TTS ready ~25 min. GMA Dec 27 clip _1 shows another (child-related) case panel — skipped via skip.json.
 - footage_share: s1 67.8 %, s2 67.6 %. qa_gate WARN only (stacked text).
+
+## 2026-12-29 — Shorts-only run, episode 041 Negron (Tuesday, no weekly review)
+- Case: Judith Negron (ATC, Miami; 35 yrs 2011, commuted Feb 2020, supervised release commuted Dec 22 2020, full pardon Dec 2026 per DOJ Pardon Attorney grant PDF) + Duran angle (50 yrs, 2025 commutation). Dashboard P1 said "news 3 h ago" — wrong, the pardon is ~4 weeks old (AP: batch signed Dec 3). Rejected Danelia plea (Dec 28; one secondary source, faceless) and Patnaik.
+- Shorts: sworn 041-s1 Wu2scX4LYnM (Dec 30 23:00Z), 041-s2 HL6f6yJRLV0 (Dec 31 15:00Z). Fact-check: 8 FIX (3 must-fix) applied; the Duran grant PDF text downloads from the shell with curl -A (justice.gov/pardon/media/<id>/dl) and pdftotext — use it to verify quotes verbatim.
+- Footage: 19 windows ordered, 16 files; Telemundo + CNN-2010 clips were audio-only; CBS Miami clips 2–3 showed unrelated store customers (skipped). Only 7 usable clips -> s2 footage share 42.7 % (card reused). footage_share: s1 67.9 %, s2 42.7 %.
+- TTS spec relay ready in ~9 min. qa_gate: s1 PASS, s2 WARN (stacked text).
