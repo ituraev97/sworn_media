@@ -337,3 +337,11 @@
 - Shorts: sworn 041-s1 Wu2scX4LYnM (Dec 30 23:00Z), 041-s2 HL6f6yJRLV0 (Dec 31 15:00Z). Fact-check: 8 FIX (3 must-fix) applied; the Duran grant PDF text downloads from the shell with curl -A (justice.gov/pardon/media/<id>/dl) and pdftotext — use it to verify quotes verbatim.
 - Footage: 19 windows ordered, 16 files; Telemundo + CNN-2010 clips were audio-only; CBS Miami clips 2–3 showed unrelated store customers (skipped). Only 7 usable clips -> s2 footage share 42.7 % (card reused). footage_share: s1 67.9 %, s2 42.7 %.
 - TTS spec relay ready in ~9 min. qa_gate: s1 PASS, s2 WARN (stacked text).
+
+## 2026-12-30 — Shorts-only run, episode 042 Rocha (Wednesday, no weekly review)
+- Case: Victor Manuel Rocha (ex-ambassador, Cuban agent per plea; S.D. Fla. judgment revoking 1978 naturalization, DOJ release Dec 29). Found via WebSearch (justice.gov/news returns 404 in headless again); single releases read with Playwright (main innerText). Not on the dashboard list; chosen by freshness + name + thin English coverage (Spanish channels 40–130k).
+- Lawful emotional face: Wikimedia Commons "FBI undercover footage of Manuel Rocha" stills (DOJ affidavit, PD). Playwright ctx.request with Referer commons works for API + original download. Hook image: crop top 72 %, width 1080 at y=335 (tag bar overlaps only hair).
+- tts_client `request` needs episode.json — for Shorts-only use request-spec with {"sN/vo":{"speed":1.15,"lines","tones"}}; fetched files are l_NN.wav; rewrite vo/cache.json keys to md5(say|1.15). TTS ready in 8 min; footage 35/35 in ~15 min (relay `wait` printed "server offline" for the first 20 s polls but files were arriving).
+- Briefing clips (mj6) carry burned-in captions: crop=1920:900:0:30,scale=1920:1080 removes them. Static news graphics and near-static talking heads fail qa_gate picture; use moving B-roll. A hook image used twice → variety 12 %: zoom 1.35 on the second use. Do not use unidentified passers-by from news B-roll.
+- Fact-check agent: 7 FIX (1 must-fix: ambiguous "15 YEARS → REVOKED") all applied. footage_share s1 64.0 %, s2 54.5 % (hook card + end card + one card ≈ 12 s of 33 s). qa_gate: s1 PASS, s2 WARN (stacked text).
+- Upload: sworn-042-s1 (publishAt 2026-12-31T23:00Z) and sworn-042-s2 (2027-01-01T15:00Z); 041 occupies Dec 30 23:00Z and Dec 31 15:00Z.

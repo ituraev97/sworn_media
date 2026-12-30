@@ -1,0 +1,75 @@
+{
+ "title": "Rocha Admitted Spying for Cuba Around 1973. Citizen in 1978. #shorts",
+ "template": "timeline numbers + FBI undercover still (DOJ affidavit) + briefing/news footage",
+ "lines": [
+  {
+   "say": "Around nineteen seventy-three: spying for Cuba, he admitted. Nineteen seventy-eight: citizen. Two thousand: ambassador.",
+   "tone": "hype",
+   "show": "c. 1973: spying for Cuba, he admitted. 1978: citizen. 2000: ambassador.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_grand.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "SAME MAN · U.S. v. ROCHA",
+    "number": "c.1973 → 1978 → 2000",
+    "label": "SPY (HIS ADMISSION) · CITIZEN · AMBASSADOR"
+   }
+  },
+  {
+   "say": "He pleaded guilty in April twenty twenty-four to acting as an illegal Cuban agent.",
+   "tone": "normal",
+   "show": "He pleaded guilty in April 2024 to acting as an illegal Cuban agent.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/mj6_3KRYXkY_5.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: USAO S.D. Fla. briefing · Apr 16, 2024"
+   }
+  },
+  {
+   "say": "Meeting an undercover FBI agent posing as Cuban intelligence, he called the U.S., quote, the enemy, DOJ says.",
+   "tone": "normal",
+   "show": "Meeting an undercover FBI agent posing as Cuban intelligence (2022–23), he called the U.S. “the enemy,” DOJ says.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/cAuvAView4c_2.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: CBS Miami · Dec 4, 2023"
+   }
+  },
+  {
+   "say": "He described his work for Cuba as, quote, more than a grand slam.",
+   "tone": "hype",
+   "show": "He described his work for Cuba as “more than a grand slam”.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_grand.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.35,
+    "tag": "DOJ · APRIL 12, 2024 RELEASE",
+    "number": "“GRAND SLAM”",
+    "label": "ROCHA TO FBI UNDERCOVER · IMAGE FROM DOJ AFFIDAVIT"
+   }
+  },
+  {
+   "say": "Sentenced to fifteen years. Now a federal court has revoked his citizenship, DOJ said.",
+   "tone": "hype",
+   "show": "Sentenced to 15 years. Now a federal court has revoked his citizenship, DOJ said.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/OVV3hF6HO2M_2.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: New York Post · Dec 4, 2023"
+   }
+  },
+  {
+   "say": "Was fifteen years enough?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}

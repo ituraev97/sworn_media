@@ -1,0 +1,72 @@
+{
+ "title": "Ex-Ambassador Victor Rocha, Cuban Spy, Loses U.S. Citizenship #shorts",
+ "template": "number + FBI undercover still (DOJ affidavit) + briefing/news footage",
+ "lines": [
+  {
+   "say": "A former U.S. ambassador who admitted spying for Cuba has lost his American citizenship, the Justice Department said.",
+   "tone": "hype",
+   "show": "A former U.S. ambassador who admitted spying for Cuba has lost his American citizenship, the Justice Department said.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_decades.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOJ · DEC. 29, 2026",
+    "number": "15 YEARS PRISON",
+    "label": "THEN: CITIZENSHIP REVOKED · U.S. v. ROCHA, 1:23-CR-20464 · FBI IMAGE FROM DOJ AFFIDAVIT"
+   }
+  },
+  {
+   "say": "Victor Manuel Rocha was U.S. ambassador to Bolivia, two thousand to two thousand two.",
+   "tone": "normal",
+   "show": "Victor Manuel Rocha was U.S. ambassador to Bolivia, 2000 to 2002.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/OVV3hF6HO2M_3.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: New York Post · Dec 4, 2023"
+   }
+  },
+  {
+   "say": "In April twenty twenty-four, he admitted he secretly worked for Cuban intelligence, starting around nineteen seventy-three.",
+   "tone": "hype",
+   "show": "April 2024: he admitted he secretly worked for Cuban intelligence, starting around 1973.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/mj6_3KRYXkY_10.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: USAO S.D. Fla. briefing · Apr 16, 2024"
+   }
+  },
+  {
+   "say": "A judge sentenced him to fifteen years, the maximum.",
+   "tone": "normal",
+   "show": "A judge sentenced him to 15 years, the maximum.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/mj6_3KRYXkY_4.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: USAO S.D. Fla. briefing · Apr 16, 2024"
+   }
+  },
+  {
+   "say": "A federal court in South Florida revoked the citizenship he got in nineteen seventy-eight.",
+   "tone": "hype",
+   "show": "A federal court in South Florida revoked the citizenship he got in 1978.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/OVV3hF6HO2M_1.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: New York Post · Dec 4, 2023"
+   }
+  },
+  {
+   "say": "Should a court be able to take citizenship back?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}
