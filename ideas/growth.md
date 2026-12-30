@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2026-12-29)
+# FIX FIRST — automatic health check of this channel (2026-12-30)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -278,18 +278,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 801,190 | 13 min | Latens (1,480 subs, 2 mo) | He Spotted a $50 Billion Fraud in 5 Minutes | _OVDfV2qyI4
-- 660,686 | 28 min | WARRANT DAY (6,780 subs, 1 mo) | FBI Raid and Busts Baltimore's Elite Gun Squad — The Cops Were the Robbers | Crime News | qT2NpfFap10
-- 424,180 | 23 min | InfoDoc (1,510 subs, 2 mo) | Natwarlal: The Man Who Sold the Taj Mahal Three Times | India's Biggest Thug | CtN0l4SYFKU
-- 403,732 | 17 min | Paper Trail Bureau (319 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
-- 368,908 | 36 min | SunlightArchives (769 subs, 1 mo) | Tiffany Henyard's $6M Scandal: From Recall to Indictment | q3Eh3VV-NNk
-- 303,596 | 30 min | Alpha Bodycam (6,070 subs, 9 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
-- 257,701 | 23 min | Amritva Explains (10,100 subs, 2 mo) | How Adani Became So Rich || The Rise of Adani | 7LCagTqWgKQ
-- 246,224 | 20 min | Fourth & Felony (2,120 subs, 1 mo) | How an NBA Sharpshooter Became an FBI Gambling Case | nvAVC0ZYxko
-- 227,437 | 38 min | Alpha Bodycam (6,070 subs, 9 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
-- 191,916 | 15 min | Alpha Bodycam (6,070 subs, 9 mo) | He Thought He Found a Rich Girl at the Club — Next Day Cops Bust Her Fake ID Car Scam | SE74VT9zjG4
-- 184,590 | 17 min | Shashi Core  (8,050 subs, 7 mo) | Karma Finally Caught Up With MLM Ravi OP Sharma | MLM Scam EXPOSED | 1eNdmaKmWqY
-- 161,188 | 26 min | FYI (45,900 subs, 12 mo) | കടം: New normal of Kerala lifestyle! | KJ09c3Ak-Lg
-- 124,987 | 39 min | Terry Collins Law (1,060 subs, 2 mo) | Cop Arrests Driver for Fraud Because of His Clean Record — Then Faces a Brutal Cross-Examination | _IuEcQy9ay4
-- 123,164 | 27 min | RAID Reports (5,450 subs, 2 mo) | FBI & IRS Raid Florida's Flashiest Lawyer — His $1.2 Billion Law Firm Was a Ponzi Scheme | GKbSGqDhjGw
-- 121,470 | 22 min | The Umar Perspective (25,800 subs, 6 mo) | Dubai Investment Scams Exposed: The Dark Side of the World's Safest City | Q-oA1Oyfxfw
+- 660,788 | 28 min | WARRANT DAY (6,800 subs, 1 mo) | FBI Raid and Busts Baltimore's Elite Gun Squad — The Cops Were the Robbers | Crime News | qT2NpfFap10
+- 438,180 | 23 min | InfoDoc (1,530 subs, 2 mo) | Natwarlal: The Man Who Sold the Taj Mahal Three Times | India's Biggest Thug | CtN0l4SYFKU
+- 403,965 | 17 min | Paper Trail Bureau (319 subs, 1 mo) | FBI Agents Posed as a TV Crew to Interview a $1M McDonald’s Monopoly “Winner” | nR_0AiQTHHo
+- 370,898 | 36 min | SunlightArchives (789 subs, 2 mo) | Tiffany Henyard's $6M Scandal: From Recall to Indictment | q3Eh3VV-NNk
+- 304,740 | 30 min | Alpha Bodycam (6,120 subs, 9 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
+- 267,836 | 23 min | Amritva Explains (10,200 subs, 2 mo) | How Adani Became So Rich || The Rise of Adani | 7LCagTqWgKQ
+- 228,840 | 38 min | Alpha Bodycam (6,120 subs, 9 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
+- 194,458 | 15 min | Alpha Bodycam (6,120 subs, 9 mo) | He Thought He Found a Rich Girl at the Club — Next Day Cops Bust Her Fake ID Car Scam | SE74VT9zjG4
+- 168,982 | 26 min | FYI (46,100 subs, 12 mo) | കടം: New normal of Kerala lifestyle! | KJ09c3Ak-Lg
+- 137,580 | 48 min | Becca Lately (1,300 subs, 2 mo) | Creators Who Fooled Millions Until They Got Caught | uv3DrPmgV6g
+- 129,634 | 39 min | Terry Collins Law (1,100 subs, 2 mo) | Cop Arrests Driver for Fraud Because of His Clean Record — Then Faces a Brutal Cross-Examination | _IuEcQy9ay4
+- 125,184 | 22 min | The Umar Perspective (26,200 subs, 6 mo) | Dubai Investment Scams Exposed: The Dark Side of the World's Safest City | Q-oA1Oyfxfw
+- 123,211 | 27 min | RAID Reports (5,450 subs, 2 mo) | FBI & IRS Raid Florida's Flashiest Lawyer — His $1.2 Billion Law Firm Was a Ponzi Scheme | GKbSGqDhjGw
+- 100,749 | 44 min | True Crime Verified (3,090 subs, 4 mo) | The Invisible Man | Uncovering a global online romance scam | 7TNZEICQ_5c
+- 86,947 | 20 min | Unwrapped Truth (590 subs, 1 mo) | The Accused Scammer Nigeria Can't Catch | pyeRBmbJZC8

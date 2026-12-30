@@ -1,45 +1,45 @@
-# Ideas for today — 2026-12-29
+# Ideas for today — 2026-12-30
 
-Written automatically by the analytics dashboard. Verdict: 6 подписчиков, медиана Shorts 64 / лонгов 74: пик aJHMXNa4Jp4 «Emylee Thai…Fled to Vietnam» 1 626 (score 22) и mPR9hoBFCo0 «Fake-Name Passport» 1 070 (16.9), а четыре последних Henyard/SantaCon-Shorts (6, 20, 30, 9) ниже медианы.
+Written automatically by the analytics dashboard. Verdict: За 7 дней 13 загрузок дали 1 634 просмотра; выбросы — mPR9hoBFCo0 (Fake-Name Passport) 1 070 при score 18.3 и aJHMXNa4Jp4 (Emylee Thai) 1 683, но последние три шорта про SantaCon и Dolton — 18, 21, 11 просм.
 
 ## 20261229-sworn-1 · P1 · short
 **Convicted in a $205 Million Medicare Fraud Case. Then a Presidential Pardon #shorts**
 
-Why: Новость 3 ч назад (McKnight's Senior Living: «Trump pardons executive convicted in $205M assisted living Medicare fraud case»); «A, затем B» как mPR9hoBFCo0 (1 070); приговор уже есть, «fraud» допустим.
-Evidence: https://youtu.be/mPR9hoBFCo0
+Why: Тип «Medicare + поворот»: aJHMXNa4Jp4 1 683 (22.7) и mPR9hoBFCo0 1 070 (18.3).
+Evidence: https://youtu.be/aJHMXNa4Jp4, https://youtu.be/mPR9hoBFCo0
 
-## 20261229-sworn-2 · P1 · long
-**Elizabeth Holmes: The Verdict Count by Count — What the Jury Convicted, What It Rejected**
+## 20261230-sworn-2 · P1 · short
+**A Tennessee Pharmacist Was Sentenced in an $8 Million Health Care Fraud Scheme #shorts**
 
-Why: Конкурент ULYOT «The Entire Elizabeth Holmes Scandal in 15 Minutes» — 84 212 просм. за 30 дней, 930 с — наша длина 12–15 мин; осуждена, значит «fraud» допустим.
-Evidence: https://youtu.be/5Yxk-YX6CjA
+Why: Новость ≤7 ч: WVLT «Fentress County pharmacist sentenced in $8 million health care fraud scheme»; приговор вынесен, слово fraud допустимо.
+Evidence: https://youtu.be/aJHMXNa4Jp4
 
-## 20261229-sworn-3 · P2 · short
-**Charged With a Cancer Scam: Why a Judge Barred Lexi Thomas From Poshmark #shorts**
+## 20261229-sworn-5 · P2 · short
+**Backward Hat Capital: The Founders' Counts, in Plain Numbers (Charged) #shorts**
 
-Why: Новость 8.8 ч назад (Baltimore Banner: «No Poshmark for Lexi Thomas as she awaits cancer scam trial, judge rules»); суд ещё идёт — только «Charged».
-Evidence: —
+Why: Google Trends: «Ponzi scheme» пик сегодня (100); сосед Pete the Planner (11 просм.) показывает интерес к делу Backward Hat.
+Evidence: https://youtu.be/7Vm78i8kUDE
 
 ## 20261229-sworn-4 · P2 · short
 **Sunny Balwani: Guilty on All 12 Counts. Holmes: 4 of 11. Same Company, Different Verdicts #shorts**
 
-Why: Запрос «sunny balwani interview» (5) в audience; пара вердиктов — шаблон «A, затем B» (mPR9hoBFCo0 1 070); опирается на Holmes-лонг.
-Evidence: https://youtu.be/mPR9hoBFCo0, https://youtu.be/5Yxk-YX6CjA
+Why: Новость ≤2.3 ч: CBS «Elizabeth Holmes pushes to vacate fraud conviction».
+Evidence: https://youtu.be/hPv5-s0TG8A
 
-## 20261229-sworn-5 · P3 · short
-**Backward Hat Capital: The Founders' Counts, in Plain Numbers (Charged) #shorts**
+## 20261229-sworn-3 · P3 · short
+**Charged With a Cancer Scam: Why a Judge Barred Lexi Thomas From Poshmark #shorts**
 
-Why: Запросы «backward hat capital» 8, «backwards hat» 9, «backward hat» 5 в audience; соседний видеоряд Pete the Planner / Paper Trail Deceit; единственная идея про обвинение (индикт-серия последних 4 ниже медианы).
-Evidence: https://youtu.be/MA9A7duCNSg
+Why: Вчерашняя идея, тип «поворот в суде» близок к mPR9hoBFCo0.
+Evidence: https://youtu.be/mPR9hoBFCo0
 
 ## What works on this channel now
-- Беглец/поворот «A, затем B»: aJHMXNa4Jp4 1 626 (score 22), mPR9hoBFCo0 1 070 (16.9, удержание 46%), 37Ddyr3rCjs «Defendant Wasn't There» 470 (7.4).
-- Приговор с цифрой: 7Vm78i8kUDE «262 Months Asked, 144 Given» 845 (13.3), J60kLf7lG4o Beasley 322 (5.1).
-- Sheng Thao (JwpC-e7lnsE 212, evqy4POkpq8 184, лонг AJpk5wYGmXA 186, score 2.5).
+- mPR9hoBFCo0 «2022: A Fake-Name Passport. 2026: A Plane Found Empty» — 1 070 просм., score 18.3.
+- aJHMXNa4Jp4 «Emylee Thai: $142M Medicare Case, Fled…» — 1 683, 22.7; 7Vm78i8kUDE «262 Months Asked, 144 Given: Brent Kovar» — 845, 14.4.
+- Паттерн: громкое мошенничество с двумя числами или поворотом «A, then B».
 
 ## What does not work
-- Индексы местных индикторов: 8bCgkMKuV0w 6, ETmNjlv2NOI 20, tzM4sud28Fg 30, wMAWs3reNZw 9 — без узнаваемого имени.
-- Лонг 3camtRdx9Jk Maduro-soldier 3 просм. (score 0.04); сухие заголовки «Convicted/Sentenced» без поворота.
+- 8bCgkMKuV0w (18), ETmNjlv2NOI (21), wMAWs3reNZw (11): серия SantaCon и Dolton ниже медианы 58.5.
+- Holmes-шорт hPv5-s0TG8A — 59 просм., score 1.01, при всей новизне новости — у медианы.
 
 ## Fix
-Остановить Short-серии по местным индиктам (Dolton/Henyard, SantaCon): 6–30 просмотров.
+Не запускать новые серии по SantaCon и Dolton: три последних шорта ниже медианы.
