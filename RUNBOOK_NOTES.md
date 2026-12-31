@@ -345,3 +345,10 @@
 - Briefing clips (mj6) carry burned-in captions: crop=1920:900:0:30,scale=1920:1080 removes them. Static news graphics and near-static talking heads fail qa_gate picture; use moving B-roll. A hook image used twice → variety 12 %: zoom 1.35 on the second use. Do not use unidentified passers-by from news B-roll.
 - Fact-check agent: 7 FIX (1 must-fix: ambiguous "15 YEARS → REVOKED") all applied. footage_share s1 64.0 %, s2 54.5 % (hook card + end card + one card ≈ 12 s of 33 s). qa_gate: s1 PASS, s2 WARN (stacked text).
 - Upload: sworn-042-s1 (publishAt 2026-12-31T23:00Z) and sworn-042-s2 (2027-01-01T15:00Z); 041 occupies Dec 30 23:00Z and Dec 31 15:00Z.
+
+## 2026-12-31 — Shorts-only run, episode 043 Hockridge (Thursday, no weekly review)
+- Case: Stephanie Hockridge (ex-ABC15 anchor, Blueacorn; convicted Jun 20 2025, 10 yrs Nov 21 2025; Fifth Circuit affirmed Dec 24 2026, DOJ N.D. Tex. release Dec 29). Found via dashboard hint (ABC15 Dec 30 "remains out of prison") + WebSearch; Fifth Circuit opinion read via FindLaw (WebFetch). justice.gov/news still 404 in headless; single release pages work (Playwright main innerText + screenshot of the heading for hook images).
+- No lawful face (Commons none, DOJ none) -> hook = DOJ release heading screenshot. Fact-check agent: 4 FIX (title $65.6M dropped, DOJ-attributed loss, neutral ABC15 line, Blueacorn description) all applied.
+- Relays: footage 34/34 and TTS 14 lines both ready in ~25 min (slower than earlier days). Clips: skip static graphics, courtroom sketches, bystander/family crowds (Kg7B_4/5), bio page; ABC15 Reis clip pairing label uses upload date (Oct 18 2026).
+- footage_share s1 70.5 %, s2 76.6 %. qa_gate WARN only (stacked text). s1 is 44 s (107 words) — trim to <=95 words next time.
+- Upload: sworn-043-s1 (Jan 1 23:00Z), sworn-043-s2 (Jan 2 15:00Z); 042 s2 holds Jan 1 15:00Z.

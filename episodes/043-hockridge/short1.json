@@ -1,0 +1,83 @@
+{
+ "title": "Ex-TV Anchor Hockridge Loses Appeal: 10 Years in Prison #shorts",
+ "template": "DOJ release hook + ABC15 news footage",
+ "lines": [
+  {
+   "say": "A former TV news anchor just lost her appeal. Ten years in federal prison, in a pandemic loan fraud the Justice Department puts at more than sixty-five million dollars.",
+   "tone": "hype",
+   "show": "A former TV news anchor just lost her appeal. 10 years in federal prison. DOJ puts the PPP fraud at over $65 million.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_appeal.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOJ · DEC. 29, 2026",
+    "number": "10 YEARS",
+    "label": "FIFTH CIRCUIT AFFIRMED · DEC. 24"
+   }
+  },
+  {
+   "say": "Stephanie Hockridge co-founded Blueacorn in April twenty twenty, to help people get pandemic Paycheck Protection loans.",
+   "tone": "normal",
+   "show": "Stephanie Hockridge co-founded Blueacorn in April 2020 to help people get pandemic Paycheck Protection loans.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Kg7BTKBYZPM_2.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC15 Arizona · Nov 21, 2025"
+   }
+  },
+  {
+   "say": "The Justice Department says she and her co-conspirators fabricated payroll records, tax documents and bank statements.",
+   "tone": "normal",
+   "show": "The Justice Department says she and her co-conspirators fabricated payroll records, tax documents and bank statements.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/93hbHRtnP-Q_4.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC15 Arizona · Oct 18, 2026"
+   }
+  },
+  {
+   "say": "A jury convicted her in June twenty twenty-five. The sentence, ten years.",
+   "tone": "hype",
+   "show": "A jury convicted her in June 2025. The sentence: 10 years.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/9IHyeFiTHh0_2.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: 12 News · Jun 20, 2025"
+   }
+  },
+  {
+   "say": "On December twenty-fourth, the Fifth Circuit unanimously affirmed. No reversible error.",
+   "tone": "hype",
+   "show": "Dec. 24: the Fifth Circuit unanimously affirmed. “no reversible error.”",
+   "scene": {
+    "type": "clip",
+    "file": "footage/Kg7BTKBYZPM_3.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC15 Arizona · Nov 21, 2025"
+   }
+  },
+  {
+   "say": "ABC15 reports she has not reported to prison. Her report date has been pushed to April twenty twenty-seven.",
+   "tone": "hype",
+   "show": "ABC15 reports she remains out of prison; report date pushed to April 2027.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/rMBnKnd6UtU_8.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC15 Arizona · Nov 21, 2025"
+   }
+  },
+  {
+   "say": "Should she be reporting sooner?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}

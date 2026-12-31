@@ -1,0 +1,83 @@
+{
+ "title": "Acquitted on 4 Counts, Sentenced to 10 Years: Hockridge #shorts",
+ "template": "number hook (4 → 1 → 120) + ABC15 / 12 News footage",
+ "lines": [
+  {
+   "say": "Four counts, not guilty. One count, guilty. Ten years.",
+   "tone": "hype",
+   "show": "4 counts: not guilty. 1 count: guilty. 10 years.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_sentence.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "U.S. v. HOCKRIDGE · N.D. TEX.",
+    "number": "4 → 1 → 120",
+    "label": "ACQUITTED · CONVICTED · MONTHS"
+   }
+  },
+  {
+   "say": "Stephanie Hockridge anchored the news at ABC15 in Phoenix, from twenty eleven to twenty eighteen.",
+   "tone": "normal",
+   "show": "Stephanie Hockridge anchored the news at ABC15 in Phoenix, 2011 to 2018.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/9IHyeFiTHh0_3.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: 12 News · Jun 20, 2025"
+   }
+  },
+  {
+   "say": "Then she co-founded Blueacorn, a company that helped people apply for pandemic loans.",
+   "tone": "normal",
+   "show": "Then she co-founded Blueacorn, a company that helped people apply for pandemic loans.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/rMBnKnd6UtU_4.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC15 Arizona · Nov 21, 2025"
+   }
+  },
+  {
+   "say": "The jury found her not guilty of four wire fraud counts, but convicted her of conspiracy. The maximum was twenty years.",
+   "tone": "hype",
+   "show": "The jury found her not guilty of four wire fraud counts but convicted her of conspiracy. The maximum: 20 years.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pOxPShJPbgM_1.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC15 Arizona · Jun 21, 2025"
+   }
+  },
+  {
+   "say": "The judge gave her ten. Her husband, Nathan Reis, pleaded guilty and got ten too.",
+   "tone": "hype",
+   "show": "The judge gave her 10. Her husband, Nathan Reis, pleaded guilty and got 10 too.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/93hbHRtnP-Q_7.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC15 Arizona · Oct 18, 2026"
+   }
+  },
+  {
+   "say": "Her appeal challenged venue, jury instructions and sentencing. The Fifth Circuit rejected them all.",
+   "tone": "normal",
+   "show": "Her appeal challenged venue, jury instructions and sentencing. The Fifth Circuit rejected them all.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/pOxPShJPbgM_2.mp4",
+    "from": 1.0,
+    "label": "ARCHIVE · Source: ABC15 Arizona · Jun 21, 2025"
+   }
+  },
+  {
+   "say": "Four acquittals, ten years. Fair?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT'S YOUR VERDICT?"
+   }
+  }
+ ]
+}
