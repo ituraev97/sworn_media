@@ -1,0 +1,53 @@
+{
+ "s1/vo": {
+  "speed": 1.15,
+  "lines": [
+   "A man just pleaded guilty to conspiring to launder money from a nearly three billion dollar Medicare claims scheme.",
+   "Goga Danelia, thirty-seven, from the country of Georgia.",
+   "The Justice Department says a criminal organization based in Russia and elsewhere used stolen American identities.",
+   "At least twelve and a half million dollars was paid to Centennial Med Supply, a fraudulent equipment company the Justice Department links to him and a co-conspirator.",
+   "F.B.I. Boston's Ted Docks says he played, quote, an integral role in laundering big money.",
+   "He faces up to twenty years. What should the sentence be?"
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav",
+   "l_05.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "normal",
+   "normal",
+   "normal"
+  ]
+ },
+ "s2/vo": {
+  "speed": 1.15,
+  "lines": [
+   "Prosecutors allege a ten point six billion dollar Medicare fraud scheme. Medicare was set to pay four point four five billion; all but about forty-one million was stopped.",
+   "The scheme, prosecutors alleged in June twenty twenty-five, used stolen identities of over a million Americans.",
+   "The Justice Department says Medicare supplemental insurers still paid about nine hundred million.",
+   "Separately, Goga Danelia pleaded guilty December twenty-eighth to conspiring to launder money in connection with Operation Gold Rush. His case: nearly three billion dollars in claims.",
+   "Could you spot a fake claim on your Medicare statement?"
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "hype",
+   "hype",
+   "normal"
+  ]
+ }
+}

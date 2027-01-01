@@ -352,3 +352,12 @@
 - Relays: footage 34/34 and TTS 14 lines both ready in ~25 min (slower than earlier days). Clips: skip static graphics, courtroom sketches, bystander/family crowds (Kg7B_4/5), bio page; ABC15 Reis clip pairing label uses upload date (Oct 18 2026).
 - footage_share s1 70.5 %, s2 76.6 %. qa_gate WARN only (stacked text). s1 is 44 s (107 words) — trim to <=95 words next time.
 - Upload: sworn-043-s1 (Jan 1 23:00Z), sworn-043-s2 (Jan 2 15:00Z); 042 s2 holds Jan 1 15:00Z.
+
+## 2027-01-01 — Shorts-only run, episode 044 Danelia (Friday, no weekly review)
+- Case: Goga Danelia (37, Georgia) pleaded guilty Dec 28 2026 to money-laundering conspiracy, Operation Gold Rush (DOJ release 26-1534; nearly $3B claims; max 20 y). Holiday week: justice.gov/news 404 in headless, WebSearch stale; found via YouTube API (small channels) + WebSearch + HHS-OIG listing; single release read with Playwright (main innerText). Lawful face: DOJ surveillance photo embedded in the release (US gov work, 544x350 only).
+- Fact-check agent: 3 must-fix + 12 FIX, all applied (main one: the 2025 Gold Rush figures $10.6B/$4.45B/$41M/$900M must not be attributed to Danelia's own case — D.N.H. is not among Gold Rush's listed districts; "$3B" = claims, plea = laundering conspiracy; end cards not "verdict" for non-convicted).
+- FOOTAGE RELAY LESSONS: (1) the DOJ takedown press conference (dFtO2fL97gY) comes back AUDIO-ONLY (no video stream) and each window takes ~7 min (relay re-downloads the 38-min video) — 16 windows = 2 h, blocked the queue; never order long DOJ/YouTube presser videos as windows, check with ffprobe; (2) deleting req_NNN.json does NOT stop a running job; (3) `footage_client.py wait` printed "server offline" for 30+ min while files arrived — poll Drive directly (clip_<RUN>_<name>.mp4) instead; short news/OIG videos (CBS, OIGatHHS, DEA) arrive fast with video.
+- CBS New York B-roll shows unrelated real businesses (an "ORTHO SUPPLY" storefront, a driver's licence, passers-by) — skipped via skip.json; check every clip frame.
+- qa_gate picture check FAILS when a static document/talking-head card fills the frame: keep hook to ≤ 5 s (split the hook line so the rest is a moving clip), prefer moving B-roll.
+- footage_share: s1 69.2 %, s2 76.7 %. qa_gate: s1 WARN, s2 WARN (stacked text only). Shorts 36.8 s / 38.2 s.
+- Upload: sworn-044-s1 publishAt 2027-01-02T23:00Z, sworn-044-s2 2027-01-03T15:00Z (043 s2 holds Jan 2 15:00Z). Relay was slow to pick up (pending > 9 min).

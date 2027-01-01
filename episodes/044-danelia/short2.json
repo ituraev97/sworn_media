@@ -1,0 +1,72 @@
+{
+ "title": "Gold Rush: Medicare Set to Pay $4.45B, All but $41M Stopped #shorts",
+ "template": "DOJ release-heading hook + DOJ/OIG/CBS archive footage",
+ "lines": [
+  {
+   "say": "Prosecutors allege a ten point six billion dollar Medicare fraud scheme.",
+   "tone": "hype",
+   "show": "Alleged $10.6B in fraudulent Medicare claims.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_takedown.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOJ · JUN. 30, 2025 · ALLEGED",
+    "number": "$10.6B ALLEGED",
+    "label": "OPERATION GOLD RUSH · MEDICARE · ALLEGED"
+   }
+  },
+  {
+   "say": "Medicare was set to pay four point four five billion; all but about forty-one million was stopped.",
+   "tone": "hype",
+   "show": "Medicare was set to pay ~$4.45B; all but ~$41M was stopped.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/BD1xhy5u3JA_6.mp4",
+    "from": 0.5,
+    "label": "ARCHIVE · Source: CBS New York · Jun 30, 2025"
+   }
+  },
+  {
+   "say": "The scheme, prosecutors alleged in June twenty twenty-five, used stolen identities of over a million Americans.",
+   "tone": "normal",
+   "show": "The scheme, prosecutors alleged in June 2025, used stolen identities of over a million Americans.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/BD1xhy5u3JA_7.mp4",
+    "from": 3.0,
+    "label": "ARCHIVE · Source: CBS New York · Jun 30, 2025"
+   }
+  },
+  {
+   "say": "The Justice Department says Medicare supplemental insurers still paid about nine hundred million.",
+   "tone": "hype",
+   "show": "DOJ: Medicare supplemental insurers still paid ~$900M.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/5lU3XIXIXs4_2.mp4",
+    "from": 2.0,
+    "label": "ARCHIVE · Source: DEA · Jul 3, 2025"
+   }
+  },
+  {
+   "say": "Separately, Goga Danelia pleaded guilty December twenty-eighth to conspiring to launder money in connection with Operation Gold Rush. His case: nearly three billion dollars in claims.",
+   "tone": "hype",
+   "show": "Dec. 28, 2026: Goga Danelia pleaded guilty to money laundering conspiracy in connection with Operation Gold Rush. His case: nearly $3B in claims, not the figures above.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/BD1xhy5u3JA_5.mp4",
+    "from": 0.0,
+    "label": "ARCHIVE · Source: CBS New York · Jun 30, 2025"
+   }
+  },
+  {
+   "say": "Could you spot a fake claim on your Medicare statement?",
+   "tone": "normal",
+   "scene": {
+    "type": "end",
+    "cta": "WHAT DO YOU THINK?"
+   }
+  }
+ ]
+}
