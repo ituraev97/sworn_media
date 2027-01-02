@@ -1,0 +1,73 @@
+{
+ "title": "23 of 25 Counts: Jury Convicts All 4 in Oakland Bribery Trial #shorts",
+ "template": "DOJ-excerpt hook + KTVU/KPIX/ABC7 footage",
+ "lines": [
+  {
+   "say": "Twenty-five counts. The jury convicted on twenty-three.",
+   "tone": "hype",
+   "show": "25 counts. The jury convicted on 23.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_counts.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOJ · DEC. 22, 2026",
+    "number": "23 OF 25 COUNTS",
+    "label": "OAKLAND BRIBERY TRIAL · 4 CONVICTED"
+   }
+  },
+  {
+   "say": "Former Oakland Mayor Sheng Thao: guilty on all six counts she faced.",
+   "tone": "normal",
+   "show": "Former Oakland Mayor Sheng Thao: guilty on all 6 counts she faced.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/qNvG4KtLhI4_1.mp4",
+    "from": 3.0,
+    "label": "Source: ABC7 News Bay Area · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "Andy Duong: guilty on all seven.",
+   "tone": "normal",
+   "show": "Andy Duong: guilty on all 7.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/XviWVflBCmY_1.mp4",
+    "from": 3.0,
+    "label": "Source: KPIX · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "Her partner Andre Jones and David Duong were convicted on five counts each, and acquitted of honest services mail fraud, KTVU reported.",
+   "tone": "hype",
+   "show": "Partner Andre Jones and David Duong: convicted on 5 counts each; acquitted of honest services mail fraud (KTVU).",
+   "scene": {
+    "type": "clip",
+    "file": "footage/rR3a4hp43o8_1.mp4",
+    "from": 3.0,
+    "label": "Source: KPIX · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "Then all four were allowed to go home. KTVU reported the judge could have remanded them into custody. A post-trial motion is expected in January.",
+   "tone": "normal",
+   "show": "All 4 were allowed to go home; KTVU: the judge could have remanded them. Post-trial motion expected in January.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/9LiAtZPvmnQ_1.mp4",
+    "from": 3.0,
+    "label": "Source: LiveNOW from FOX · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "Should they have been taken into custody right away?",
+   "tone": "normal",
+   "show": "No sentencing date yet.",
+   "scene": {
+    "type": "end",
+    "cta": "SHOULD THEY HAVE BEEN TAKEN INTO CUSTODY?"
+   }
+  }
+ ]
+}

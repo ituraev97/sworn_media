@@ -1,0 +1,56 @@
+{
+ "s1/vo": {
+  "speed": 1.15,
+  "lines": [
+   "The CEO of Oakland's recycling provider was convicted. Now the city may reconsider its contract.",
+   "December twenty-second: a federal jury convicted David Duong and former Mayor Sheng Thao.",
+   "The Justice Department says the evidence showed Thao promised to extend the city's contract with the Duongs' recycling company.",
+   "DOJ says, in exchange, the Duongs funded a seventy-five-thousand-dollar negative mailer campaign, and paid her partner ninety-five thousand for a no-show housing company job.",
+   "Mayor Lee's office told KTVU city leadership is weighing the verdict and whether to reconsider the contract.",
+   "Should Oakland keep the contract?"
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav",
+   "l_05.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "hype",
+   "normal",
+   "normal"
+  ]
+ },
+ "s2/vo": {
+  "speed": 1.15,
+  "lines": [
+   "Twenty-five counts. The jury convicted on twenty-three.",
+   "Former Oakland Mayor Sheng Thao: guilty on all six counts she faced.",
+   "Andy Duong: guilty on all seven.",
+   "Her partner Andre Jones and David Duong were convicted on five counts each, and acquitted of honest services mail fraud, KTVU reported.",
+   "Then all four were allowed to go home. KTVU reported the judge could have remanded them into custody. A post-trial motion is expected in January.",
+   "Should they have been taken into custody right away?"
+  ],
+  "names": [
+   "l_00.wav",
+   "l_01.wav",
+   "l_02.wav",
+   "l_03.wav",
+   "l_04.wav",
+   "l_05.wav"
+  ],
+  "tones": [
+   "hype",
+   "normal",
+   "normal",
+   "hype",
+   "normal",
+   "normal"
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "title": "Oakland May Reevaluate Recycling Contract After Thao Verdict #shorts",
+ "template": "DOJ-excerpt hook + KTVU/KPIX/ABC7 footage",
+ "lines": [
+  {
+   "say": "The CEO of Oakland's recycling provider was convicted. Now the city may reconsider its contract.",
+   "tone": "hype",
+   "show": "The CEO of Oakland’s recycling provider was convicted. Now the city may reconsider its contract.",
+   "scene": {
+    "type": "hook",
+    "img": "img/h_contract.jpg",
+    "pos": "50% 0%",
+    "zoom": 1.0,
+    "tag": "DOJ · DEC. 22, 2026",
+    "number": "CONTRACT MAY BE RECONSIDERED",
+    "label": "OAKLAND · RECYCLING CONTRACT · AFTER VERDICT"
+   }
+  },
+  {
+   "say": "December twenty-second: a federal jury convicted David Duong and former Mayor Sheng Thao.",
+   "tone": "normal",
+   "show": "Dec. 22: a federal jury convicted David Duong and former Mayor Sheng Thao.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/fXnxSPvDDHg_1.mp4",
+    "from": 3.0,
+    "label": "Source: KTVU · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "The Justice Department says the evidence showed Thao promised to extend the city's contract with the Duongs' recycling company.",
+   "tone": "normal",
+   "show": "DOJ: the evidence showed Thao promised to extend the City’s contract with the Duongs’ recycling company.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/6ZZxKfaDmnI_1.mp4",
+    "from": 3.0,
+    "label": "Source: KTVU · video posted Jun 21, 2024"
+   }
+  },
+  {
+   "say": "DOJ says, in exchange, the Duongs funded a seventy-five-thousand-dollar negative mailer campaign, and paid her partner ninety-five thousand for a no-show housing company job.",
+   "tone": "hype",
+   "show": "DOJ: in exchange, the Duongs funded a $75,000 negative mailer campaign and paid $95,000 to her partner for a no-show job at their housing company.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/98GqdCuBP-E_1.mp4",
+    "from": 3.0,
+    "label": "Source: KPIX · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "Mayor Lee's office told KTVU city leadership is weighing the verdict and whether to reconsider the contract.",
+   "tone": "normal",
+   "show": "Mayor Lee’s office told KTVU city leadership, “in consultation with the City Attorneys’ office,” is weighing the verdict and whether to reconsider the contract.",
+   "scene": {
+    "type": "clip",
+    "file": "footage/yZ7CXQXjRto_1.mp4",
+    "from": 3.0,
+    "label": "Source: KRON 4 · video posted Dec 23, 2026"
+   }
+  },
+  {
+   "say": "Should Oakland keep the contract?",
+   "tone": "normal",
+   "show": "Sentencing has not been scheduled.",
+   "scene": {
+    "type": "end",
+    "cta": "SHOULD OAKLAND KEEP THE CONTRACT?"
+   }
+  }
+ ]
+}
