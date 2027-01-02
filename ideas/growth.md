@@ -1,4 +1,4 @@
-# FIX FIRST — automatic health check of this channel (2027-01-01)
+# FIX FIRST — automatic health check of this channel (2027-01-02)
 Do these BEFORE anything else in this run; say in the run report what you fixed.
 - Shorts keep stacking 3+ text blocks (title + subtitles + caption). Keep ONE caption line + at most a small title.
 - Packaging keeps scoring <= 5/10. Before rendering, write 5 titles (known name or concrete stake first, <= 60 chars) and pick by the niche outliers in ideas/next.md; thumbnail = one subject + 2-4 huge words.
@@ -278,18 +278,18 @@ approved BEFORE the script is recorded, and the video is built to deliver exactl
 
 ## PROVEN THIS MONTH — long videos of small channels that won in this niche (auto, YouTube API)
 views | minutes | channel (subs, channel age) | title | id
-- 660,919 | 28 min | WARRANT DAY (6,840 subs, 1 mo) | FBI Raid and Busts Baltimore's Elite Gun Squad — The Cops Were the Robbers | Crime News | qT2NpfFap10
-- 608,403 | 34 min | Maroon Originals (24,500 subs, 2 mo) | How a Naga Sadhu Exposed the Biggest Royal Scandal of British India | 1i6QJy1Zjg0
-- 374,984 | 36 min | SunlightArchives (803 subs, 2 mo) | Tiffany Henyard's $6M Scandal: From Recall to Indictment | q3Eh3VV-NNk
-- 307,748 | 30 min | Alpha Bodycam (6,180 subs, 9 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
-- 290,049 | 23 min | Amritva Explains (10,400 subs, 2 mo) | How Adani Became So Rich || The Rise of Adani | 7LCagTqWgKQ
-- 234,073 | 38 min | Alpha Bodycam (6,180 subs, 9 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
-- 199,644 | 15 min | Alpha Bodycam (6,180 subs, 9 mo) | He Thought He Found a Rich Girl at the Club — Next Day Cops Bust Her Fake ID Car Scam | SE74VT9zjG4
-- 181,562 | 26 min | FYI (46,400 subs, 12 mo) | കടം: New normal of Kerala lifestyle! | KJ09c3Ak-Lg
-- 175,592 | 48 min | Becca Lately (1,820 subs, 2 mo) | Creators Who Fooled Millions Until They Got Caught | uv3DrPmgV6g
-- 165,605 | 21 min | THE RECORD TV (10,900 subs, 8 mo) | Hotel Guests Run Up $450 in Shots on a Louisiana Woman's Card | nCOIrRwisT8
-- 143,488 | 39 min | Terry Collins Law (1,150 subs, 2 mo) | Cop Arrests Driver for Fraud Because of His Clean Record — Then Faces a Brutal Cross-Examination | _IuEcQy9ay4
-- 136,246 | 34 min | The State Archive (18,100 subs, 7 mo) | Why Everyone Who Worked for Warren Buffet Hated Him | XHgMjBc0qME
-- 133,128 | 22 min | The Umar Perspective (26,700 subs, 6 mo) | Dubai Investment Scams Exposed: The Dark Side of the World's Safest City | Q-oA1Oyfxfw
-- 123,262 | 27 min | RAID Reports (5,450 subs, 2 mo) | FBI & IRS Raid Florida's Flashiest Lawyer — His $1.2 Billion Law Firm Was a Ponzi Scheme | GKbSGqDhjGw
-- 80,074 | 17 min | AUDIT CAM (1,210 subs, 1 mo) | He Cashed Out $3,900 and Walked Right Back In for $8,000 More - Until the Teller Touched His Card | ca8l5hyELCw
+- 660,981 | 28 min | WARRANT DAY (6,850 subs, 1 mo) | FBI Raid and Busts Baltimore's Elite Gun Squad — The Cops Were the Robbers | Crime News | qT2NpfFap10
+- 621,723 | 34 min | Maroon Originals (24,600 subs, 2 mo) | How a Naga Sadhu Exposed the Biggest Royal Scandal of British India | 1i6QJy1Zjg0
+- 376,922 | 36 min | SunlightArchives (809 subs, 2 mo) | Tiffany Henyard's $6M Scandal: From Recall to Indictment | q3Eh3VV-NNk
+- 311,131 | 26 min | reeze (2,200 subs, 1 mo) | How a 15-Year-Old Stole 24 Million $ With a SIM Card | CcMH8ujjEyg
+- 309,861 | 30 min | Alpha Bodycam (6,200 subs, 9 mo) | Detective Calls About Stolen $45,000 — Her "Hands-Off" Side Hustle Crumbles | LGeFw6Z-zy4
+- 236,420 | 38 min | Alpha Bodycam (6,200 subs, 9 mo) | She Tried Cashing a Fake $6,000 Check — Then Told Cops "I Have a TV Show" | hB3fsgZO9Uk
+- 201,518 | 15 min | Alpha Bodycam (6,200 subs, 9 mo) | He Thought He Found a Rich Girl at the Club — Next Day Cops Bust Her Fake ID Car Scam | SE74VT9zjG4
+- 189,193 | 26 min | FYI (46,600 subs, 12 mo) | കടം: New normal of Kerala lifestyle! | KJ09c3Ak-Lg
+- 137,074 | 22 min | The Umar Perspective (26,900 subs, 7 mo) | Dubai Investment Scams Exposed: The Dark Side of the World's Safest City | Q-oA1Oyfxfw
+- 136,429 | 34 min | The State Archive (18,100 subs, 7 mo) | Why Everyone Who Worked for Warren Buffet Hated Him | XHgMjBc0qME
+- 126,390 | 24 min | Mr. Gulfstream (15,800 subs, 1 mo) | AI Just Exposed a Nobel Prize Winner | NiBgMupz1wM
+- 123,284 | 27 min | RAID Reports (5,450 subs, 2 mo) | FBI & IRS Raid Florida's Flashiest Lawyer — His $1.2 Billion Law Firm Was a Ponzi Scheme | GKbSGqDhjGw
+- 101,999 | 44 min | True Crime Verified (3,570 subs, 4 mo) | The Invisible Man | Uncovering a global online romance scam | 7TNZEICQ_5c
+- 92,264 | 42 min | Lightbox Documentaries (8,750 subs, 2 mo) | How One Mercedes Payment Exposed the R11 Million Estates Case : The Gagashe Case | dGgQlr8IDCE
+- 86,049 | 50 min | The Story of Money Podcast | Financial Times (30,100 subs, 9 mo) | The spectacular rise and fall of Enron | E4hZ0EEoVVU

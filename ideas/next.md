@@ -1,4 +1,4 @@
-# Ideas for today — 2027-01-01
+# Ideas for today — 2027-01-02
 
 Written automatically by the analytics dashboard. Verdict: 13 Shorts за 7 дней дали всего 965 просм. при медиане 66: лучшие — JwpC-e7lnsE (Sheng Thao, 212, score 3.21) и evqy4POkpq8 (184, 2.79); за месяц выделяются mPR9hoBFCo0 (1 070, 16.21) и лонг AJpk5wYGmXA (852, 10.02), а Dolton/SantaCon/Holmes-повторы — 6–30.
 
